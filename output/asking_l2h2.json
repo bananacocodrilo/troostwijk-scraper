@@ -46,9 +46,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": -34.9,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": -35.4,
     "is_underpriced": true
   },
   {
@@ -93,9 +93,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": -28.9,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": -27.9,
     "is_underpriced": true
   },
   {
@@ -134,9 +134,9 @@
     "total_project_cost_eur": 14249.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 39,
-    "market_median_eur": 10750,
-    "price_pct_vs_median": -16.3,
+    "market_sample_size": 41,
+    "market_median_eur": 10900,
+    "price_pct_vs_median": -17.4,
     "is_underpriced": true
   },
   {
@@ -186,9 +186,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": -25.4,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": -24.1,
     "is_underpriced": true
   },
   {
@@ -238,8 +238,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
     "price_pct_vs_median": -30.9,
     "is_underpriced": true
   },
@@ -290,7 +290,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 42,
+    "market_sample_size": 44,
     "market_median_eur": 11975,
     "price_pct_vs_median": -16.9,
     "is_underpriced": true
@@ -342,9 +342,50 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": -36.3,
+    "is_underpriced": true
+  },
+  {
+    "title": "Peugeot Boxer 2026 180 pk automaat",
+    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2475348530-peugeot-boxer-2026-180-pk-automaat",
+    "source": "marktplaats",
+    "country": "nl",
+    "year": 2026,
+    "km": 11000,
+    "price_eur": 22950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": "bestelwagen",
+    "weight_kg": null,
+    "remarks": "Peugeot boxer l2 h2 180 pk automaat,bouwjaar februari 2026, dubbele schuifdeur,het betreft een belgische kenteken,prijs is excl.bpm het betreft een marge voertuig dus geen btw",
+    "images": [
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d6d80c29-92fc-4fab-b207-a17b32c4c505?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/71f71616-2a85-4f59-bdcf-8197a7577249?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6ff6b90f-3780-40d1-af94-22fbecbd3416?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/25ed3da3-362f-4e0b-95af-c3d466daf218?rule=ecg_mp_eps$_82.jpg"
+    ],
+    "vat_hint": null,
+    "model_group": "psa_l1l2h1",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "boxer",
+    "score": 63,
+    "vat_scheme": "margin",
+    "price_gross_eur": 22950,
+    "vat_evidence": "text: marge/margin scheme",
+    "vat_confidence": "high",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 33450.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 32,
+    "market_median_eur": 27075,
+    "price_pct_vs_median": -15.2,
     "is_underpriced": true
   },
   {
@@ -389,9 +430,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -39.8,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -39.9,
     "is_underpriced": true
   },
   {
@@ -441,9 +482,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 31,
-    "market_median_eur": 19990,
-    "price_pct_vs_median": -25.5,
+    "market_sample_size": 32,
+    "market_median_eur": 18970,
+    "price_pct_vs_median": -21.5,
     "is_underpriced": true
   },
   {
@@ -488,7 +529,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": -18.7,
     "is_underpriced": true
@@ -535,9 +576,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 22150,
-    "price_pct_vs_median": -23.9,
+    "market_sample_size": 83,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": -18.6,
     "is_underpriced": true
   },
   {
@@ -582,9 +623,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": -27.2,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": -23.6,
     "is_underpriced": true
   },
   {
@@ -629,9 +670,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": -27.2,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": -23.6,
     "is_underpriced": true
   },
   {
@@ -676,9 +717,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": -27.2,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": -23.6,
     "is_underpriced": true
   },
   {
@@ -723,9 +764,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 13300,
-    "price_pct_vs_median": -69.9,
+    "market_sample_size": 88,
+    "market_median_eur": 13234,
+    "price_pct_vs_median": -69.8,
     "is_underpriced": true
   },
   {
@@ -764,9 +805,9 @@
     "total_project_cost_eur": 20415.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 13915,
-    "price_pct_vs_median": -28.7,
+    "market_sample_size": 64,
+    "market_median_eur": 14182,
+    "price_pct_vs_median": -30.1,
     "is_underpriced": true
   },
   {
@@ -811,8 +852,8 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": -37.1,
     "is_underpriced": true
   },
@@ -858,9 +899,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": -22.7,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": -21.4,
     "is_underpriced": true
   },
   {
@@ -905,9 +946,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": -18.3,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": -19.7,
     "is_underpriced": true
   },
   {
@@ -946,7 +987,7 @@
     "total_project_cost_eur": 28350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -27.9,
     "is_underpriced": true
@@ -987,7 +1028,7 @@
     "total_project_cost_eur": 28350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -27.9,
     "is_underpriced": true
@@ -1028,7 +1069,7 @@
     "total_project_cost_eur": 29350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -23.8,
     "is_underpriced": true
@@ -1069,7 +1110,7 @@
     "total_project_cost_eur": 29350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -23.8,
     "is_underpriced": true
@@ -1110,9 +1151,9 @@
     "total_project_cost_eur": 17450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 15,
-    "market_median_eur": 14900,
-    "price_pct_vs_median": -53.4,
+    "market_sample_size": 16,
+    "market_median_eur": 14700,
+    "price_pct_vs_median": -52.7,
     "is_underpriced": true
   },
   {
@@ -1151,9 +1192,9 @@
     "total_project_cost_eur": 18750.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 15,
-    "market_median_eur": 14900,
-    "price_pct_vs_median": -44.6,
+    "market_sample_size": 16,
+    "market_median_eur": 14700,
+    "price_pct_vs_median": -43.9,
     "is_underpriced": true
   },
   {
@@ -1192,9 +1233,9 @@
     "total_project_cost_eur": 25000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 48,
-    "market_median_eur": 23750,
-    "price_pct_vs_median": -38.9,
+    "market_sample_size": 49,
+    "market_median_eur": 23850,
+    "price_pct_vs_median": -39.2,
     "is_underpriced": true
   },
   {
@@ -1244,9 +1285,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 48,
-    "market_median_eur": 23750,
-    "price_pct_vs_median": -34.8,
+    "market_sample_size": 49,
+    "market_median_eur": 23850,
+    "price_pct_vs_median": -35.0,
     "is_underpriced": true
   },
   {
@@ -1285,9 +1326,9 @@
     "total_project_cost_eur": 27445.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": -37.1,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -37.2,
     "is_underpriced": true
   },
   {
@@ -1326,9 +1367,9 @@
     "total_project_cost_eur": 27450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 48,
-    "market_median_eur": 23750,
-    "price_pct_vs_median": -28.6,
+    "market_sample_size": 49,
+    "market_median_eur": 23850,
+    "price_pct_vs_median": -28.9,
     "is_underpriced": true
   },
   {
@@ -1373,9 +1414,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -24.2,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": -24.9,
     "is_underpriced": true
   },
   {
@@ -1421,7 +1462,7 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
+    "market_median_eur": 31922,
     "price_pct_vs_median": -40.7,
     "is_underpriced": true
   },
@@ -1467,9 +1508,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": -29.6,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -29.8,
     "is_underpriced": true
   },
   {
@@ -1508,9 +1549,9 @@
     "total_project_cost_eur": 30350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -20.4,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": -21.2,
     "is_underpriced": true
   },
   {
@@ -1555,9 +1596,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": -25.9,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -26.1,
     "is_underpriced": true
   },
   {
@@ -1607,9 +1648,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": -19.5,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": -20.1,
     "is_underpriced": true
   },
   {
@@ -1649,8 +1690,49 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -34.6,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -34.5,
+    "is_underpriced": true
+  },
+  {
+    "title": "Mercedes-Benz Sprinter 516 160pk Automaat 5000kg L2H2 Dubbel",
+    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2475330630-mercedes-benz-sprinter-516-160pk-automaat-5000kg-l2h2-dubbel",
+    "source": "marktplaats",
+    "country": "nl",
+    "year": 2019,
+    "km": 137655,
+    "price_eur": 21250.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": "bestelwagen",
+    "weight_kg": null,
+    "remarks": "Mercedes-benz sprinter 516 160pk automaat 5000kg l2h2 dubbellucht trekhaak apple carplay camera mercedes-benz sprinter 516 160pk automaat 5000kg l2h2 dubbellucht trekhaak apple carplay camera algemene",
+    "images": [
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1c0b1c0-b14b-45d4-9ec8-81268b3f3051?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1069868d-e102-443a-ba38-0de3ca6b93e4?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6976a8eb-1bc4-48e3-a71e-48630f9dcfbc?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/49bd88be-8fe1-47bc-8f05-b2dac8cd206f?rule=ecg_mp_eps$_82.jpg"
+    ],
+    "vat_hint": null,
+    "model_group": "mercedes_sprinter",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "sprinter",
+    "score": 56,
+    "vat_scheme": "unknown",
+    "price_gross_eur": 21250,
+    "vat_evidence": "no VAT signal",
+    "vat_confidence": "low",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 31750.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": -15.6,
     "is_underpriced": true
   },
   {
@@ -1689,56 +1771,9 @@
     "total_project_cost_eur": 32400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
     "price_pct_vs_median": -29.2,
-    "is_underpriced": true
-  },
-  {
-    "title": "Ford Transit 2.0TDCi 130PK L3H3 | Airco | Cruie | 3-Zit | Be",
-    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2473278938-ford-transit-2-0tdci-130pk-l3h3-airco-cruie-3-zit-be",
-    "source": "marktplaats",
-    "country": "nl",
-    "year": 2024,
-    "km": 78497,
-    "price_eur": 21900.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": "bestelwagen",
-    "weight_kg": null,
-    "remarks": "Je rijdt gemakkelijk, comfortabel en zonder zorgen met deze ford transit. Het is een auto van het bouwjaar 2024. In deze auto vind je een dieselmotor en een handgeschakelde zesversnellingsbak. In deze",
-    "images": [
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5dcb1491-e92f-4be1-815d-11ca1f1cfdad?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d0a7376a-0010-4e1d-932f-9f7ffd8ff13d?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f7329c8d-05d3-4efd-8484-14e12746897e?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d0e0125e-7dbe-4780-8d85-97916bf611d1?rule=ecg_mp_eps$_82.jpg"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 56,
-    "vat_scheme": "unknown",
-    "price_gross_eur": 21900,
-    "vat_evidence": "no VAT signal",
-    "vat_confidence": "low",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 32400.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (39,248/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": -15.6,
     "is_underpriced": true
   },
   {
@@ -1784,8 +1819,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -25.2,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -25.1,
     "is_underpriced": true
   },
   {
@@ -1831,7 +1866,7 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
+    "market_median_eur": 31922,
     "price_pct_vs_median": -22.5,
     "is_underpriced": true
   },
@@ -1878,7 +1913,7 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
+    "market_median_eur": 31922,
     "price_pct_vs_median": -22.5,
     "is_underpriced": true
   },
@@ -1918,8 +1953,8 @@
     "total_project_cost_eur": 36300.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
     "price_pct_vs_median": -16.6,
     "is_underpriced": true
   },
@@ -1965,9 +2000,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -16.2,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -16.3,
     "is_underpriced": true
   },
   {
@@ -2006,8 +2041,8 @@
     "total_project_cost_eur": 36800.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
     "price_pct_vs_median": -15.0,
     "is_underpriced": true
   },
@@ -2047,9 +2082,9 @@
     "total_project_cost_eur": 42499.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 61,
-    "market_median_eur": 38750,
-    "price_pct_vs_median": -17.4,
+    "market_sample_size": 62,
+    "market_median_eur": 38325,
+    "price_pct_vs_median": -16.5,
     "is_underpriced": true
   },
   {
@@ -2088,9 +2123,9 @@
     "total_project_cost_eur": 16400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 12,
-    "market_median_eur": 11922,
-    "price_pct_vs_median": -50.5,
+    "market_sample_size": 22,
+    "market_median_eur": 9600,
+    "price_pct_vs_median": -38.5,
     "is_underpriced": true
   },
   {
@@ -2129,9 +2164,9 @@
     "total_project_cost_eur": 16800.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 94,
-    "market_median_eur": 12992,
-    "price_pct_vs_median": -51.5,
+    "market_sample_size": 98,
+    "market_median_eur": 13224,
+    "price_pct_vs_median": -52.4,
     "is_underpriced": true
   },
   {
@@ -2170,9 +2205,9 @@
     "total_project_cost_eur": 18300.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 34,
-    "market_median_eur": 13950,
-    "price_pct_vs_median": -44.1,
+    "market_sample_size": 51,
+    "market_median_eur": 13500,
+    "price_pct_vs_median": -42.2,
     "is_underpriced": true
   },
   {
@@ -2222,9 +2257,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 12,
-    "market_median_eur": 11922,
-    "price_pct_vs_median": -33.3,
+    "market_sample_size": 22,
+    "market_median_eur": 9600,
+    "price_pct_vs_median": -17.2,
     "is_underpriced": true
   },
   {
@@ -2274,50 +2309,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": -42.7,
-    "is_underpriced": true
-  },
-  {
-    "title": "Ford Transit 350 2.2 TDCI L2H2 Ambiente",
-    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2425339695-ford-transit-350-2-2-tdci-l2h2-ambiente",
-    "source": "marktplaats",
-    "country": "nl",
-    "year": 2016,
-    "km": 154399,
-    "price_eur": 9750.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": "bestelwagen",
-    "weight_kg": null,
-    "remarks": "Ford transit 350 2.2 Tdci l2h2 ambiente kenteken: vz-179-t merk: ford model: transit apk tot: 28-07-2027 tellerstand: 154399 km carrosserievorm: bestel aantal deuren: 5 brandstofsoort: diesel bouwjaar",
-    "images": [
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b066e6b3-934f-4f68-85db-2fde843dba2d?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8c4f77e4-72e9-413c-b060-1be5c35dd8fd?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/43ed7d36-751d-4053-859e-a5e42220e585?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/169b783c-c274-46aa-9d3e-eaa2d9be09f1?rule=ecg_mp_eps$_82.jpg"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 55,
-    "vat_scheme": "unknown",
-    "price_gross_eur": 9750,
-    "vat_evidence": "no VAT signal",
-    "vat_confidence": "low",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 20250.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 12,
-    "market_median_eur": 11922,
-    "price_pct_vs_median": -18.2,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": -41.8,
     "is_underpriced": true
   },
   {
@@ -2367,9 +2361,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 34,
-    "market_median_eur": 13950,
-    "price_pct_vs_median": -28.7,
+    "market_sample_size": 51,
+    "market_median_eur": 13500,
+    "price_pct_vs_median": -26.3,
     "is_underpriced": true
   },
   {
@@ -2414,9 +2408,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": -36.8,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": -35.9,
     "is_underpriced": true
   },
   {
@@ -2461,9 +2455,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 31,
-    "market_median_eur": 19990,
-    "price_pct_vs_median": -45.2,
+    "market_sample_size": 32,
+    "market_median_eur": 18970,
+    "price_pct_vs_median": -42.3,
     "is_underpriced": true
   },
   {
@@ -2502,9 +2496,9 @@
     "total_project_cost_eur": 22000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": -27.3,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": -26.3,
     "is_underpriced": true
   },
   {
@@ -2543,9 +2537,9 @@
     "total_project_cost_eur": 22450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": -24.5,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": -23.4,
     "is_underpriced": true
   },
   {
@@ -2590,150 +2584,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": -18.5,
-    "is_underpriced": true
-  },
-  {
-    "title": "Ford Transit 2.0 TDCI 165PK L2H2 Airco Cruise Control Bluetooth Parkeersensoren Voor achter",
-    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2021-diesel-107568",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2021,
-    "km": 107583,
-    "price_eur": 14745.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/f7af4b0c-9e04-468d-89d7-1cef46386327/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/0381f223-e448-42a5-ab77-046334b599d5/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/d8986219-8471-4ecb-822f-0c39e95da68c/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/6635bbd2-a9b0-4d24-b233-aa4547d1f6d7/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 55,
-    "vat_scheme": "excl",
-    "price_gross_eur": 17841,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 25245.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (21,516/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": -20.0,
-    "is_underpriced": true
-  },
-  {
-    "title": "Ford Transit 350 2.0 TDCI L2H2 Airco Cruise Camera Euro 6",
-    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2473040135-ford-transit-350-2-0-tdci-l2h2-airco-cruise-camera-euro-6",
-    "source": "marktplaats",
-    "country": "nl",
-    "year": 2021,
-    "km": 118961,
-    "price_eur": 14950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": "bestelwagen",
-    "weight_kg": null,
-    "remarks": "Ford transit 350 2.0 Tdci l2h2 airco cruise camera euro 6 kenteken: vln-65-v merk: ford model: transit apk tot: 27-09-2027 tellerstand: 118961 km carrosserievorm: bestel aantal deuren: 5 brandstofsoor",
-    "images": [
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f0507131-5265-4a39-aca3-3b470495e0ae?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c9573d15-8dc8-49d9-88e4-8c66a6e1023d?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b6dffbae-669d-434b-ad82-85b73713923b?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b4d9d808-a133-4c8f-98ee-d7a95b962444?rule=ecg_mp_eps$_82.jpg"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 55,
-    "vat_scheme": "unknown",
-    "price_gross_eur": 14950,
-    "vat_evidence": "no VAT signal",
-    "vat_confidence": "low",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 25450.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (23,792/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": -18.9,
-    "is_underpriced": true
-  },
-  {
-    "title": "Ford Transit L2H2 Trend 122887 km bj 2021 (bj 2021)",
-    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2467548848-ford-transit-l2h2-trend-122887-km-bj-2021-bj-2021",
-    "source": "marktplaats",
-    "country": "nl",
-    "year": 2021,
-    "km": 122887,
-    "price_eur": 15450.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": "bestelwagen",
-    "weight_kg": null,
-    "remarks": "Deze ford transit van 2021 heeft voor een bankje en een stoel de auto is voorzien van meerdere standaard opties zie optielijst deze auto mag 2450 kg trekken dit is een lengte 2 hoogte 2 trend uitvoeri",
-    "images": [
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f6d59106-a3be-408a-8b39-fec0c3d902da?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2f22209b-4478-4b9f-b198-af51be01c49c?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/23f9e98f-449d-4593-b3b0-0ca8e0a1c852?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3ade5f4b-0991-44f5-9437-8786d45ee6a5?rule=ecg_mp_eps$_82.jpg"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 55,
-    "vat_scheme": "unknown",
-    "price_gross_eur": 15450,
-    "vat_evidence": "no VAT signal",
-    "vat_confidence": "low",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 25950.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (24,577/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": -16.1,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": -17.4,
     "is_underpriced": true
   },
   {
@@ -2778,9 +2631,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 22150,
-    "price_pct_vs_median": -28.2,
+    "market_sample_size": 83,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": -23.2,
     "is_underpriced": true
   },
   {
@@ -2825,56 +2678,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": -31.4,
-    "is_underpriced": true
-  },
-  {
-    "title": "Ford Transit L2H2 FULL EQUIPEMENT (bj 2022)",
-    "url": "https://www.2dehands.be/v/auto-s/bestelwagens-en-lichte-vracht/m2475580081-ford-transit-l2h2-full-equipement-bj-2022",
-    "source": "2dehands",
-    "country": "be",
-    "year": 2022,
-    "km": 114083,
-    "price_eur": 17999.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": "bestelwagen",
-    "weight_kg": null,
-    "remarks": "Ford transit l2h2 full equipement btw: de getoonde prijs is inclusief btw opties en accessoires comfort airconditioning lederen stuurwiel middenarmsteun multifunctioneel stuur exterieur elektrische ru",
-    "images": [
-      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/07e948c5-e33e-4518-87e5-28d8685b35d7?rule=ecg_mp_eps$_82.jpg",
-      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/bda3fa88-6971-4099-b112-897eb386ce15?rule=ecg_mp_eps$_82.jpg",
-      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/02033f9f-5d5c-4a6d-986f-6dbad23019fc?rule=ecg_mp_eps$_82.jpg",
-      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/ae215ab6-b2a1-46b2-a87a-3a696c302789?rule=ecg_mp_eps$_82.jpg"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 55,
-    "vat_scheme": "incl",
-    "price_gross_eur": 17999,
-    "vat_evidence": "text: incl. btw / inkl. mwst",
-    "vat_confidence": "high",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 28499.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (28,520/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 56,
-    "market_median_eur": 22150,
-    "price_pct_vs_median": -18.7,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": -28.1,
     "is_underpriced": true
   },
   {
@@ -2919,7 +2725,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -21.4,
     "is_underpriced": true
@@ -2971,9 +2777,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 39,
-    "market_median_eur": 10750,
-    "price_pct_vs_median": -74.9,
+    "market_sample_size": 41,
+    "market_median_eur": 10900,
+    "price_pct_vs_median": -75.2,
     "is_underpriced": true
   },
   {
@@ -3018,9 +2824,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 54,
-    "market_median_eur": 10600,
-    "price_pct_vs_median": -64.2,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": -64.9,
     "is_underpriced": true
   },
   {
@@ -3064,9 +2870,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": -68.4,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": -67.8,
     "is_underpriced": true
   },
   {
@@ -3116,7 +2922,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 106,
     "market_median_eur": 11922,
     "price_pct_vs_median": -60.6,
     "is_underpriced": true
@@ -3168,9 +2974,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 54,
-    "market_median_eur": 10600,
-    "price_pct_vs_median": -48.1,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": -49.2,
     "is_underpriced": true
   },
   {
@@ -3220,9 +3026,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 54,
-    "market_median_eur": 10600,
-    "price_pct_vs_median": -48.1,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": -49.2,
     "is_underpriced": true
   },
   {
@@ -3272,8 +3078,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
     "price_pct_vs_median": -57.5,
     "is_underpriced": true
   },
@@ -3319,9 +3125,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 13300,
-    "price_pct_vs_median": -47.7,
+    "market_sample_size": 88,
+    "market_median_eur": 13234,
+    "price_pct_vs_median": -47.5,
     "is_underpriced": true
   },
   {
@@ -3371,7 +3177,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 74,
+    "market_sample_size": 77,
     "market_median_eur": 11950,
     "price_pct_vs_median": -37.2,
     "is_underpriced": true
@@ -3423,8 +3229,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
     "price_pct_vs_median": -49.8,
     "is_underpriced": true
   },
@@ -3470,9 +3276,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 13300,
-    "price_pct_vs_median": -41.7,
+    "market_sample_size": 88,
+    "market_median_eur": 13234,
+    "price_pct_vs_median": -41.4,
     "is_underpriced": true
   },
   {
@@ -3511,9 +3317,9 @@
     "total_project_cost_eur": 18250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
-    "price_pct_vs_median": -48.1,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
+    "price_pct_vs_median": -48.2,
     "is_underpriced": true
   },
   {
@@ -3552,7 +3358,7 @@
     "total_project_cost_eur": 18450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 42,
+    "market_sample_size": 44,
     "market_median_eur": 11975,
     "price_pct_vs_median": -33.6,
     "is_underpriced": true
@@ -3599,9 +3405,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 54,
-    "market_median_eur": 10600,
-    "price_pct_vs_median": -19.9,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": -21.5,
     "is_underpriced": true
   },
   {
@@ -3651,9 +3457,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 39,
-    "market_median_eur": 10750,
-    "price_pct_vs_median": -16.7,
+    "market_sample_size": 41,
+    "market_median_eur": 10900,
+    "price_pct_vs_median": -17.9,
     "is_underpriced": true
   },
   {
@@ -3703,9 +3509,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 27,
-    "market_median_eur": 11900,
-    "price_pct_vs_median": -24.8,
+    "market_sample_size": 26,
+    "market_median_eur": 11925,
+    "price_pct_vs_median": -24.9,
     "is_underpriced": true
   },
   {
@@ -3750,9 +3556,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -42.1,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": -41.1,
     "is_underpriced": true
   },
   {
@@ -3791,8 +3597,8 @@
     "total_project_cost_eur": 19450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": -52.9,
     "is_underpriced": true
   },
@@ -3843,9 +3649,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 27,
-    "market_median_eur": 11900,
-    "price_pct_vs_median": -23.4,
+    "market_sample_size": 26,
+    "market_median_eur": 11925,
+    "price_pct_vs_median": -23.5,
     "is_underpriced": true
   },
   {
@@ -3890,9 +3696,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": -37.5,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": -37.3,
     "is_underpriced": true
   },
   {
@@ -3937,8 +3743,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
     "price_pct_vs_median": -33.2,
     "is_underpriced": true
   },
@@ -3984,9 +3790,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": -23.2,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": -21.8,
     "is_underpriced": true
   },
   {
@@ -4031,9 +3837,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": -34.6,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": -33.5,
     "is_underpriced": true
   },
   {
@@ -4075,9 +3881,50 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
     "price_pct_vs_median": -20.4,
+    "is_underpriced": true
+  },
+  {
+    "title": "Opel Movano 2.3 CDTI BiTurbo L2H2 170PK automaat camera euro",
+    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2469589165-opel-movano-2-3-cdti-biturbo-l2h2-170pk-automaat-camera-euro",
+    "source": "marktplaats",
+    "country": "nl",
+    "year": 2018,
+    "km": 145451,
+    "price_eur": 11950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": "bestelwagen",
+    "weight_kg": null,
+    "remarks": "De complete onderhoudshistorie is online aanwezig! Algemene informatie carrosserievorm: bestelauto kleur: wit technische informatie vermogen: 125 kw (170 pk) prestaties topsnelheid: 160 km/u maten en",
+    "images": [
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0ab44444-efd8-4629-8cde-07d1e9d06142?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aab40220-4d5f-4233-8281-af12acaf9d00?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/32b51571-8560-41df-acae-1a586d2e162e?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e60ed986-c4b0-49ef-96cf-8305d9074624?rule=ecg_mp_eps$_82.jpg"
+    ],
+    "vat_hint": null,
+    "model_group": "renault_master_grp",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "movano",
+    "score": 53,
+    "vat_scheme": "unknown",
+    "price_gross_eur": 11950,
+    "vat_evidence": "no VAT signal",
+    "vat_confidence": "low",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 22450.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 64,
+    "market_median_eur": 14182,
+    "price_pct_vs_median": -15.7,
     "is_underpriced": true
   },
   {
@@ -4163,8 +4010,8 @@
     "total_project_cost_eur": 22950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
     "price_pct_vs_median": -16.7,
     "is_underpriced": true
   },
@@ -4210,9 +4057,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -16.8,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": -15.5,
     "is_underpriced": true
   },
   {
@@ -4257,9 +4104,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": -31.7,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": -31.6,
     "is_underpriced": true
   },
   {
@@ -4304,9 +4151,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": -17.0,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": -15.6,
     "is_underpriced": true
   },
   {
@@ -4398,7 +4245,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": -26.1,
     "is_underpriced": true
@@ -4492,9 +4339,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": -21.1,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": -21.0,
     "is_underpriced": true
   },
   {
@@ -4539,7 +4386,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": -20.1,
     "is_underpriced": true
@@ -4586,8 +4433,8 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": -15.8,
     "is_underpriced": true
   },
@@ -4633,7 +4480,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": -17.6,
     "is_underpriced": true
@@ -4674,7 +4521,7 @@
     "total_project_cost_eur": 29250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -24.2,
     "is_underpriced": true
@@ -4721,7 +4568,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -23.3,
     "is_underpriced": true
@@ -4778,9 +4625,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 31,
-    "market_median_eur": 19990,
-    "price_pct_vs_median": -75.5,
+    "market_sample_size": 32,
+    "market_median_eur": 18970,
+    "price_pct_vs_median": -74.2,
     "is_underpriced": true
   },
   {
@@ -4830,7 +4677,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": -38.4,
     "is_underpriced": true
@@ -4877,8 +4724,8 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
     "price_pct_vs_median": -36.1,
     "is_underpriced": true
   },
@@ -4924,7 +4771,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": -18.0,
     "is_underpriced": true
@@ -4972,8 +4819,8 @@
       }
     ],
     "market_sample_size": 49,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": -18.0,
+    "market_median_eur": 21850,
+    "price_pct_vs_median": -17.8,
     "is_underpriced": true
   },
   {
@@ -5018,8 +4865,8 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
     "price_pct_vs_median": -17.8,
     "is_underpriced": true
   },
@@ -5065,9 +4912,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": -23.8,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": -23.9,
     "is_underpriced": true
   },
   {
@@ -5112,9 +4959,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -20.2,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": -21.0,
     "is_underpriced": true
   },
   {
@@ -5253,9 +5100,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": -24.9,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": -24.3,
     "is_underpriced": true
   },
   {
@@ -5352,9 +5199,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -32.4,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -32.5,
     "is_underpriced": true
   },
   {
@@ -5541,7 +5388,7 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
+    "market_median_eur": 31922,
     "price_pct_vs_median": -18.9,
     "is_underpriced": true
   },
@@ -5588,8 +5435,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -17.4,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -17.3,
     "is_underpriced": true
   },
   {
@@ -5635,8 +5482,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -23.2,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -23.1,
     "is_underpriced": true
   },
   {
@@ -5682,8 +5529,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -20.6,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -20.5,
     "is_underpriced": true
   },
   {
@@ -5723,55 +5570,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -20.3,
-    "is_underpriced": true
-  },
-  {
-    "title": "ford transit l3h2 130pk 2025 46000km dubbel/cabine 23950e ex",
-    "url": "https://www.2dehands.be/v/auto-s/bestelwagens-en-lichte-vracht/m2473404091-ford-transit-l3h2-130pk-2025-46000km-dubbel-cabine-23950e-ex",
-    "source": "2dehands",
-    "country": "be",
-    "year": 2025,
-    "km": 46770,
-    "price_eur": 23950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": "bestelwagen",
-    "weight_kg": null,
-    "remarks": "Ford transit l3h2 20dci 130pk 2025 46000km dubbel/cabine 6plaatsen lichtevracht tax 150e geen biv airco cruiscontrol trekhaak 1jaar garantie 23950e + btw btw aftrekbaar autos sneyers sint truidenseste",
-    "images": [
-      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a316a601-5cab-4cec-a1a1-361c91e78ddb?rule=ecg_mp_eps$_82.jpg",
-      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/5034ccd0-2ee3-41ff-8c61-12831f444dda?rule=ecg_mp_eps$_82.jpg",
-      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/b438e22d-8fbb-4cf6-8b04-6ef55a1771b6?rule=ecg_mp_eps$_82.jpg",
-      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/c3dff995-0872-489f-adb9-7f126b82f7b3?rule=ecg_mp_eps$_82.jpg"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L3H2",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 50,
-    "vat_scheme": "excl",
-    "price_gross_eur": 28980,
-    "vat_evidence": "text: excl. btw / netto / zzgl. mwst",
-    "vat_confidence": "high",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 34450.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (46,770/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 28,
-    "market_median_eur": 29100,
-    "price_pct_vs_median": -17.7,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -20.2,
     "is_underpriced": true
   },
   {
@@ -5821,9 +5621,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 39,
-    "market_median_eur": 10750,
-    "price_pct_vs_median": -37.5,
+    "market_sample_size": 41,
+    "market_median_eur": 10900,
+    "price_pct_vs_median": -38.3,
     "is_underpriced": true
   },
   {
@@ -5868,9 +5668,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -46.6,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": -45.7,
     "is_underpriced": true
   },
   {
@@ -5915,8 +5715,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
     "price_pct_vs_median": -19.7,
     "is_underpriced": true
   },
@@ -5956,9 +5756,9 @@
     "total_project_cost_eur": 24000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": -19.4,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": -18.1,
     "is_underpriced": true
   },
   {
@@ -6008,7 +5808,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": -29.9,
     "is_underpriced": true
@@ -6096,8 +5896,8 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": -19.2,
     "is_underpriced": true
   },
@@ -6143,8 +5943,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": -16.0,
     "is_underpriced": true
   },
@@ -6190,7 +5990,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": -17.1,
     "is_underpriced": true
@@ -6231,7 +6031,7 @@
     "total_project_cost_eur": 27399.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -31.7,
     "is_underpriced": true
@@ -6278,7 +6078,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -19.8,
     "is_underpriced": true
@@ -6319,7 +6119,7 @@
     "total_project_cost_eur": 30350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -19.8,
     "is_underpriced": true
@@ -6360,7 +6160,7 @@
     "total_project_cost_eur": 30350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -19.8,
     "is_underpriced": true
@@ -6412,9 +6212,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 34,
-    "market_median_eur": 13950,
-    "price_pct_vs_median": 17.8,
+    "market_sample_size": 51,
+    "market_median_eur": 13500,
+    "price_pct_vs_median": 21.8,
     "is_underpriced": false
   },
   {
@@ -6453,9 +6253,9 @@
     "total_project_cost_eur": 47450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": 48.1,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": 46.7,
     "is_underpriced": false
   },
   {
@@ -6494,9 +6294,9 @@
     "total_project_cost_eur": 38450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 53,
-    "market_median_eur": 22750,
-    "price_pct_vs_median": 22.9,
+    "market_sample_size": 75,
+    "market_median_eur": 22445,
+    "price_pct_vs_median": 24.5,
     "is_underpriced": false
   },
   {
@@ -6535,9 +6335,9 @@
     "total_project_cost_eur": 40450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": 15.4,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": 21.0,
     "is_underpriced": false
   },
   {
@@ -6576,7 +6376,7 @@
     "total_project_cost_eur": 50150.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": 60.8,
     "is_underpriced": false
@@ -6628,9 +6428,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -4.4,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": -5.3,
     "is_underpriced": false
   },
   {
@@ -6675,9 +6475,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -10.1,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -10.2,
     "is_underpriced": false
   },
   {
@@ -6716,9 +6516,9 @@
     "total_project_cost_eur": 45150.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": 48.2,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": 47.8,
     "is_underpriced": false
   },
   {
@@ -6757,9 +6557,9 @@
     "total_project_cost_eur": 25450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 30,
-    "market_median_eur": 13422,
-    "price_pct_vs_median": 11.4,
+    "market_sample_size": 41,
+    "market_median_eur": 11950,
+    "price_pct_vs_median": 25.1,
     "is_underpriced": false
   },
   {
@@ -6809,9 +6609,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": -12.6,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": -11.0,
     "is_underpriced": false
   },
   {
@@ -6856,9 +6656,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": -11.0,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": -9.6,
     "is_underpriced": false
   },
   {
@@ -6903,9 +6703,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": 26.0,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": 28.3,
     "is_underpriced": false
   },
   {
@@ -6944,9 +6744,9 @@
     "total_project_cost_eur": 24150.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": 18.7,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": 19.1,
     "is_underpriced": false
   },
   {
@@ -6991,9 +6791,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": 23.1,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": 23.5,
     "is_underpriced": false
   },
   {
@@ -7038,9 +6838,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 40.3,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 42.6,
     "is_underpriced": false
   },
   {
@@ -7085,9 +6885,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": -3.9,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": -4.6,
     "is_underpriced": false
   },
   {
@@ -7126,9 +6926,9 @@
     "total_project_cost_eur": 33200.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": 47.5,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": 47.7,
     "is_underpriced": false
   },
   {
@@ -7208,9 +7008,9 @@
     "total_project_cost_eur": 48450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 73.7,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 70.8,
     "is_underpriced": false
   },
   {
@@ -7255,9 +7055,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 17.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 18.7,
     "is_underpriced": false
   },
   {
@@ -7307,9 +7107,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 22.9,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 23.9,
     "is_underpriced": false
   },
   {
@@ -7359,9 +7159,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 32.1,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 33.2,
     "is_underpriced": false
   },
   {
@@ -7406,7 +7206,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": 29.8,
     "is_underpriced": false
@@ -7453,9 +7253,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": 12.4,
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": 20.0,
     "is_underpriced": false
   },
   {
@@ -7500,9 +7300,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 22150,
-    "price_pct_vs_median": 1.1,
+    "market_sample_size": 83,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": 8.2,
     "is_underpriced": false
   },
   {
@@ -7547,9 +7347,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 22150,
-    "price_pct_vs_median": 1.6,
+    "market_sample_size": 83,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": 8.7,
     "is_underpriced": false
   },
   {
@@ -7594,9 +7394,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": 23.5,
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": 31.9,
     "is_underpriced": false
   },
   {
@@ -7641,9 +7441,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": 4.1,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": 4.0,
     "is_underpriced": false
   },
   {
@@ -7688,9 +7488,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 63,
-    "market_median_eur": 13915,
-    "price_pct_vs_median": -10.5,
+    "market_sample_size": 64,
+    "market_median_eur": 14182,
+    "price_pct_vs_median": -12.2,
     "is_underpriced": false
   },
   {
@@ -7735,9 +7535,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": 12.7,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": 13.1,
     "is_underpriced": false
   },
   {
@@ -7829,9 +7629,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": 38.6,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": 41.1,
     "is_underpriced": false
   },
   {
@@ -7870,9 +7670,9 @@
     "total_project_cost_eur": 29345.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 19,
-    "market_median_eur": 15500,
-    "price_pct_vs_median": 21.6,
+    "market_sample_size": 20,
+    "market_median_eur": 14725,
+    "price_pct_vs_median": 28.0,
     "is_underpriced": false
   },
   {
@@ -7917,9 +7717,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": 20.0,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": 18.9,
     "is_underpriced": false
   },
   {
@@ -7964,9 +7764,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": 11.3,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": 10.9,
     "is_underpriced": false
   },
   {
@@ -8011,9 +7811,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": 19.2,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": 19.1,
     "is_underpriced": false
   },
   {
@@ -8058,7 +7858,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 87,
+    "market_sample_size": 88,
     "market_median_eur": 35900,
     "price_pct_vs_median": 11.1,
     "is_underpriced": false
@@ -8099,9 +7899,9 @@
     "total_project_cost_eur": 39400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 56,
-    "market_median_eur": 22150,
-    "price_pct_vs_median": 30.5,
+    "market_sample_size": 83,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": 39.6,
     "is_underpriced": false
   },
   {
@@ -8140,9 +7940,9 @@
     "total_project_cost_eur": 41400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": 19.1,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": 24.8,
     "is_underpriced": false
   },
   {
@@ -8181,9 +7981,9 @@
     "total_project_cost_eur": 42900.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 53,
-    "market_median_eur": 22750,
-    "price_pct_vs_median": 42.4,
+    "market_sample_size": 75,
+    "market_median_eur": 22445,
+    "price_pct_vs_median": 44.4,
     "is_underpriced": false
   },
   {
@@ -8228,9 +8028,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 53,
-    "market_median_eur": 22750,
-    "price_pct_vs_median": 57.8,
+    "market_sample_size": 75,
+    "market_median_eur": 22445,
+    "price_pct_vs_median": 59.9,
     "is_underpriced": false
   },
   {
@@ -8275,9 +8075,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 13.4,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 15.3,
     "is_underpriced": false
   },
   {
@@ -8322,50 +8122,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
-    "price_pct_vs_median": 12.7,
-    "is_underpriced": false
-  },
-  {
-    "title": "Peugeot Boxer 2026 180 pk automaat",
-    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2475348530-peugeot-boxer-2026-180-pk-automaat",
-    "source": "marktplaats",
-    "country": "nl",
-    "year": 2026,
-    "km": 11000,
-    "price_eur": 22950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": "bestelwagen",
-    "weight_kg": null,
-    "remarks": "Peugeot boxer l2 h2 180 pk automaat,bouwjaar februari 2026, dubbele schuifdeur,het betreft een belgische kenteken,prijs is excl.bpm het betreft een marge voertuig dus geen btw",
-    "images": [
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d6d80c29-92fc-4fab-b207-a17b32c4c505?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/71f71616-2a85-4f59-bdcf-8197a7577249?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6ff6b90f-3780-40d1-af94-22fbecbd3416?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/25ed3da3-362f-4e0b-95af-c3d466daf218?rule=ecg_mp_eps$_82.jpg"
-    ],
-    "vat_hint": null,
-    "model_group": "psa_l1l2h1",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "boxer",
-    "score": 63,
-    "vat_scheme": "margin",
-    "price_gross_eur": 22950,
-    "vat_evidence": "text: marge/margin scheme",
-    "vat_confidence": "high",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 33450.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 35,
-    "market_median_eur": 26445,
-    "price_pct_vs_median": -13.2,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
+    "price_pct_vs_median": 12.6,
     "is_underpriced": false
   },
   {
@@ -8404,9 +8163,9 @@
     "total_project_cost_eur": 39245.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 31.6,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 29.4,
     "is_underpriced": false
   },
   {
@@ -8451,7 +8210,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 17.1,
     "is_underpriced": false
@@ -8498,9 +8257,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -12.0,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": -12.8,
     "is_underpriced": false
   },
   {
@@ -8546,8 +8305,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": 3.1,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": 3.2,
     "is_underpriced": false
   },
   {
@@ -8592,7 +8351,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": 4.8,
     "is_underpriced": false
@@ -8639,9 +8398,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": -14.4,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": -13.7,
     "is_underpriced": false
   },
   {
@@ -8686,7 +8445,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": 8.7,
     "is_underpriced": false
@@ -8733,9 +8492,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": -1.9,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": -1.1,
     "is_underpriced": false
   },
   {
@@ -8774,9 +8533,9 @@
     "total_project_cost_eur": 48400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": 46.3,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": 45.2,
     "is_underpriced": false
   },
   {
@@ -8821,7 +8580,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": 43.1,
     "is_underpriced": false
@@ -8862,9 +8621,9 @@
     "total_project_cost_eur": 26450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": 0.8,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": 2.2,
     "is_underpriced": false
   },
   {
@@ -8903,9 +8662,9 @@
     "total_project_cost_eur": 36495.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 53,
-    "market_median_eur": 22750,
-    "price_pct_vs_median": 14.3,
+    "market_sample_size": 75,
+    "market_median_eur": 22445,
+    "price_pct_vs_median": 15.8,
     "is_underpriced": false
   },
   {
@@ -8944,9 +8703,9 @@
     "total_project_cost_eur": 20400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 54,
-    "market_median_eur": 10600,
-    "price_pct_vs_median": -6.6,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": -8.5,
     "is_underpriced": false
   },
   {
@@ -8991,9 +8750,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": -13.4,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": -12.0,
     "is_underpriced": false
   },
   {
@@ -9038,9 +8797,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": -6.1,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": -5.8,
     "is_underpriced": false
   },
   {
@@ -9079,9 +8838,9 @@
     "total_project_cost_eur": 27350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": -11.1,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": -11.0,
     "is_underpriced": false
   },
   {
@@ -9126,9 +8885,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": -10.7,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": -10.6,
     "is_underpriced": false
   },
   {
@@ -9167,9 +8926,9 @@
     "total_project_cost_eur": 29300.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 12.2,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 14.1,
     "is_underpriced": false
   },
   {
@@ -9208,9 +8967,9 @@
     "total_project_cost_eur": 30400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": 5.0,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": 5.2,
     "is_underpriced": false
   },
   {
@@ -9249,7 +9008,7 @@
     "total_project_cost_eur": 34350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -3.6,
     "is_underpriced": false
@@ -9290,9 +9049,9 @@
     "total_project_cost_eur": 35450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": 31.7,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": 31.8,
     "is_underpriced": false
   },
   {
@@ -9331,7 +9090,7 @@
     "total_project_cost_eur": 37450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 8.9,
     "is_underpriced": false
@@ -9372,9 +9131,9 @@
     "total_project_cost_eur": 46450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 64.6,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 61.8,
     "is_underpriced": false
   },
   {
@@ -9413,7 +9172,7 @@
     "total_project_cost_eur": 23000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 42,
+    "market_sample_size": 44,
     "market_median_eur": 11975,
     "price_pct_vs_median": 4.4,
     "is_underpriced": false
@@ -9454,9 +9213,9 @@
     "total_project_cost_eur": 25400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 15,
-    "market_median_eur": 14900,
-    "price_pct_vs_median": 0.0,
+    "market_sample_size": 16,
+    "market_median_eur": 14700,
+    "price_pct_vs_median": 1.4,
     "is_underpriced": false
   },
   {
@@ -9495,50 +9254,56 @@
     "total_project_cost_eur": 27499.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 15,
-    "market_median_eur": 14900,
-    "price_pct_vs_median": 14.1,
+    "market_sample_size": 16,
+    "market_median_eur": 14700,
+    "price_pct_vs_median": 15.6,
     "is_underpriced": false
   },
   {
-    "title": "Mercedes-Benz Sprinter 516 160pk Automaat 5000kg L2H2 Dubbel",
-    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2475330630-mercedes-benz-sprinter-516-160pk-automaat-5000kg-l2h2-dubbel",
+    "title": "Ford Transit 2.0TDCi 130PK L3H3 | Airco | Cruie | 3-Zit | Be",
+    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2473278938-ford-transit-2-0tdci-130pk-l3h3-airco-cruie-3-zit-be",
     "source": "marktplaats",
     "country": "nl",
-    "year": 2019,
-    "km": 137655,
-    "price_eur": 21250.0,
+    "year": 2024,
+    "km": 78497,
+    "price_eur": 21900.0,
     "seats": null,
     "emission_standard": null,
     "body_type": "bestelwagen",
     "weight_kg": null,
-    "remarks": "Mercedes-benz sprinter 516 160pk automaat 5000kg l2h2 dubbellucht trekhaak apple carplay camera mercedes-benz sprinter 516 160pk automaat 5000kg l2h2 dubbellucht trekhaak apple carplay camera algemene",
+    "remarks": "Je rijdt gemakkelijk, comfortabel en zonder zorgen met deze ford transit. Het is een auto van het bouwjaar 2024. In deze auto vind je een dieselmotor en een handgeschakelde zesversnellingsbak. In deze",
     "images": [
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1c0b1c0-b14b-45d4-9ec8-81268b3f3051?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1069868d-e102-443a-ba38-0de3ca6b93e4?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6976a8eb-1bc4-48e3-a71e-48630f9dcfbc?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/49bd88be-8fe1-47bc-8f05-b2dac8cd206f?rule=ecg_mp_eps$_82.jpg"
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5dcb1491-e92f-4be1-815d-11ca1f1cfdad?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d0a7376a-0010-4e1d-932f-9f7ffd8ff13d?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f7329c8d-05d3-4efd-8484-14e12746897e?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d0e0125e-7dbe-4780-8d85-97916bf611d1?rule=ecg_mp_eps$_82.jpg"
     ],
     "vat_hint": null,
-    "model_group": "mercedes_sprinter",
-    "variant": "L2H2",
+    "model_group": "ford_transit_l2h2",
+    "variant": "L3H3",
     "classification_confidence": "high",
-    "matched_token": "sprinter",
+    "matched_token": "transit",
     "score": 56,
     "vat_scheme": "unknown",
-    "price_gross_eur": 21250,
+    "price_gross_eur": 21900,
     "vat_evidence": "no VAT signal",
     "vat_confidence": "low",
     "est_conversion_cost_eur": 10500,
     "est_conversion_cost_low_eur": 7000,
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
-    "total_project_cost_eur": 31750.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -14.8,
+    "total_project_cost_eur": 32400.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (39,248/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": -11.5,
     "is_underpriced": false
   },
   {
@@ -9583,9 +9348,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": -11.9,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": -12.0,
     "is_underpriced": false
   },
   {
@@ -9630,9 +9395,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": -11.8,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": -12.5,
     "is_underpriced": false
   },
   {
@@ -9677,9 +9442,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": -8.7,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": -9.4,
     "is_underpriced": false
   },
   {
@@ -9718,9 +9483,9 @@
     "total_project_cost_eur": 34400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": -11.2,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -11.5,
     "is_underpriced": false
   },
   {
@@ -9765,9 +9530,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -4.0,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": -4.9,
     "is_underpriced": false
   },
   {
@@ -9812,9 +9577,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": -8.2,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -8.5,
     "is_underpriced": false
   },
   {
@@ -9853,9 +9618,9 @@
     "total_project_cost_eur": 35350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -0.4,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": -1.3,
     "is_underpriced": false
   },
   {
@@ -9900,9 +9665,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": -3.7,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": -4.4,
     "is_underpriced": false
   },
   {
@@ -9941,9 +9706,9 @@
     "total_project_cost_eur": 35909.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": -5.6,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -5.9,
     "is_underpriced": false
   },
   {
@@ -9988,9 +9753,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": 0.0,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": -0.8,
     "is_underpriced": false
   },
   {
@@ -10035,9 +9800,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": -3.8,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -4.1,
     "is_underpriced": false
   },
   {
@@ -10082,9 +9847,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": 6.0,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": 5.8,
     "is_underpriced": false
   },
   {
@@ -10123,9 +9888,9 @@
     "total_project_cost_eur": 37300.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -13.3,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -13.4,
     "is_underpriced": false
   },
   {
@@ -10164,9 +9929,9 @@
     "total_project_cost_eur": 37300.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -13.3,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -13.4,
     "is_underpriced": false
   },
   {
@@ -10211,9 +9976,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": 0.3,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
@@ -10264,8 +10029,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -14.7,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -14.6,
     "is_underpriced": false
   },
   {
@@ -10352,7 +10117,7 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
+    "market_median_eur": 31922,
     "price_pct_vs_median": -13.9,
     "is_underpriced": false
   },
@@ -10398,9 +10163,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": 7.6,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": 6.7,
     "is_underpriced": false
   },
   {
@@ -10446,8 +10211,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -12.7,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -12.6,
     "is_underpriced": false
   },
   {
@@ -10486,9 +10251,9 @@
     "total_project_cost_eur": 38400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": 7.7,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": 6.9,
     "is_underpriced": false
   },
   {
@@ -10527,9 +10292,9 @@
     "total_project_cost_eur": 38400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": 11.8,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": 10.8,
     "is_underpriced": false
   },
   {
@@ -10574,9 +10339,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": 3.8,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": 3.5,
     "is_underpriced": false
   },
   {
@@ -10615,9 +10380,9 @@
     "total_project_cost_eur": 39250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -7.0,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -7.1,
     "is_underpriced": false
   },
   {
@@ -10656,9 +10421,9 @@
     "total_project_cost_eur": 39400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -6.5,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -6.6,
     "is_underpriced": false
   },
   {
@@ -10704,7 +10469,7 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
+    "market_median_eur": 31922,
     "price_pct_vs_median": -9.5,
     "is_underpriced": false
   },
@@ -10751,7 +10516,7 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
+    "market_median_eur": 31922,
     "price_pct_vs_median": -9.5,
     "is_underpriced": false
   },
@@ -10791,9 +10556,9 @@
     "total_project_cost_eur": 39400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -6.5,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -6.6,
     "is_underpriced": false
   },
   {
@@ -10838,9 +10603,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": 11.8,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": 10.9,
     "is_underpriced": false
   },
   {
@@ -10886,8 +10651,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -6.9,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -6.8,
     "is_underpriced": false
   },
   {
@@ -10933,8 +10698,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -14.6,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -14.5,
     "is_underpriced": false
   },
   {
@@ -10980,8 +10745,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -14.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -14.3,
     "is_underpriced": false
   },
   {
@@ -11027,8 +10792,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -14.3,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -14.2,
     "is_underpriced": false
   },
   {
@@ -11074,8 +10839,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -6.4,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -6.3,
     "is_underpriced": false
   },
   {
@@ -11121,8 +10886,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -6.3,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -6.2,
     "is_underpriced": false
   },
   {
@@ -11161,8 +10926,8 @@
     "total_project_cost_eur": 41250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
     "price_pct_vs_median": -0.6,
     "is_underpriced": false
   },
@@ -11203,8 +10968,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -3.1,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -3.0,
     "is_underpriced": false
   },
   {
@@ -11249,9 +11014,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": 0.1,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
@@ -11297,8 +11062,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -8.9,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -8.8,
     "is_underpriced": false
   },
   {
@@ -11344,8 +11109,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -8.6,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -8.5,
     "is_underpriced": false
   },
   {
@@ -11391,8 +11156,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -8.6,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -8.5,
     "is_underpriced": false
   },
   {
@@ -11432,8 +11197,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -8.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -8.3,
     "is_underpriced": false
   },
   {
@@ -11479,8 +11244,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -8.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -8.3,
     "is_underpriced": false
   },
   {
@@ -11526,8 +11291,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -2.9,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -2.7,
     "is_underpriced": false
   },
   {
@@ -11573,8 +11338,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": -0.3,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": -0.1,
     "is_underpriced": false
   },
   {
@@ -11620,8 +11385,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 0.0,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 0.1,
     "is_underpriced": false
   },
   {
@@ -11667,8 +11432,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 0.0,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 0.1,
     "is_underpriced": false
   },
   {
@@ -11714,8 +11479,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 0.0,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 0.1,
     "is_underpriced": false
   },
   {
@@ -11760,9 +11525,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": 33.2,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": 32.8,
     "is_underpriced": false
   },
   {
@@ -11801,9 +11566,9 @@
     "total_project_cost_eur": 46350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 61,
-    "market_median_eur": 38750,
-    "price_pct_vs_median": -7.5,
+    "market_sample_size": 62,
+    "market_median_eur": 38325,
+    "price_pct_vs_median": -6.5,
     "is_underpriced": false
   },
   {
@@ -11849,8 +11614,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 2.9,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 3.0,
     "is_underpriced": false
   },
   {
@@ -11890,8 +11655,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 2.9,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 3.0,
     "is_underpriced": false
   },
   {
@@ -11930,9 +11695,9 @@
     "total_project_cost_eur": 46450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 59,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": 44.1,
+    "market_sample_size": 60,
+    "market_median_eur": 25180,
+    "price_pct_vs_median": 42.8,
     "is_underpriced": false
   },
   {
@@ -11978,8 +11743,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 5.3,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 5.5,
     "is_underpriced": false
   },
   {
@@ -12025,8 +11790,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 5.7,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 5.9,
     "is_underpriced": false
   },
   {
@@ -12066,8 +11831,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 5.7,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 5.9,
     "is_underpriced": false
   },
   {
@@ -12113,8 +11878,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 5.9,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 6.0,
     "is_underpriced": false
   },
   {
@@ -12160,8 +11925,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": 15.7,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": 15.8,
     "is_underpriced": false
   },
   {
@@ -12201,8 +11966,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": 15.7,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": 15.8,
     "is_underpriced": false
   },
   {
@@ -12248,8 +12013,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 7.3,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 7.4,
     "is_underpriced": false
   },
   {
@@ -12295,8 +12060,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 8.3,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 8.5,
     "is_underpriced": false
   },
   {
@@ -12342,8 +12107,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 8.6,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 8.8,
     "is_underpriced": false
   },
   {
@@ -12389,8 +12154,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 8.6,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 8.8,
     "is_underpriced": false
   },
   {
@@ -12429,9 +12194,9 @@
     "total_project_cost_eur": 48400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": 22.6,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": 22.5,
     "is_underpriced": false
   },
   {
@@ -12477,8 +12242,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 11.0,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 11.2,
     "is_underpriced": false
   },
   {
@@ -12524,8 +12289,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 11.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 11.6,
     "is_underpriced": false
   },
   {
@@ -12571,8 +12336,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 11.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 11.6,
     "is_underpriced": false
   },
   {
@@ -12618,8 +12383,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 11.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 11.6,
     "is_underpriced": false
   },
   {
@@ -12665,8 +12430,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 11.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 11.6,
     "is_underpriced": false
   },
   {
@@ -12712,8 +12477,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 13.0,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 13.2,
     "is_underpriced": false
   },
   {
@@ -12759,8 +12524,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 14.3,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 14.5,
     "is_underpriced": false
   },
   {
@@ -12806,8 +12571,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 14.3,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 14.5,
     "is_underpriced": false
   },
   {
@@ -12853,8 +12618,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 14.3,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 14.5,
     "is_underpriced": false
   },
   {
@@ -12900,8 +12665,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 14.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 14.6,
     "is_underpriced": false
   },
   {
@@ -12947,8 +12712,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 14.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 14.6,
     "is_underpriced": false
   },
   {
@@ -12994,8 +12759,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 14.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 14.6,
     "is_underpriced": false
   },
   {
@@ -13041,8 +12806,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 20.2,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 20.4,
     "is_underpriced": false
   },
   {
@@ -13082,8 +12847,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 20.2,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 20.4,
     "is_underpriced": false
   },
   {
@@ -13129,8 +12894,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 21.6,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 21.8,
     "is_underpriced": false
   },
   {
@@ -13176,8 +12941,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 25.9,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 26.1,
     "is_underpriced": false
   },
   {
@@ -13223,8 +12988,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 26.1,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 26.2,
     "is_underpriced": false
   },
   {
@@ -13270,8 +13035,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 28.4,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 28.6,
     "is_underpriced": false
   },
   {
@@ -13311,8 +13076,49 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 28.8,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 29.0,
+    "is_underpriced": false
+  },
+  {
+    "title": "Ford Transit 350 2.2 TDCI L2H2 Ambiente",
+    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2425339695-ford-transit-350-2-2-tdci-l2h2-ambiente",
+    "source": "marktplaats",
+    "country": "nl",
+    "year": 2016,
+    "km": 154399,
+    "price_eur": 9750.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": "bestelwagen",
+    "weight_kg": null,
+    "remarks": "Ford transit 350 2.2 Tdci l2h2 ambiente kenteken: vz-179-t merk: ford model: transit apk tot: 28-07-2027 tellerstand: 154399 km carrosserievorm: bestel aantal deuren: 5 brandstofsoort: diesel bouwjaar",
+    "images": [
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b066e6b3-934f-4f68-85db-2fde843dba2d?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8c4f77e4-72e9-413c-b060-1be5c35dd8fd?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/43ed7d36-751d-4053-859e-a5e42220e585?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/169b783c-c274-46aa-9d3e-eaa2d9be09f1?rule=ecg_mp_eps$_82.jpg"
+    ],
+    "vat_hint": null,
+    "model_group": "ford_transit_l2h2",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "transit",
+    "score": 55,
+    "vat_scheme": "unknown",
+    "price_gross_eur": 9750,
+    "vat_evidence": "no VAT signal",
+    "vat_confidence": "low",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 20250.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 22,
+    "market_median_eur": 9600,
+    "price_pct_vs_median": 1.6,
     "is_underpriced": false
   },
   {
@@ -13351,9 +13157,9 @@
     "total_project_cost_eur": 24450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": -11.8,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": -10.6,
     "is_underpriced": false
   },
   {
@@ -13392,9 +13198,9 @@
     "total_project_cost_eur": 24450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": -11.8,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": -10.6,
     "is_underpriced": false
   },
   {
@@ -13433,9 +13239,56 @@
     "total_project_cost_eur": 25195.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 34,
-    "market_median_eur": 13950,
-    "price_pct_vs_median": 5.3,
+    "market_sample_size": 51,
+    "market_median_eur": 13500,
+    "price_pct_vs_median": 8.9,
+    "is_underpriced": false
+  },
+  {
+    "title": "Ford Transit 2.0 TDCI 165PK L2H2 Airco Cruise Control Bluetooth Parkeersensoren Voor achter",
+    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2021-diesel-107568",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 107583,
+    "price_eur": 14745.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/f7af4b0c-9e04-468d-89d7-1cef46386327/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/0381f223-e448-42a5-ab77-046334b599d5/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/d8986219-8471-4ecb-822f-0c39e95da68c/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/6635bbd2-a9b0-4d24-b233-aa4547d1f6d7/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "ford_transit_l2h2",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "transit",
+    "score": 55,
+    "vat_scheme": "excl",
+    "price_gross_eur": 17841,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 25245.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (21,516/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": -14.5,
     "is_underpriced": false
   },
   {
@@ -13474,9 +13327,103 @@
     "total_project_cost_eur": 25350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 52,
-    "market_median_eur": 16644,
-    "price_pct_vs_median": -10.8,
+    "market_sample_size": 70,
+    "market_median_eur": 16464,
+    "price_pct_vs_median": -9.8,
+    "is_underpriced": false
+  },
+  {
+    "title": "Ford Transit 350 2.0 TDCI L2H2 Airco Cruise Camera Euro 6",
+    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2473040135-ford-transit-350-2-0-tdci-l2h2-airco-cruise-camera-euro-6",
+    "source": "marktplaats",
+    "country": "nl",
+    "year": 2021,
+    "km": 118961,
+    "price_eur": 14950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": "bestelwagen",
+    "weight_kg": null,
+    "remarks": "Ford transit 350 2.0 Tdci l2h2 airco cruise camera euro 6 kenteken: vln-65-v merk: ford model: transit apk tot: 27-09-2027 tellerstand: 118961 km carrosserievorm: bestel aantal deuren: 5 brandstofsoor",
+    "images": [
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f0507131-5265-4a39-aca3-3b470495e0ae?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c9573d15-8dc8-49d9-88e4-8c66a6e1023d?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b6dffbae-669d-434b-ad82-85b73713923b?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b4d9d808-a133-4c8f-98ee-d7a95b962444?rule=ecg_mp_eps$_82.jpg"
+    ],
+    "vat_hint": null,
+    "model_group": "ford_transit_l2h2",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "transit",
+    "score": 55,
+    "vat_scheme": "unknown",
+    "price_gross_eur": 14950,
+    "vat_evidence": "no VAT signal",
+    "vat_confidence": "low",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 25450.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (23,792/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": -13.3,
+    "is_underpriced": false
+  },
+  {
+    "title": "Ford Transit L2H2 Trend 122887 km bj 2021 (bj 2021)",
+    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2467548848-ford-transit-l2h2-trend-122887-km-bj-2021-bj-2021",
+    "source": "marktplaats",
+    "country": "nl",
+    "year": 2021,
+    "km": 122887,
+    "price_eur": 15450.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": "bestelwagen",
+    "weight_kg": null,
+    "remarks": "Deze ford transit van 2021 heeft voor een bankje en een stoel de auto is voorzien van meerdere standaard opties zie optielijst deze auto mag 2450 kg trekken dit is een lengte 2 hoogte 2 trend uitvoeri",
+    "images": [
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f6d59106-a3be-408a-8b39-fec0c3d902da?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2f22209b-4478-4b9f-b198-af51be01c49c?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/23f9e98f-449d-4593-b3b0-0ca8e0a1c852?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3ade5f4b-0991-44f5-9437-8786d45ee6a5?rule=ecg_mp_eps$_82.jpg"
+    ],
+    "vat_hint": null,
+    "model_group": "ford_transit_l2h2",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "transit",
+    "score": 55,
+    "vat_scheme": "unknown",
+    "price_gross_eur": 15450,
+    "vat_evidence": "no VAT signal",
+    "vat_confidence": "low",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 25950.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (24,577/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": -10.4,
     "is_underpriced": false
   },
   {
@@ -13521,9 +13468,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": -13.7,
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": -7.8,
     "is_underpriced": false
   },
   {
@@ -13568,9 +13515,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 52,
-    "market_median_eur": 16644,
-    "price_pct_vs_median": -4.2,
+    "market_sample_size": 70,
+    "market_median_eur": 16464,
+    "price_pct_vs_median": -3.1,
     "is_underpriced": false
   },
   {
@@ -13609,9 +13556,9 @@
     "total_project_cost_eur": 26987.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": 4.2,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": 5.7,
     "is_underpriced": false
   },
   {
@@ -13656,9 +13603,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": -8.8,
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": -2.6,
     "is_underpriced": false
   },
   {
@@ -13703,9 +13650,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": 6.8,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": 8.3,
     "is_underpriced": false
   },
   {
@@ -13744,9 +13691,9 @@
     "total_project_cost_eur": 27450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": 7.1,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": 8.7,
     "is_underpriced": false
   },
   {
@@ -13826,9 +13773,56 @@
     "total_project_cost_eur": 27750.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 52,
-    "market_median_eur": 16644,
-    "price_pct_vs_median": 3.6,
+    "market_sample_size": 70,
+    "market_median_eur": 16464,
+    "price_pct_vs_median": 4.8,
+    "is_underpriced": false
+  },
+  {
+    "title": "Ford Transit L2H2 FULL EQUIPEMENT (bj 2022)",
+    "url": "https://www.2dehands.be/v/auto-s/bestelwagens-en-lichte-vracht/m2475580081-ford-transit-l2h2-full-equipement-bj-2022",
+    "source": "2dehands",
+    "country": "be",
+    "year": 2022,
+    "km": 114083,
+    "price_eur": 17999.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": "bestelwagen",
+    "weight_kg": null,
+    "remarks": "Ford transit l2h2 full equipement btw: de getoonde prijs is inclusief btw opties en accessoires comfort airconditioning lederen stuurwiel middenarmsteun multifunctioneel stuur exterieur elektrische ru",
+    "images": [
+      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/07e948c5-e33e-4518-87e5-28d8685b35d7?rule=ecg_mp_eps$_82.jpg",
+      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/bda3fa88-6971-4099-b112-897eb386ce15?rule=ecg_mp_eps$_82.jpg",
+      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/02033f9f-5d5c-4a6d-986f-6dbad23019fc?rule=ecg_mp_eps$_82.jpg",
+      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/ae215ab6-b2a1-46b2-a87a-3a696c302789?rule=ecg_mp_eps$_82.jpg"
+    ],
+    "vat_hint": null,
+    "model_group": "ford_transit_l2h2",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "transit",
+    "score": 55,
+    "vat_scheme": "incl",
+    "price_gross_eur": 17999,
+    "vat_evidence": "text: incl. btw / inkl. mwst",
+    "vat_confidence": "high",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 28499.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (28,520/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 83,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": -13.0,
     "is_underpriced": false
   },
   {
@@ -13873,9 +13867,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": 2.6,
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": 9.6,
     "is_underpriced": false
   },
   {
@@ -13914,9 +13908,9 @@
     "total_project_cost_eur": 29400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": 19.4,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": 21.2,
     "is_underpriced": false
   },
   {
@@ -13961,9 +13955,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": 5.8,
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": 13.0,
     "is_underpriced": false
   },
   {
@@ -14008,9 +14002,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": 8.0,
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": 15.4,
     "is_underpriced": false
   },
   {
@@ -14049,9 +14043,9 @@
     "total_project_cost_eur": 30450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 44,
-    "market_median_eur": 15825,
-    "price_pct_vs_median": 26.1,
+    "market_sample_size": 62,
+    "market_median_eur": 15600,
+    "price_pct_vs_median": 27.9,
     "is_underpriced": false
   },
   {
@@ -14090,9 +14084,9 @@
     "total_project_cost_eur": 30490.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 31,
-    "market_median_eur": 19990,
-    "price_pct_vs_median": 0.0,
+    "market_sample_size": 32,
+    "market_median_eur": 18970,
+    "price_pct_vs_median": 5.4,
     "is_underpriced": false
   },
   {
@@ -14131,9 +14125,9 @@
     "total_project_cost_eur": 35400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": 35.1,
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": 44.3,
     "is_underpriced": false
   },
   {
@@ -14178,9 +14172,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 53,
-    "market_median_eur": 22750,
-    "price_pct_vs_median": 9.5,
+    "market_sample_size": 75,
+    "market_median_eur": 22445,
+    "price_pct_vs_median": 10.9,
     "is_underpriced": false
   },
   {
@@ -14219,9 +14213,9 @@
     "total_project_cost_eur": 36400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 56,
-    "market_median_eur": 22150,
-    "price_pct_vs_median": 16.9,
+    "market_sample_size": 83,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": 25.1,
     "is_underpriced": false
   },
   {
@@ -14260,9 +14254,9 @@
     "total_project_cost_eur": 40350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": 15.0,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": 20.6,
     "is_underpriced": false
   },
   {
@@ -14307,9 +14301,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": 15.2,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": 20.8,
     "is_underpriced": false
   },
   {
@@ -14348,9 +14342,9 @@
     "total_project_cost_eur": 42450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": 23.1,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": 29.1,
     "is_underpriced": false
   },
   {
@@ -14389,9 +14383,9 @@
     "total_project_cost_eur": 43400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 53,
-    "market_median_eur": 22750,
-    "price_pct_vs_median": 44.6,
+    "market_sample_size": 75,
+    "market_median_eur": 22445,
+    "price_pct_vs_median": 46.6,
     "is_underpriced": false
   },
   {
@@ -14471,9 +14465,9 @@
     "total_project_cost_eur": 20250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 54,
-    "market_median_eur": 10600,
-    "price_pct_vs_median": -8.0,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": -9.9,
     "is_underpriced": false
   },
   {
@@ -14512,50 +14506,50 @@
     "total_project_cost_eur": 21400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 39,
-    "market_median_eur": 10750,
-    "price_pct_vs_median": 1.4,
+    "market_sample_size": 41,
+    "market_median_eur": 10900,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
-    "title": "Opel Movano 2.3 CDTI BiTurbo L2H2 170PK automaat camera euro",
-    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2469589165-opel-movano-2-3-cdti-biturbo-l2h2-170pk-automaat-camera-euro",
-    "source": "marktplaats",
+    "title": "Citro\u00ebn Jumper 2.0 HDI 130 pk L2H2 Navi, Airco, Ideaal voor",
+    "url": "https://www.regeljelease.nl/voertuig/citroen-jumper-2017-diesel-827405",
+    "source": "regeljelease",
     "country": "nl",
-    "year": 2018,
-    "km": 145451,
-    "price_eur": 11950.0,
+    "year": 2017,
+    "km": 106365,
+    "price_eur": 11850.0,
     "seats": null,
     "emission_standard": null,
-    "body_type": "bestelwagen",
+    "body_type": null,
     "weight_kg": null,
-    "remarks": "De complete onderhoudshistorie is online aanwezig! Algemene informatie carrosserievorm: bestelauto kleur: wit technische informatie vermogen: 125 kw (170 pk) prestaties topsnelheid: 160 km/u maten en",
+    "remarks": "",
     "images": [
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0ab44444-efd8-4629-8cde-07d1e9d06142?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aab40220-4d5f-4233-8281-af12acaf9d00?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/32b51571-8560-41df-acae-1a586d2e162e?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e60ed986-c4b0-49ef-96cf-8305d9074624?rule=ecg_mp_eps$_82.jpg"
+      "https://cdn1.tt.regeljelease.nl/images/f63c47bc-8cf5-4126-b53a-a8c070fb0273/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/7816b188-03db-4c55-9dcf-e00dc5b0fb07/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/d3c79354-969d-450f-9015-ee4f1120a040/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/28ffad6e-2343-4d34-967a-486124adc50e/full.jpg?width=760"
     ],
     "vat_hint": null,
-    "model_group": "renault_master_grp",
+    "model_group": "psa_l1l2h1",
     "variant": "L2H2",
     "classification_confidence": "high",
-    "matched_token": "movano",
+    "matched_token": "jumper",
     "score": 53,
-    "vat_scheme": "unknown",
-    "price_gross_eur": 11950,
-    "vat_evidence": "no VAT signal",
-    "vat_confidence": "low",
+    "vat_scheme": "excl",
+    "price_gross_eur": 14338,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
     "est_conversion_cost_eur": 10500,
     "est_conversion_cost_low_eur": 7000,
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
-    "total_project_cost_eur": 22450.0,
+    "total_project_cost_eur": 22350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 13915,
-    "price_pct_vs_median": -14.1,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": 9.5,
     "is_underpriced": false
   },
   {
@@ -14600,9 +14594,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 13300,
-    "price_pct_vs_median": -6.8,
+    "market_sample_size": 88,
+    "market_median_eur": 13234,
+    "price_pct_vs_median": -6.3,
     "is_underpriced": false
   },
   {
@@ -14641,7 +14635,7 @@
     "total_project_cost_eur": 23450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 74,
+    "market_sample_size": 77,
     "market_median_eur": 11950,
     "price_pct_vs_median": 8.4,
     "is_underpriced": false
@@ -14682,7 +14676,7 @@
     "total_project_cost_eur": 23750.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 74,
+    "market_sample_size": 77,
     "market_median_eur": 11950,
     "price_pct_vs_median": 10.9,
     "is_underpriced": false
@@ -14723,9 +14717,9 @@
     "total_project_cost_eur": 23850.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": -6.3,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": -4.6,
     "is_underpriced": false
   },
   {
@@ -14764,9 +14758,9 @@
     "total_project_cost_eur": 24000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -12.6,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": -11.2,
     "is_underpriced": false
   },
   {
@@ -14811,9 +14805,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": -2.8,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": -1.0,
     "is_underpriced": false
   },
   {
@@ -14858,9 +14852,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": -12.7,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": -12.4,
     "is_underpriced": false
   },
   {
@@ -14905,9 +14899,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": -12.7,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": -12.4,
     "is_underpriced": false
   },
   {
@@ -14952,9 +14946,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": -2.5,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": -0.7,
     "is_underpriced": false
   },
   {
@@ -14993,9 +14987,9 @@
     "total_project_cost_eur": 24415.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": -12.6,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": -12.3,
     "is_underpriced": false
   },
   {
@@ -15034,7 +15028,7 @@
     "total_project_cost_eur": 24450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 74,
+    "market_sample_size": 77,
     "market_median_eur": 11950,
     "price_pct_vs_median": 16.7,
     "is_underpriced": false
@@ -15081,9 +15075,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -9.7,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": -8.2,
     "is_underpriced": false
   },
   {
@@ -15128,9 +15122,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -9.5,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": -8.1,
     "is_underpriced": false
   },
   {
@@ -15175,9 +15169,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -9.4,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": -7.9,
     "is_underpriced": false
   },
   {
@@ -15222,9 +15216,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": -9.3,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": -9.0,
     "is_underpriced": false
   },
   {
@@ -15263,9 +15257,9 @@
     "total_project_cost_eur": 25250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 27,
-    "market_median_eur": 11900,
-    "price_pct_vs_median": 23.9,
+    "market_sample_size": 26,
+    "market_median_eur": 11925,
+    "price_pct_vs_median": 23.7,
     "is_underpriced": false
   },
   {
@@ -15310,9 +15304,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 13300,
-    "price_pct_vs_median": 12.0,
+    "market_sample_size": 88,
+    "market_median_eur": 13234,
+    "price_pct_vs_median": 12.6,
     "is_underpriced": false
   },
   {
@@ -15351,9 +15345,9 @@
     "total_project_cost_eur": 25440.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
-    "price_pct_vs_median": -0.0,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
+    "price_pct_vs_median": -0.1,
     "is_underpriced": false
   },
   {
@@ -15398,8 +15392,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
     "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
@@ -15439,9 +15433,9 @@
     "total_project_cost_eur": 25450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 13915,
-    "price_pct_vs_median": 7.4,
+    "market_sample_size": 64,
+    "market_median_eur": 14182,
+    "price_pct_vs_median": 5.4,
     "is_underpriced": false
   },
   {
@@ -15480,9 +15474,9 @@
     "total_project_cost_eur": 25495.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 54,
-    "market_median_eur": 10600,
-    "price_pct_vs_median": 41.5,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": 38.5,
     "is_underpriced": false
   },
   {
@@ -15521,9 +15515,9 @@
     "total_project_cost_eur": 25499.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": -5.8,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": -5.5,
     "is_underpriced": false
   },
   {
@@ -15562,9 +15556,9 @@
     "total_project_cost_eur": 25950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 84,
-    "market_median_eur": 13300,
-    "price_pct_vs_median": 16.2,
+    "market_sample_size": 88,
+    "market_median_eur": 13234,
+    "price_pct_vs_median": 16.7,
     "is_underpriced": false
   },
   {
@@ -15603,9 +15597,9 @@
     "total_project_cost_eur": 25950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 13915,
-    "price_pct_vs_median": 11.0,
+    "market_sample_size": 64,
+    "market_median_eur": 14182,
+    "price_pct_vs_median": 8.9,
     "is_underpriced": false
   },
   {
@@ -15691,9 +15685,9 @@
     "total_project_cost_eur": 26350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": -0.5,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": -0.2,
     "is_underpriced": false
   },
   {
@@ -15738,9 +15732,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 63,
-    "market_median_eur": 13915,
-    "price_pct_vs_median": 14.3,
+    "market_sample_size": 64,
+    "market_median_eur": 14182,
+    "price_pct_vs_median": 12.1,
     "is_underpriced": false
   },
   {
@@ -15826,9 +15820,9 @@
     "total_project_cost_eur": 26450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": 11.9,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": 14.0,
     "is_underpriced": false
   },
   {
@@ -15873,9 +15867,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": -4.8,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": -3.2,
     "is_underpriced": false
   },
   {
@@ -15914,7 +15908,7 @@
     "total_project_cost_eur": 26450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 42,
+    "market_sample_size": 44,
     "market_median_eur": 11975,
     "price_pct_vs_median": 33.2,
     "is_underpriced": false
@@ -15955,9 +15949,9 @@
     "total_project_cost_eur": 26944.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": -13.2,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": -13.1,
     "is_underpriced": false
   },
   {
@@ -15996,9 +15990,9 @@
     "total_project_cost_eur": 26944.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": -13.2,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": -13.1,
     "is_underpriced": false
   },
   {
@@ -16037,9 +16031,9 @@
     "total_project_cost_eur": 26944.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": 6.4,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": 8.2,
     "is_underpriced": false
   },
   {
@@ -16078,9 +16072,9 @@
     "total_project_cost_eur": 26950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": 6.5,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": 8.2,
     "is_underpriced": false
   },
   {
@@ -16125,9 +16119,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": 6.5,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": 8.2,
     "is_underpriced": false
   },
   {
@@ -16166,9 +16160,9 @@
     "total_project_cost_eur": 26950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": 3.3,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": 3.6,
     "is_underpriced": false
   },
   {
@@ -16213,9 +16207,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 0.0,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 1.7,
     "is_underpriced": false
   },
   {
@@ -16260,9 +16254,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": 6.1,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": 6.5,
     "is_underpriced": false
   },
   {
@@ -16307,8 +16301,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": -11.0,
     "is_underpriced": false
   },
@@ -16359,8 +16353,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": -10.8,
     "is_underpriced": false
   },
@@ -16406,8 +16400,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": -10.5,
     "is_underpriced": false
   },
@@ -16447,9 +16441,9 @@
     "total_project_cost_eur": 27950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 4.2,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 5.9,
     "is_underpriced": false
   },
   {
@@ -16535,9 +16529,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": -5.5,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": -5.4,
     "is_underpriced": false
   },
   {
@@ -16582,9 +16576,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 7.2,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 9.0,
     "is_underpriced": false
   },
   {
@@ -16623,8 +16617,8 @@
     "total_project_cost_eur": 28500.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
     "price_pct_vs_median": 20.4,
     "is_underpriced": false
   },
@@ -16670,7 +16664,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 74,
+    "market_sample_size": 77,
     "market_median_eur": 11950,
     "price_pct_vs_median": 54.4,
     "is_underpriced": false
@@ -16711,50 +16705,9 @@
     "total_project_cost_eur": 29350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 84,
-    "market_median_eur": 14945,
+    "market_sample_size": 86,
+    "market_median_eur": 14950,
     "price_pct_vs_median": 26.1,
-    "is_underpriced": false
-  },
-  {
-    "title": "Fiat Ducato 2.2 MultiJet 140 S&S L2H2 3.5t",
-    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2023-diesel-157079",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2023,
-    "km": 37966,
-    "price_eur": 18899.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/73532633-1fe4-46fd-890f-e181fba41037/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/dec769f4-fba4-4b40-a835-67e6c00964cf/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/fa1d5b77-58e0-4ee8-b703-6a9774c01b63/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/66362a73-e024-4104-a010-84483ceb3b9e/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "psa_l1l2h1",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "ducato",
-    "score": 53,
-    "vat_scheme": "excl",
-    "price_gross_eur": 22868,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 29399.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": -0.3,
     "is_underpriced": false
   },
   {
@@ -16799,9 +16752,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": -0.3,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": -0.1,
     "is_underpriced": false
   },
   {
@@ -16840,9 +16793,9 @@
     "total_project_cost_eur": 29450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": 33.0,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": 35.4,
     "is_underpriced": false
   },
   {
@@ -16887,7 +16840,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": -4.8,
     "is_underpriced": false
@@ -16969,7 +16922,7 @@
     "total_project_cost_eur": 30450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": 0.3,
     "is_underpriced": false
@@ -17010,9 +16963,9 @@
     "total_project_cost_eur": 30490.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 13915,
-    "price_pct_vs_median": 43.7,
+    "market_sample_size": 64,
+    "market_median_eur": 14182,
+    "price_pct_vs_median": 41.0,
     "is_underpriced": false
   },
   {
@@ -17057,9 +17010,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 24.2,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 26.3,
     "is_underpriced": false
   },
   {
@@ -17104,9 +17057,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": -4.1,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": -5.7,
     "is_underpriced": false
   },
   {
@@ -17151,9 +17104,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": -4.1,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": -5.7,
     "is_underpriced": false
   },
   {
@@ -17198,9 +17151,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": -3.9,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": -5.5,
     "is_underpriced": false
   },
   {
@@ -17239,9 +17192,9 @@
     "total_project_cost_eur": 32244.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": 14.7,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": 14.9,
     "is_underpriced": false
   },
   {
@@ -17280,9 +17233,9 @@
     "total_project_cost_eur": 32449.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 0.5,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": -1.2,
     "is_underpriced": false
   },
   {
@@ -17321,9 +17274,9 @@
     "total_project_cost_eur": 32450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
-    "price_pct_vs_median": 15.6,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
+    "price_pct_vs_median": 15.5,
     "is_underpriced": false
   },
   {
@@ -17362,9 +17315,9 @@
     "total_project_cost_eur": 32990.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 2.9,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 1.2,
     "is_underpriced": false
   },
   {
@@ -17403,9 +17356,9 @@
     "total_project_cost_eur": 33000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": 18.7,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": 18.9,
     "is_underpriced": false
   },
   {
@@ -17450,7 +17403,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -8.1,
     "is_underpriced": false
@@ -17497,7 +17450,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": -7.5,
     "is_underpriced": false
@@ -17538,9 +17491,9 @@
     "total_project_cost_eur": 33400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 4.8,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 3.1,
     "is_underpriced": false
   },
   {
@@ -17576,9 +17529,9 @@
     "total_project_cost_eur": 34000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": 24.0,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": 24.2,
     "is_underpriced": false
   },
   {
@@ -17628,7 +17581,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": 20.1,
     "is_underpriced": false
@@ -17669,9 +17622,9 @@
     "total_project_cost_eur": 35029.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 74,
-    "market_median_eur": 26200,
-    "price_pct_vs_median": -6.4,
+    "market_sample_size": 73,
+    "market_median_eur": 26400,
+    "price_pct_vs_median": -7.1,
     "is_underpriced": false
   },
   {
@@ -17716,7 +17669,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": 24.4,
     "is_underpriced": false
@@ -17757,7 +17710,7 @@
     "total_project_cost_eur": 35250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": 24.4,
     "is_underpriced": false
@@ -17804,8 +17757,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": 30.3,
     "is_underpriced": false
   },
@@ -17845,9 +17798,9 @@
     "total_project_cost_eur": 35250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 57,
-    "market_median_eur": 22950,
-    "price_pct_vs_median": 7.8,
+    "market_sample_size": 56,
+    "market_median_eur": 23225,
+    "price_pct_vs_median": 6.6,
     "is_underpriced": false
   },
   {
@@ -17892,9 +17845,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 48.7,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 51.1,
     "is_underpriced": false
   },
   {
@@ -17939,9 +17892,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 48.7,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 51.1,
     "is_underpriced": false
   },
   {
@@ -17980,7 +17933,7 @@
     "total_project_cost_eur": 35400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": 25.1,
     "is_underpriced": false
@@ -18021,9 +17974,9 @@
     "total_project_cost_eur": 35450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": 61.5,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": 64.1,
     "is_underpriced": false
   },
   {
@@ -18062,9 +18015,9 @@
     "total_project_cost_eur": 35450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 14.2,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 12.3,
     "is_underpriced": false
   },
   {
@@ -18103,7 +18056,7 @@
     "total_project_cost_eur": 35950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 2.8,
     "is_underpriced": false
@@ -18150,7 +18103,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 4.8,
     "is_underpriced": false
@@ -18191,9 +18144,9 @@
     "total_project_cost_eur": 36900.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": -3.0,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": -3.8,
     "is_underpriced": false
   },
   {
@@ -18232,7 +18185,7 @@
     "total_project_cost_eur": 36944.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 6.8,
     "is_underpriced": false
@@ -18273,9 +18226,9 @@
     "total_project_cost_eur": 36945.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 35,
-    "market_median_eur": 26445,
-    "price_pct_vs_median": 0.0,
+    "market_sample_size": 32,
+    "market_median_eur": 27075,
+    "price_pct_vs_median": -2.3,
     "is_underpriced": false
   },
   {
@@ -18314,9 +18267,9 @@
     "total_project_cost_eur": 37000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": -2.6,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": -3.4,
     "is_underpriced": false
   },
   {
@@ -18361,9 +18314,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 22.2,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 20.2,
     "is_underpriced": false
   },
   {
@@ -18402,9 +18355,9 @@
     "total_project_cost_eur": 37395.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": -1.2,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": -2.0,
     "is_underpriced": false
   },
   {
@@ -18443,7 +18396,7 @@
     "total_project_cost_eur": 37445.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 8.9,
     "is_underpriced": false
@@ -18490,9 +18443,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 74,
-    "market_median_eur": 26200,
-    "price_pct_vs_median": 3.0,
+    "market_sample_size": 73,
+    "market_median_eur": 26400,
+    "price_pct_vs_median": 2.2,
     "is_underpriced": false
   },
   {
@@ -18531,9 +18484,9 @@
     "total_project_cost_eur": 37950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 25.7,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 23.5,
     "is_underpriced": false
   },
   {
@@ -18572,9 +18525,9 @@
     "total_project_cost_eur": 38100.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": 1.4,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": 0.6,
     "is_underpriced": false
   },
   {
@@ -18619,7 +18572,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 12.7,
     "is_underpriced": false
@@ -18660,9 +18613,9 @@
     "total_project_cost_eur": 38450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 39,
-    "market_median_eur": 10750,
-    "price_pct_vs_median": 160.0,
+    "market_sample_size": 41,
+    "market_median_eur": 10900,
+    "price_pct_vs_median": 156.4,
     "is_underpriced": false
   },
   {
@@ -18701,9 +18654,9 @@
     "total_project_cost_eur": 38450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 27.9,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 25.8,
     "is_underpriced": false
   },
   {
@@ -18742,9 +18695,9 @@
     "total_project_cost_eur": 38700.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": 3.6,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": 2.8,
     "is_underpriced": false
   },
   {
@@ -18783,9 +18736,9 @@
     "total_project_cost_eur": 39350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 32.1,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 29.8,
     "is_underpriced": false
   },
   {
@@ -18824,7 +18777,7 @@
     "total_project_cost_eur": 39444.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 16.9,
     "is_underpriced": false
@@ -18865,9 +18818,9 @@
     "total_project_cost_eur": 40000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 35.0,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 32.8,
     "is_underpriced": false
   },
   {
@@ -18906,7 +18859,7 @@
     "total_project_cost_eur": 40190.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 20.0,
     "is_underpriced": false
@@ -18947,9 +18900,9 @@
     "total_project_cost_eur": 40450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 35,
-    "market_median_eur": 26445,
-    "price_pct_vs_median": 13.3,
+    "market_sample_size": 32,
+    "market_median_eur": 27075,
+    "price_pct_vs_median": 10.6,
     "is_underpriced": false
   },
   {
@@ -18988,7 +18941,7 @@
     "total_project_cost_eur": 40945.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 23.0,
     "is_underpriced": false
@@ -19029,7 +18982,7 @@
     "total_project_cost_eur": 41450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 25.1,
     "is_underpriced": false
@@ -19070,7 +19023,7 @@
     "total_project_cost_eur": 42900.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 30.9,
     "is_underpriced": false
@@ -19111,7 +19064,7 @@
     "total_project_cost_eur": 44400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 73,
+    "market_sample_size": 77,
     "market_median_eur": 23800,
     "price_pct_vs_median": 42.4,
     "is_underpriced": false
@@ -19152,7 +19105,7 @@
     "total_project_cost_eur": 44400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 37.0,
     "is_underpriced": false
@@ -19193,7 +19146,7 @@
     "total_project_cost_eur": 44800.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 38.6,
     "is_underpriced": false
@@ -19234,7 +19187,7 @@
     "total_project_cost_eur": 48135.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 52.1,
     "is_underpriced": false
@@ -19275,9 +19228,9 @@
     "total_project_cost_eur": 50300.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": 46.2,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": 45.0,
     "is_underpriced": false
   },
   {
@@ -19316,7 +19269,7 @@
     "total_project_cost_eur": 51440.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 65.4,
     "is_underpriced": false
@@ -19357,9 +19310,9 @@
     "total_project_cost_eur": 51900.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": 52.1,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": 50.8,
     "is_underpriced": false
   },
   {
@@ -19398,9 +19351,9 @@
     "total_project_cost_eur": 52380.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": 53.9,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": 52.6,
     "is_underpriced": false
   },
   {
@@ -19439,9 +19392,9 @@
     "total_project_cost_eur": 53050.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": 56.3,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": 55.0,
     "is_underpriced": false
   },
   {
@@ -19480,9 +19433,9 @@
     "total_project_cost_eur": 53863.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": 59.3,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": 58.0,
     "is_underpriced": false
   },
   {
@@ -19521,9 +19474,9 @@
     "total_project_cost_eur": 54500.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": 61.7,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": 60.3,
     "is_underpriced": false
   },
   {
@@ -19562,9 +19515,9 @@
     "total_project_cost_eur": 55380.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 27218,
-    "price_pct_vs_median": 64.9,
+    "market_sample_size": 57,
+    "market_median_eur": 27445,
+    "price_pct_vs_median": 63.5,
     "is_underpriced": false
   },
   {
@@ -19603,9 +19556,9 @@
     "total_project_cost_eur": 55450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 80,
-    "market_median_eur": 14250,
-    "price_pct_vs_median": 215.4,
+    "market_sample_size": 83,
+    "market_median_eur": 13995,
+    "price_pct_vs_median": 221.2,
     "is_underpriced": false
   },
   {
@@ -19691,7 +19644,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": -4.6,
     "is_underpriced": false
@@ -19732,7 +19685,7 @@
     "total_project_cost_eur": 32350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": -0.2,
     "is_underpriced": false
@@ -19779,8 +19732,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
     "price_pct_vs_median": -4.8,
     "is_underpriced": false
   },
@@ -19820,8 +19773,8 @@
     "total_project_cost_eur": 32400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
     "price_pct_vs_median": -4.8,
     "is_underpriced": false
   },
@@ -19867,9 +19820,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": -11.9,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": -12.0,
     "is_underpriced": false
   },
   {
@@ -19961,9 +19914,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": -5.5,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": -5.6,
     "is_underpriced": false
   },
   {
@@ -20008,8 +19961,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
     "price_pct_vs_median": 3.4,
     "is_underpriced": false
   },
@@ -20055,7 +20008,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": -14.8,
     "is_underpriced": false
@@ -20096,9 +20049,9 @@
     "total_project_cost_eur": 34400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": -3.9,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": -4.0,
     "is_underpriced": false
   },
   {
@@ -20138,8 +20091,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 49,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": 9.4,
+    "market_median_eur": 21850,
+    "price_pct_vs_median": 9.6,
     "is_underpriced": false
   },
   {
@@ -20184,9 +20137,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": -11.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": -11.0,
     "is_underpriced": false
   },
   {
@@ -20272,7 +20225,7 @@
     "total_project_cost_eur": 35250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": 13.0,
     "is_underpriced": false
@@ -20319,9 +20272,50 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": -8.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": -8.0,
+    "is_underpriced": false
+  },
+  {
+    "title": "Volkswagen Crafter 35 2.0 TDI L3H3 Comfortline",
+    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2022-diesel-156028",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2022,
+    "km": 55235,
+    "price_eur": 24850.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/da680fc3-3615-4f6f-83bd-199c5f3cc67f/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/7546575d-b959-4dc4-8cf0-4fa5d5c8cf11/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/573e11f4-2100-4fa1-afc6-7e0e6685d87a/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/16d3a0d2-f875-417c-a7ab-7cbe59f2b4ee/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "vw_crafter_tge",
+    "variant": "L3H3",
+    "classification_confidence": "high",
+    "matched_token": "crafter",
+    "score": 51,
+    "vat_scheme": "excl",
+    "price_gross_eur": 30068,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 35350.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 109,
+    "market_median_eur": 25900,
+    "price_pct_vs_median": -4.1,
     "is_underpriced": false
   },
   {
@@ -20360,8 +20354,8 @@
     "total_project_cost_eur": 35390.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
     "price_pct_vs_median": 8.2,
     "is_underpriced": false
   },
@@ -20407,9 +20401,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": -8.4,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": -7.6,
     "is_underpriced": false
   },
   {
@@ -20454,7 +20448,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": -10.8,
     "is_underpriced": false
@@ -20501,7 +20495,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": -10.8,
     "is_underpriced": false
@@ -20589,8 +20583,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
     "price_pct_vs_median": 10.0,
     "is_underpriced": false
   },
@@ -20636,9 +20630,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": 2.5,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": 2.4,
     "is_underpriced": false
   },
   {
@@ -20677,8 +20671,8 @@
     "total_project_cost_eur": 36200.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
     "price_pct_vs_median": 11.7,
     "is_underpriced": false
   },
@@ -20724,7 +20718,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": -7.3,
     "is_underpriced": false
@@ -20765,7 +20759,7 @@
     "total_project_cost_eur": 36400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": 18.3,
     "is_underpriced": false
@@ -20806,7 +20800,7 @@
     "total_project_cost_eur": 36450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": 18.5,
     "is_underpriced": false
@@ -20847,9 +20841,9 @@
     "total_project_cost_eur": 36800.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
-    "price_pct_vs_median": 14.4,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
+    "price_pct_vs_median": 14.3,
     "is_underpriced": false
   },
   {
@@ -20888,9 +20882,9 @@
     "total_project_cost_eur": 37200.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 83,
-    "market_median_eur": 25900,
-    "price_pct_vs_median": 3.1,
+    "market_sample_size": 82,
+    "market_median_eur": 26100,
+    "price_pct_vs_median": 2.3,
     "is_underpriced": false
   },
   {
@@ -20935,9 +20929,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -13.5,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -13.6,
     "is_underpriced": false
   },
   {
@@ -20976,8 +20970,8 @@
     "total_project_cost_eur": 37250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 22999,
+    "market_sample_size": 91,
+    "market_median_eur": 23000,
     "price_pct_vs_median": 16.3,
     "is_underpriced": false
   },
@@ -21070,8 +21064,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
     "price_pct_vs_median": -13.2,
     "is_underpriced": false
   },
@@ -21117,9 +21111,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": -1.0,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": -0.2,
     "is_underpriced": false
   },
   {
@@ -21158,9 +21152,9 @@
     "total_project_cost_eur": 37450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": 8.4,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": 8.2,
     "is_underpriced": false
   },
   {
@@ -21205,9 +21199,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": 10.2,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": 10.0,
     "is_underpriced": false
   },
   {
@@ -21252,9 +21246,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 1.0,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 1.8,
     "is_underpriced": false
   },
   {
@@ -21299,9 +21293,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -9.8,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -9.9,
     "is_underpriced": false
   },
   {
@@ -21346,9 +21340,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 2.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 3.5,
     "is_underpriced": false
   },
   {
@@ -21393,9 +21387,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 2.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 3.5,
     "is_underpriced": false
   },
   {
@@ -21434,9 +21428,9 @@
     "total_project_cost_eur": 38400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 2.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 3.5,
     "is_underpriced": false
   },
   {
@@ -21481,9 +21475,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 2.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 3.5,
     "is_underpriced": false
   },
   {
@@ -21528,9 +21522,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 2.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 3.5,
     "is_underpriced": false
   },
   {
@@ -21575,9 +21569,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 2.9,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 3.7,
     "is_underpriced": false
   },
   {
@@ -21616,7 +21610,7 @@
     "total_project_cost_eur": 38450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 67,
+    "market_sample_size": 70,
     "market_median_eur": 21900,
     "price_pct_vs_median": 27.6,
     "is_underpriced": false
@@ -21663,7 +21657,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": 1.3,
     "is_underpriced": false
@@ -21711,8 +21705,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -11.1,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -11.0,
     "is_underpriced": false
   },
   {
@@ -21757,9 +21751,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 146,
-    "market_median_eur": 30925,
-    "price_pct_vs_median": -6.5,
+    "market_sample_size": 147,
+    "market_median_eur": 30950,
+    "price_pct_vs_median": -6.6,
     "is_underpriced": false
   },
   {
@@ -21798,9 +21792,9 @@
     "total_project_cost_eur": 39400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 6.3,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 7.2,
     "is_underpriced": false
   },
   {
@@ -21986,9 +21980,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 6.3,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 7.2,
     "is_underpriced": false
   },
   {
@@ -22033,9 +22027,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 6.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 7.6,
     "is_underpriced": false
   },
   {
@@ -22080,9 +22074,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 9.5,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 10.4,
     "is_underpriced": false
   },
   {
@@ -22127,9 +22121,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 10.0,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 10.9,
     "is_underpriced": false
   },
   {
@@ -22174,9 +22168,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 10.1,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 11.0,
     "is_underpriced": false
   },
   {
@@ -22215,7 +22209,7 @@
     "total_project_cost_eur": 40450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": 7.3,
     "is_underpriced": false
@@ -22303,7 +22297,7 @@
     "total_project_cost_eur": 40490.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 20,
+    "market_sample_size": 18,
     "market_median_eur": 30895,
     "price_pct_vs_median": -2.9,
     "is_underpriced": false
@@ -22351,8 +22345,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": -3.3,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": -3.2,
     "is_underpriced": false
   },
   {
@@ -22436,9 +22430,9 @@
     "total_project_cost_eur": 41950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": 15.7,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": 16.7,
     "is_underpriced": false
   },
   {
@@ -22483,7 +22477,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": 13.9,
     "is_underpriced": false
@@ -22530,7 +22524,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": 13.9,
     "is_underpriced": false
@@ -22624,7 +22618,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 76,
+    "market_sample_size": 74,
     "market_median_eur": 27925,
     "price_pct_vs_median": 21.6,
     "is_underpriced": false
@@ -22671,9 +22665,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 110,
-    "market_median_eur": 24870,
-    "price_pct_vs_median": 40.3,
+    "market_sample_size": 112,
+    "market_median_eur": 24900,
+    "price_pct_vs_median": 40.1,
     "is_underpriced": false
   },
   {
@@ -22719,8 +22713,8 @@
       }
     ],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": 9.2,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": 9.3,
     "is_underpriced": false
   },
   {
@@ -22760,8 +22754,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 128,
-    "market_median_eur": 31948,
-    "price_pct_vs_median": 12.4,
+    "market_median_eur": 31922,
+    "price_pct_vs_median": 12.5,
     "is_underpriced": false
   },
   {
@@ -22807,8 +22801,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 11.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 11.6,
     "is_underpriced": false
   },
   {
@@ -22854,8 +22848,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 11.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 11.6,
     "is_underpriced": false
   },
   {
@@ -22900,9 +22894,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 102,
-    "market_median_eur": 26920,
-    "price_pct_vs_median": 47.8,
+    "market_sample_size": 101,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": 47.4,
     "is_underpriced": false
   },
   {
@@ -22941,7 +22935,7 @@
     "total_project_cost_eur": 50400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 20,
+    "market_sample_size": 18,
     "market_median_eur": 30895,
     "price_pct_vs_median": 29.1,
     "is_underpriced": false
@@ -22983,8 +22977,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 14.5,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 14.6,
     "is_underpriced": false
   },
   {
@@ -23030,8 +23024,8 @@
       }
     ],
     "market_sample_size": 112,
-    "market_median_eur": 34900,
-    "price_pct_vs_median": 28.4,
+    "market_median_eur": 34850,
+    "price_pct_vs_median": 28.6,
     "is_underpriced": false
   },
   {
@@ -23070,9 +23064,9 @@
     "total_project_cost_eur": 26250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 34,
-    "market_median_eur": 13950,
-    "price_pct_vs_median": 12.9,
+    "market_sample_size": 51,
+    "market_median_eur": 13500,
+    "price_pct_vs_median": 16.7,
     "is_underpriced": false
   },
   {
@@ -23111,9 +23105,9 @@
     "total_project_cost_eur": 29350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 56,
-    "market_median_eur": 22150,
-    "price_pct_vs_median": -14.9,
+    "market_sample_size": 83,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": -8.9,
     "is_underpriced": false
   },
   {
@@ -23158,9 +23152,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 53,
-    "market_median_eur": 22750,
-    "price_pct_vs_median": -8.1,
+    "market_sample_size": 75,
+    "market_median_eur": 22445,
+    "price_pct_vs_median": -6.9,
     "is_underpriced": false
   },
   {
@@ -23199,9 +23193,56 @@
     "total_project_cost_eur": 33400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 56,
-    "market_median_eur": 22150,
-    "price_pct_vs_median": 3.4,
+    "market_sample_size": 83,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": 10.6,
+    "is_underpriced": false
+  },
+  {
+    "title": "ford transit l3h2 130pk 2025 46000km dubbel/cabine 23950e ex",
+    "url": "https://www.2dehands.be/v/auto-s/bestelwagens-en-lichte-vracht/m2473404091-ford-transit-l3h2-130pk-2025-46000km-dubbel-cabine-23950e-ex",
+    "source": "2dehands",
+    "country": "be",
+    "year": 2025,
+    "km": 46770,
+    "price_eur": 23950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": "bestelwagen",
+    "weight_kg": null,
+    "remarks": "Ford transit l3h2 20dci 130pk 2025 46000km dubbel/cabine 6plaatsen lichtevracht tax 150e geen biv airco cruiscontrol trekhaak 1jaar garantie 23950e + btw btw aftrekbaar autos sneyers sint truidenseste",
+    "images": [
+      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a316a601-5cab-4cec-a1a1-361c91e78ddb?rule=ecg_mp_eps$_82.jpg",
+      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/5034ccd0-2ee3-41ff-8c61-12831f444dda?rule=ecg_mp_eps$_82.jpg",
+      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/b438e22d-8fbb-4cf6-8b04-6ef55a1771b6?rule=ecg_mp_eps$_82.jpg",
+      "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/c3dff995-0872-489f-adb9-7f126b82f7b3?rule=ecg_mp_eps$_82.jpg"
+    ],
+    "vat_hint": null,
+    "model_group": "ford_transit_l2h2",
+    "variant": "L3H2",
+    "classification_confidence": "high",
+    "matched_token": "transit",
+    "score": 50,
+    "vat_scheme": "excl",
+    "price_gross_eur": 28980,
+    "vat_evidence": "text: excl. btw / netto / zzgl. mwst",
+    "vat_confidence": "high",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 34450.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (46,770/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 41,
+    "market_median_eur": 25995,
+    "price_pct_vs_median": -7.9,
     "is_underpriced": false
   },
   {
@@ -23246,9 +23287,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 38,
-    "market_median_eur": 25948,
-    "price_pct_vs_median": -4.6,
+    "market_sample_size": 55,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
@@ -23287,9 +23328,9 @@
     "total_project_cost_eur": 38400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 18424,
-    "price_pct_vs_median": 51.4,
+    "market_sample_size": 79,
+    "market_median_eur": 17250,
+    "price_pct_vs_median": 61.7,
     "is_underpriced": false
   },
   {
@@ -23339,9 +23380,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 54,
-    "market_median_eur": 10600,
-    "price_pct_vs_median": 3.8,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": 1.6,
     "is_underpriced": false
   },
   {
@@ -23380,9 +23421,9 @@
     "total_project_cost_eur": 22450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 54,
-    "market_median_eur": 10600,
-    "price_pct_vs_median": 12.7,
+    "market_sample_size": 56,
+    "market_median_eur": 10825,
+    "price_pct_vs_median": 10.4,
     "is_underpriced": false
   },
   {
@@ -23427,9 +23468,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": -14.0,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": -12.6,
     "is_underpriced": false
   },
   {
@@ -23474,9 +23515,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": 6.8,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": 8.5,
     "is_underpriced": false
   },
   {
@@ -23521,9 +23562,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 0.0,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 1.7,
     "is_underpriced": false
   },
   {
@@ -23562,9 +23603,9 @@
     "total_project_cost_eur": 27400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 0.9,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 2.6,
     "is_underpriced": false
   },
   {
@@ -23644,9 +23685,9 @@
     "total_project_cost_eur": 27950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": 12.9,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": 14.8,
     "is_underpriced": false
   },
   {
@@ -23685,9 +23726,9 @@
     "total_project_cost_eur": 29340.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 13915,
-    "price_pct_vs_median": 35.4,
+    "market_sample_size": 64,
+    "market_median_eur": 14182,
+    "price_pct_vs_median": 32.8,
     "is_underpriced": false
   },
   {
@@ -23732,9 +23773,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": 22.3,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": 24.3,
     "is_underpriced": false
   },
   {
@@ -23773,9 +23814,9 @@
     "total_project_cost_eur": 30390.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 94,
-    "market_median_eur": 15925,
-    "price_pct_vs_median": 24.9,
+    "market_sample_size": 96,
+    "market_median_eur": 15875,
+    "price_pct_vs_median": 25.3,
     "is_underpriced": false
   },
   {
@@ -23820,8 +23861,8 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": 4.8,
     "is_underpriced": false
   },
@@ -23861,7 +23902,7 @@
     "total_project_cost_eur": 30400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": 0.0,
     "is_underpriced": false
@@ -23908,8 +23949,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": 4.8,
     "is_underpriced": false
   },
@@ -23955,7 +23996,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 108,
+    "market_sample_size": 107,
     "market_median_eur": 19900,
     "price_pct_vs_median": 0.3,
     "is_underpriced": false
@@ -23996,9 +24037,9 @@
     "total_project_cost_eur": 31250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 87,
-    "market_median_eur": 18950,
-    "price_pct_vs_median": 9.5,
+    "market_sample_size": 86,
+    "market_median_eur": 18925,
+    "price_pct_vs_median": 9.6,
     "is_underpriced": false
   },
   {
@@ -24037,9 +24078,9 @@
     "total_project_cost_eur": 31400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 98,
-    "market_median_eur": 16750,
-    "price_pct_vs_median": 24.8,
+    "market_sample_size": 100,
+    "market_median_eur": 16475,
+    "price_pct_vs_median": 26.9,
     "is_underpriced": false
   },
   {
@@ -24084,8 +24125,8 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 123,
-    "market_median_eur": 18995,
+    "market_sample_size": 122,
+    "market_median_eur": 18997,
     "price_pct_vs_median": 10.5,
     "is_underpriced": false
   },
@@ -24131,9 +24172,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 9.6,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 7.8,
     "is_underpriced": false
   },
   {
@@ -24178,9 +24219,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 92,
-    "market_median_eur": 27175,
-    "price_pct_vs_median": -8.2,
+    "market_sample_size": 93,
+    "market_median_eur": 26950,
+    "price_pct_vs_median": -7.4,
     "is_underpriced": false
   },
   {
@@ -24219,9 +24260,9 @@
     "total_project_cost_eur": 36450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 18.8,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 16.8,
     "is_underpriced": false
   },
   {
@@ -24266,7 +24307,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 93,
+    "market_sample_size": 92,
     "market_median_eur": 24750,
     "price_pct_vs_median": 5.0,
     "is_underpriced": false
@@ -24313,9 +24354,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 91,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": 74.4,
+    "market_sample_size": 94,
+    "market_median_eur": 15200,
+    "price_pct_vs_median": 77.3,
     "is_underpriced": false
   },
   {
@@ -24354,9 +24395,9 @@
     "total_project_cost_eur": 38185.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 35,
-    "market_median_eur": 26445,
-    "price_pct_vs_median": 4.7,
+    "market_sample_size": 32,
+    "market_median_eur": 27075,
+    "price_pct_vs_median": 2.3,
     "is_underpriced": false
   },
   {
@@ -24395,9 +24436,9 @@
     "total_project_cost_eur": 40350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 36.6,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 34.3,
     "is_underpriced": false
   },
   {
@@ -24436,9 +24477,9 @@
     "total_project_cost_eur": 42450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 46.3,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 43.8,
     "is_underpriced": false
   },
   {
@@ -24477,9 +24518,9 @@
     "total_project_cost_eur": 43250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 49.9,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 47.4,
     "is_underpriced": false
   },
   {
@@ -24524,9 +24565,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 74,
-    "market_median_eur": 26200,
-    "price_pct_vs_median": 36.6,
+    "market_sample_size": 73,
+    "market_median_eur": 26400,
+    "price_pct_vs_median": 35.6,
     "is_underpriced": false
   },
   {
@@ -24565,9 +24606,9 @@
     "total_project_cost_eur": 47000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 21846,
-    "price_pct_vs_median": 67.1,
+    "market_sample_size": 68,
+    "market_median_eur": 22220,
+    "price_pct_vs_median": 64.3,
     "is_underpriced": false
   },
   {
@@ -24612,9 +24653,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 74,
-    "market_median_eur": 26200,
-    "price_pct_vs_median": 48.7,
+    "market_sample_size": 73,
+    "market_median_eur": 26400,
+    "price_pct_vs_median": 47.5,
     "is_underpriced": false
   }
 ]
