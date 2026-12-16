@@ -41,9 +41,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 15800,
-    "price_pct_vs_median": -28.8,
+    "market_sample_size": 42,
+    "market_median_eur": 15900,
+    "price_pct_vs_median": -29.2,
     "is_underpriced": true
   },
   {
@@ -88,9 +88,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 63,
-    "market_median_eur": 11950,
-    "price_pct_vs_median": -25.1,
+    "market_sample_size": 62,
+    "market_median_eur": 12000,
+    "price_pct_vs_median": -25.4,
     "is_underpriced": true
   },
   {
@@ -141,55 +141,8 @@
       }
     ],
     "market_sample_size": 48,
-    "market_median_eur": 21700,
-    "price_pct_vs_median": -31.1,
-    "is_underpriced": true
-  },
-  {
-    "title": "Mercedes-Benz Sprinter 211 1.9 CDI L2H2 FWD*ECC*CAMERA*3PERSOONS*TEL*",
-    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2022-diesel-723875",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2022,
-    "km": 125465,
-    "price_eur": 18615.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/1cacdf2a-c7a8-4fd0-8287-ada9489be677/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/4dc9577f-7a8f-47c2-aa9a-a7cf083e7351/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/1048af1a-5598-46e0-b4f2-d295795d61b5/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/a67e663c-0498-4dcb-9db6-e68bf74cb030/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "mercedes_sprinter",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "sprinter",
-    "score": 62,
-    "vat_scheme": "excl",
-    "price_gross_eur": 22524,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 29115.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (31,366/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 65,
-    "market_median_eur": 29944,
-    "price_pct_vs_median": -37.8,
+    "market_median_eur": 21900,
+    "price_pct_vs_median": -31.7,
     "is_underpriced": true
   },
   {
@@ -234,9 +187,56 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 34,
+    "market_sample_size": 32,
     "market_median_eur": 23448,
     "price_pct_vs_median": -19.4,
+    "is_underpriced": true
+  },
+  {
+    "title": "Opel Movano 2.3 CDTi 150PK L2H2 3-Persoons Euro6 PDC Airco Cruise Control Regen-Lichtsensor",
+    "url": "https://www.regeljelease.nl/voertuig/opel-movano-2021-diesel-144840",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 189775,
+    "price_eur": 12895.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/99c00acb-7bb0-4f55-8af3-5a60f667c184/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/fd044b1a-6c20-4c1a-9593-5bf107ae611e/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/60483ad7-a803-48f6-9d47-64a9a3016596/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/256d1923-eca6-429d-b447-36d48f5be78b/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "renault_master_grp",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "movano",
+    "score": 59,
+    "vat_scheme": "excl",
+    "price_gross_eur": 15603,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 23395.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (37,955/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": -23.2,
     "is_underpriced": true
   },
   {
@@ -281,9 +281,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 67,
-    "market_median_eur": 16900,
-    "price_pct_vs_median": -23.4,
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": -22.9,
     "is_underpriced": true
   },
   {
@@ -333,9 +333,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 35,
-    "market_median_eur": 14950,
-    "price_pct_vs_median": -56.5,
+    "market_sample_size": 34,
+    "market_median_eur": 14850,
+    "price_pct_vs_median": -56.2,
     "is_underpriced": true
   },
   {
@@ -374,9 +374,9 @@
     "total_project_cost_eur": 18750.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 14,
-    "market_median_eur": 15950,
-    "price_pct_vs_median": -48.3,
+    "market_sample_size": 13,
+    "market_median_eur": 16950,
+    "price_pct_vs_median": -51.3,
     "is_underpriced": true
   },
   {
@@ -415,8 +415,8 @@
     "total_project_cost_eur": 25000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 39,
-    "market_median_eur": 24900,
+    "market_sample_size": 40,
+    "market_median_eur": 24925,
     "price_pct_vs_median": -41.8,
     "is_underpriced": true
   },
@@ -467,50 +467,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 39,
-    "market_median_eur": 24900,
-    "price_pct_vs_median": -31.9,
-    "is_underpriced": true
-  },
-  {
-    "title": "Mercedes-Benz Sprinter 316 CDI L2H2 Euro 6 | 3.5T Trekhaak | Airco | Gev. stoel | Standkachel",
-    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2018-diesel-862179",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2018,
-    "km": 126337,
-    "price_eur": 16950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/7e231ffc-cb2a-4066-a6c0-d98df9e275e7/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/b7a92625-1b75-43a5-bc00-150adc478d17/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/c7488cf1-37e4-4959-b29c-b5c726bfc472/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/8fe2e165-518b-4cfb-835a-41f62620a978/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "mercedes_sprinter",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "sprinter",
-    "score": 56,
-    "vat_scheme": "excl",
-    "price_gross_eur": 20510,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 27450.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 39,
-    "market_median_eur": 24900,
-    "price_pct_vs_median": -31.9,
+    "market_sample_size": 40,
+    "market_median_eur": 24925,
+    "price_pct_vs_median": -32.0,
     "is_underpriced": true
   },
   {
@@ -555,56 +514,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 46,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -24.2,
-    "is_underpriced": true
-  },
-  {
-    "title": "Mercedes-Benz Sprinter 311 2.2 CDI Automaat L2H2 EURO 6",
-    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2021-diesel-165926",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2021,
-    "km": 195244,
-    "price_eur": 18950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/6f1e7e69-5002-4cba-b1b8-7f05a7cb49c9/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/7f9eca37-cfc3-4a81-990e-148da576eff3/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/14fbc0c0-cd33-418a-b94f-28582c3e24cf/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/3567ea0a-dcd5-47ec-a963-88159bdb0b94/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "mercedes_sprinter",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "sprinter",
-    "score": 56,
-    "vat_scheme": "excl",
-    "price_gross_eur": 22930,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 29450.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (39,048/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 56,
-    "market_median_eur": 26300,
-    "price_pct_vs_median": -27.9,
+    "market_sample_size": 47,
+    "market_median_eur": 25850,
+    "price_pct_vs_median": -26.9,
     "is_underpriced": true
   },
   {
@@ -649,9 +561,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 26300,
-    "price_pct_vs_median": -24.1,
+    "market_sample_size": 59,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -26.1,
     "is_underpriced": true
   },
   {
@@ -696,9 +608,50 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 39,
-    "market_median_eur": 24900,
+    "market_sample_size": 40,
+    "market_median_eur": 24925,
     "price_pct_vs_median": -15.9,
+    "is_underpriced": true
+  },
+  {
+    "title": "Mercedes-Benz Sprinter 311 2.2 CDI L2H2 AIRCO / CAMERA / 3 Z",
+    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2467572545-mercedes-benz-sprinter-311-2-2-cdi-l2h2-airco-camera-3-z",
+    "source": "marktplaats",
+    "country": "nl",
+    "year": 2019,
+    "km": 15612,
+    "price_eur": 21500.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": "bestelwagen",
+    "weight_kg": null,
+    "remarks": "Mercedes-benz sprinter 311 2.2 Cdi l2h2 airco / camera / 3 zits / dealer onderhouden / navi algemene informatie carrosserievorm: bestelauto modelreeks: 2018 - 2024 kleur: - technische informatie vermo",
+    "images": [
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7f15f013-ca5b-48ad-9eee-6957a5ceb310?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1f6bfd96-a262-48f8-b54d-45b15c214adb?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e71005d3-7d4a-4f20-98a8-c0526f7b4161?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/245ff95c-befb-4bd5-8275-f1dc9addb1cb?rule=ecg_mp_eps$_82.jpg"
+    ],
+    "vat_hint": null,
+    "model_group": "mercedes_sprinter",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "sprinter",
+    "score": 56,
+    "vat_scheme": "unknown",
+    "price_gross_eur": 21500,
+    "vat_evidence": "no VAT signal",
+    "vat_confidence": "low",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 32000.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 47,
+    "market_median_eur": 25850,
+    "price_pct_vs_median": -16.8,
     "is_underpriced": true
   },
   {
@@ -743,9 +696,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 50,
-    "market_median_eur": 31450,
-    "price_pct_vs_median": -24.0,
+    "market_sample_size": 52,
+    "market_median_eur": 32900,
+    "price_pct_vs_median": -27.4,
     "is_underpriced": true
   },
   {
@@ -790,9 +743,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 50,
-    "market_median_eur": 31450,
-    "price_pct_vs_median": -21.3,
+    "market_sample_size": 52,
+    "market_median_eur": 32900,
+    "price_pct_vs_median": -24.8,
     "is_underpriced": true
   },
   {
@@ -837,9 +790,50 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 50,
-    "market_median_eur": 31450,
-    "price_pct_vs_median": -21.3,
+    "market_sample_size": 52,
+    "market_median_eur": 32900,
+    "price_pct_vs_median": -24.8,
+    "is_underpriced": true
+  },
+  {
+    "title": "Ford Transit 350 2.0 TDCI L2H3 Trend",
+    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2018-diesel-119747",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2018,
+    "km": 107048,
+    "price_eur": 11950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/d6d832d4-06e0-4ad0-9eba-9c60161cf63e/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/e1e4a4d2-7906-4d13-a23d-1cd98ae01b76/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/8ff377d1-abe4-47ba-bb1f-2d220b22849a/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/524d0e4e-916d-41bf-adf8-14d31d912cf7/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "ford_transit_l2h2",
+    "variant": "L2H3",
+    "classification_confidence": "high",
+    "matched_token": "transit",
+    "score": 55,
+    "vat_scheme": "excl",
+    "price_gross_eur": 14460,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 22450.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 34,
+    "market_median_eur": 14322,
+    "price_pct_vs_median": -16.6,
     "is_underpriced": true
   },
   {
@@ -878,56 +872,9 @@
     "total_project_cost_eur": 23309.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 40,
-    "market_median_eur": 15800,
-    "price_pct_vs_median": -18.9,
-    "is_underpriced": true
-  },
-  {
-    "title": "Opel Movano 2.2D 140 S&S L3H2 3.3t*NAVI*CAM*ECC*CRUISE*TEL*3P",
-    "url": "https://www.regeljelease.nl/voertuig/opel-movano-2024-diesel-115279",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2024,
-    "km": 53678,
-    "price_eur": 19450.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/fa827c81-957f-43d8-a218-16927bc0e1b4/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/bfb079ae-069f-409a-bdac-51e3ae8013bd/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/41c8b22b-c668-41db-ba82-014646825939/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/6cd16bb8-deb0-4c4d-ae8b-c6a8f36b202e/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "renault_master_grp",
-    "variant": "L3H2",
-    "classification_confidence": "high",
-    "matched_token": "movano",
-    "score": 54,
-    "vat_scheme": "excl",
-    "price_gross_eur": 23534,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 29950.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (26,839/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": -21.4,
+    "market_sample_size": 42,
+    "market_median_eur": 15900,
+    "price_pct_vs_median": -19.4,
     "is_underpriced": true
   },
   {
@@ -966,9 +913,9 @@
     "total_project_cost_eur": 16000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 120,
-    "market_median_eur": 10554,
-    "price_pct_vs_median": -47.9,
+    "market_sample_size": 112,
+    "market_median_eur": 10350,
+    "price_pct_vs_median": -46.9,
     "is_underpriced": true
   },
   {
@@ -1013,56 +960,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 73,
-    "market_median_eur": 12250,
-    "price_pct_vs_median": -36.7,
-    "is_underpriced": true
-  },
-  {
-    "title": "Fiat Ducato 30 2.3 MultiJet L2H2 | NL-auto | 1e Eig | Camera | Trekhaak | Cruisec. | Clima",
-    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2017-diesel-853126",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2017,
-    "km": 190678,
-    "price_eur": 8495.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/8160f19f-bcc8-4d49-8124-c6511674aad0/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/a55e37f3-b196-4636-88e0-2554b953ed49/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/ead3adca-76e3-42ce-bdef-e8e0861e495c/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/a39c0149-5da5-4c1b-a442-1b43cd7eb311/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "psa_l1l2h1",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "ducato",
-    "score": 53,
-    "vat_scheme": "excl",
-    "price_gross_eur": 10279,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 18995.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (21,186/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 46,
-    "market_median_eur": 11278,
-    "price_pct_vs_median": -24.7,
+    "market_sample_size": 75,
+    "market_median_eur": 12500,
+    "price_pct_vs_median": -38.0,
     "is_underpriced": true
   },
   {
@@ -1107,56 +1007,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 12999,
-    "price_pct_vs_median": -15.8,
-    "is_underpriced": true
-  },
-  {
-    "title": "Opel Movano 2.3 CDTI BiTurbo L2H2 170pk MARGE euro 6 automaa",
-    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2475746897-opel-movano-2-3-cdti-biturbo-l2h2-170pk-marge-euro-6-automaa",
-    "source": "marktplaats",
-    "country": "nl",
-    "year": 2018,
-    "km": 172182,
-    "price_eur": 11950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": "bestelwagen",
-    "weight_kg": null,
-    "remarks": "De complete onderhoudshistorie is online aanwezig. De inrichting, omvormer en standkachel zijn tegen meerprijs te koop, ook los van elkaar. Algemene informatie carrosserievorm: bestelauto kleur: wit t",
-    "images": [
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2b7e3a0a-f802-4eb2-bc1e-746ebd9597fa?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/06217d05-288b-4be9-8061-3cbaa01e1ade?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3bcc38d9-1469-4889-b45e-d057318ca59d?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8b9608a7-98e2-43cb-9e0a-871b4be1b648?rule=ecg_mp_eps$_82.jpg"
-    ],
-    "vat_hint": null,
-    "model_group": "renault_master_grp",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "movano",
-    "score": 53,
-    "vat_scheme": "margin",
-    "price_gross_eur": 11950,
-    "vat_evidence": "text: marge/margin scheme",
-    "vat_confidence": "high",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 22450.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (21,522/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 38,
-    "market_median_eur": 14332,
-    "price_pct_vs_median": -16.6,
+    "market_sample_size": 75,
+    "market_median_eur": 13219,
+    "price_pct_vs_median": -17.2,
     "is_underpriced": true
   },
   {
@@ -1196,8 +1049,55 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 53,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -19.4,
+    "market_median_eur": 14900,
+    "price_pct_vs_median": -16.4,
+    "is_underpriced": true
+  },
+  {
+    "title": "Fiat Ducato 30 2.3 MultiJet L2H2 Navigatie / Cruise Control / Imperiaal",
+    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2021-diesel-932516",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 189362,
+    "price_eur": 12450.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/cb10a9b4-2478-45bf-9827-fb4cf4204e0b/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/f5af883a-e455-4b7e-9d9f-9b8fa4444ad3/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/b41315ed-55da-4291-9d96-17b87e69e714/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/c24428d9-c777-451c-9bbc-f7ef7e285a50/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "psa_l1l2h1",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "ducato",
+    "score": 53,
+    "vat_scheme": "excl",
+    "price_gross_eur": 15064,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 22950.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (37,872/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 79,
+    "market_median_eur": 14650,
+    "price_pct_vs_median": -15.0,
     "is_underpriced": true
   },
   {
@@ -1242,9 +1142,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": -25.1,
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": -26.6,
     "is_underpriced": true
   },
   {
@@ -1289,9 +1189,54 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": -15.5,
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": -17.3,
+    "is_underpriced": true
+  },
+  {
+    "title": "Opel Movano 2.2D 140pk L2 H2 Airco Imperiaal Trap",
+    "url": "https://www.regeljelease.nl/voertuig/opel-movano-2023-diesel-915187",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2023,
+    "km": 89480,
+    "price_eur": 17950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/78b31713-5afe-465a-81fc-de1173c18f4c/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/bcb688c2-2b18-4e88-8f7d-7f8df22e01c5/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "renault_master_grp",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "movano",
+    "score": 53,
+    "vat_scheme": "excl",
+    "price_gross_eur": 21720,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 28450.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (29,826/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": -21.1,
     "is_underpriced": true
   },
   {
@@ -1346,9 +1291,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 22,
-    "market_median_eur": 20800,
-    "price_pct_vs_median": -76.4,
+    "market_sample_size": 21,
+    "market_median_eur": 20700,
+    "price_pct_vs_median": -76.3,
     "is_underpriced": true
   },
   {
@@ -1398,56 +1343,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 88,
-    "market_median_eur": 24900,
-    "price_pct_vs_median": -44.2,
-    "is_underpriced": true
-  },
-  {
-    "title": "Volkswagen Crafter 35 2.0 TDI 140pk L3-H3 -AIRCO-TREKHAAK-CRUISE-",
-    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2021-diesel-126599",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2021,
-    "km": 171126,
-    "price_eur": 15900.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/b4386f71-a500-444f-b148-469faff41350/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/eb2084d4-31f2-4062-a2ac-6ec00cfdbbcf/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/34566e8a-b462-405a-aee0-b4e8b3e633e7/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/0792db72-d309-428b-8821-8191bf11b7aa/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "crafter",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 19239,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 26400.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (34,225/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 88,
-    "market_median_eur": 24900,
-    "price_pct_vs_median": -36.1,
+    "market_sample_size": 82,
+    "market_median_eur": 24825,
+    "price_pct_vs_median": -44.0,
     "is_underpriced": true
   },
   {
@@ -1492,56 +1390,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 72,
+    "market_sample_size": 70,
     "market_median_eur": 23500,
     "price_pct_vs_median": -27.9,
-    "is_underpriced": true
-  },
-  {
-    "title": "Volkswagen Crafter 2.0TDI 140PK L3H3 | Navigatie | Multimedia",
-    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2018-diesel-168147",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2018,
-    "km": 195948,
-    "price_eur": 17950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/57ee5f20-f44f-424e-8400-bec59e264ebd/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/25737a2e-7f20-4e38-8edb-e1d6878a21f0/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/ab2ba5cf-bfc4-4137-a47a-3780ba8c377c/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/d9adb4e4-61f1-43cd-b7a6-e8b3985abb4e/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "crafter",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 21720,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 28450.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (24,493/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 36,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": -18.0,
     "is_underpriced": true
   },
   {
@@ -1586,9 +1437,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 46,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -20.2,
+    "market_sample_size": 47,
+    "market_median_eur": 25850,
+    "price_pct_vs_median": -23.0,
     "is_underpriced": true
   },
   {
@@ -1633,9 +1484,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 88,
-    "market_median_eur": 24900,
-    "price_pct_vs_median": -20.1,
+    "market_sample_size": 82,
+    "market_median_eur": 24825,
+    "price_pct_vs_median": -19.8,
     "is_underpriced": true
   },
   {
@@ -1680,9 +1531,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": -24.3,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": -25.6,
     "is_underpriced": true
   },
   {
@@ -1721,7 +1572,7 @@
     "total_project_cost_eur": 30450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 72,
+    "market_sample_size": 70,
     "market_median_eur": 23500,
     "price_pct_vs_median": -15.1,
     "is_underpriced": true
@@ -1768,56 +1619,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": -22.4,
-    "is_underpriced": true
-  },
-  {
-    "title": "MAN TGE 3.140 Automaat L3H3 Airco Carplay Cruise Parkeersensoren Euro6 L2H2 Airco Cruise control",
-    "url": "https://www.regeljelease.nl/voertuig/man-tge-2023-diesel-138640",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2023,
-    "km": 143735,
-    "price_eur": 20400.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/33ae79a5-9969-4023-9e6f-450efe1b87ad/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/133f19d6-ebb4-42a0-bdbf-1d4366656eeb/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/9ed463d0-8b5f-4a6a-8539-d463cf2e1f4c/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/632eb06c-455f-4eac-a2eb-0f57eacd259c/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "tge",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 24684,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 30900.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (47,911/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": -26.3,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": -23.7,
     "is_underpriced": true
   },
   {
@@ -1862,9 +1666,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": -20.6,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": -22.1,
     "is_underpriced": true
   },
   {
@@ -1914,9 +1718,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 65,
-    "market_median_eur": 29944,
-    "price_pct_vs_median": -30.2,
+    "market_sample_size": 67,
+    "market_median_eur": 30900,
+    "price_pct_vs_median": -32.4,
     "is_underpriced": true
   },
   {
@@ -1961,9 +1765,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": -20.3,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": -21.7,
     "is_underpriced": true
   },
   {
@@ -2008,9 +1812,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": -16.7,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": -18.1,
     "is_underpriced": true
   },
   {
@@ -2055,9 +1859,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 50,
-    "market_median_eur": 31450,
-    "price_pct_vs_median": -17.6,
+    "market_sample_size": 52,
+    "market_median_eur": 32900,
+    "price_pct_vs_median": -21.3,
     "is_underpriced": true
   },
   {
@@ -2107,7 +1911,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 73,
+    "market_sample_size": 79,
     "market_median_eur": 14650,
     "price_pct_vs_median": -67.6,
     "is_underpriced": true
@@ -2148,9 +1952,9 @@
     "total_project_cost_eur": 17000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 32,
-    "market_median_eur": 11900,
-    "price_pct_vs_median": -45.4,
+    "market_sample_size": 31,
+    "market_median_eur": 11950,
+    "price_pct_vs_median": -45.6,
     "is_underpriced": true
   },
   {
@@ -2200,7 +2004,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 73,
+    "market_sample_size": 79,
     "market_median_eur": 14650,
     "price_pct_vs_median": -38.9,
     "is_underpriced": true
@@ -2247,7 +2051,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 73,
+    "market_sample_size": 79,
     "market_median_eur": 14650,
     "price_pct_vs_median": -31.7,
     "is_underpriced": true
@@ -2289,8 +2093,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 53,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -32.0,
+    "market_median_eur": 14900,
+    "price_pct_vs_median": -29.5,
     "is_underpriced": true
   },
   {
@@ -2340,9 +2144,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": -47.5,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": -49.5,
     "is_underpriced": true
   },
   {
@@ -2388,8 +2192,8 @@
       }
     ],
     "market_sample_size": 53,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -22.3,
+    "market_median_eur": 14900,
+    "price_pct_vs_median": -19.5,
     "is_underpriced": true
   },
   {
@@ -2434,9 +2238,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 17950,
-    "price_pct_vs_median": -22.0,
+    "market_sample_size": 60,
+    "market_median_eur": 17475,
+    "price_pct_vs_median": -19.9,
     "is_underpriced": true
   },
   {
@@ -2481,9 +2285,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": -34.2,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": -36.7,
     "is_underpriced": true
   },
   {
@@ -2528,9 +2332,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": -34.2,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": -36.7,
     "is_underpriced": true
   },
   {
@@ -2575,9 +2379,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": -34.2,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": -36.7,
     "is_underpriced": true
   },
   {
@@ -2622,56 +2426,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": -27.3,
-    "is_underpriced": true
-  },
-  {
-    "title": "Renault Master bestel T35 2.3 dCi 135 L3H3 Comfort",
-    "url": "https://www.regeljelease.nl/voertuig/renault-master-2022-diesel-154402",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2022,
-    "km": 141123,
-    "price_eur": 15350.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/908ea1c4-b52c-4cdc-b4eb-f9a67ba27bf0/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/e971fad6-5539-4750-a551-73103ff2881f/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/5fb471b8-4fa1-4c7d-8772-8692d52fa33f/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/d6df6b54-401a-4387-8143-668b207021f9/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "renault_master_grp",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "master",
-    "score": 49,
-    "vat_scheme": "excl",
-    "price_gross_eur": 18574,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 25850.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (35,280/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": -23.1,
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": -28.8,
     "is_underpriced": true
   },
   {
@@ -2716,18 +2473,18 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": -20.3,
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": -22.0,
     "is_underpriced": true
   },
   {
     "title": "Renault Master 135PK L3H2 LED Airco Cruise Parkeersensoren v+a Euro6 L3 Airco Cruise control",
-    "url": "https://www.regeljelease.nl/voertuig/renault-master-2023-diesel-916777",
+    "url": "https://www.regeljelease.nl/voertuig/renault-master-2023-diesel-923071",
     "source": "regeljelease",
     "country": "nl",
     "year": 2023,
-    "km": 95057,
+    "km": 82852,
     "price_eur": 16500.0,
     "seats": null,
     "emission_standard": null,
@@ -2735,10 +2492,10 @@
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/69b9503d-666e-405f-8db5-3a6b3b07f775/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/8c0b4ad6-b587-4afa-928d-e39842f45374/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/bc17b76a-282f-4bde-8a2f-a029191933f8/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/cbcb3219-0054-4f30-b1b9-0acdf23eb5a8/full.jpg?width=760"
+      "https://cdn1.tt.regeljelease.nl/images/a750313c-dceb-4ad7-9870-eb9540ad4e1e/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/b083f77c-ad22-4c83-8237-31a5bf458e30/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/5e87ad9b-fec2-4b16-bd7d-145f54a3957e/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/65c2ace8-9a6d-4726-9b2f-80745a4fdf21/full.jpg?width=760"
     ],
     "vat_hint": null,
     "model_group": "renault_master_grp",
@@ -2755,17 +2512,17 @@
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
     "total_project_cost_eur": 27000.0,
-    "risk_score": 2,
+    "risk_score": 1,
     "risk_flags": [
       {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (31,685/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
+        "code": "high_km_per_year",
+        "label": "High km/year (27,617/yr) \u2014 above-average wear",
+        "severity": "warn"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": -24.7,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": -27.5,
     "is_underpriced": true
   },
   {
@@ -2810,9 +2567,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": -31.7,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": -31.4,
     "is_underpriced": true
   },
   {
@@ -2862,9 +2619,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 33,
-    "market_median_eur": 13950,
-    "price_pct_vs_median": 17.8,
+    "market_sample_size": 34,
+    "market_median_eur": 14322,
+    "price_pct_vs_median": 14.8,
     "is_underpriced": false
   },
   {
@@ -2903,9 +2660,97 @@
     "total_project_cost_eur": 47450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 46,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": 48.1,
+    "market_sample_size": 47,
+    "market_median_eur": 25850,
+    "price_pct_vs_median": 42.9,
+    "is_underpriced": false
+  },
+  {
+    "title": "Mercedes-Benz Sprinter Dubbele Cabine 319 2.0 CDI 140kW 190PK L3H3 AUT",
+    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2024-diesel-766011",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2024,
+    "km": 15187,
+    "price_eur": 42950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/b06f4871-07bc-4710-a112-8f5117541ea3/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/cc3d8ff4-041c-4ab4-9e85-849c420c3d22/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/2f13288a-0156-47f9-b6ed-f1540cd67ff6/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/7fa2459a-9f50-419f-b7af-5931b1e03c93/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "mercedes_sprinter",
+    "variant": "L3H3",
+    "classification_confidence": "high",
+    "matched_token": "sprinter",
+    "score": 83,
+    "vat_scheme": "excl",
+    "price_gross_eur": 51970,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 5250,
+    "est_conversion_cost_low_eur": 3500,
+    "est_conversion_cost_high_eur": 7000,
+    "conversion_effort": "light",
+    "total_project_cost_eur": 48200.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 26.4,
+    "is_underpriced": false
+  },
+  {
+    "title": "Mercedes-Benz Sprinter 317 1.9 CDI L2H2 RWD DC PB Edition",
+    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2023-diesel-106353",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2023,
+    "km": 134379,
+    "price_eur": 33995.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/a59d3536-8319-4914-9961-34f7d944a805/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/3ede5166-3191-4c7a-9db4-13e47d21173d/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/f15a9d61-deef-4447-8e16-d58388431026/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/b6a768ad-6640-438f-a5f7-4d479e85375f/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "mercedes_sprinter",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "sprinter",
+    "score": 78,
+    "vat_scheme": "excl",
+    "price_gross_eur": 41134,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 5250,
+    "est_conversion_cost_low_eur": 3500,
+    "est_conversion_cost_high_eur": 7000,
+    "conversion_effort": "light",
+    "total_project_cost_eur": 39245.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (44,793/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 52,
+    "market_median_eur": 32900,
+    "price_pct_vs_median": 3.3,
     "is_underpriced": false
   },
   {
@@ -2950,9 +2795,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 12999,
-    "price_pct_vs_median": 38.1,
+    "market_sample_size": 75,
+    "market_median_eur": 13219,
+    "price_pct_vs_median": 35.8,
     "is_underpriced": false
   },
   {
@@ -2997,9 +2842,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
-    "market_median_eur": 16900,
-    "price_pct_vs_median": 39.1,
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": 39.9,
     "is_underpriced": false
   },
   {
@@ -3044,9 +2889,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 52,
-    "market_median_eur": 25375,
-    "price_pct_vs_median": 2.1,
+    "market_sample_size": 53,
+    "market_median_eur": 25900,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
@@ -3085,9 +2930,9 @@
     "total_project_cost_eur": 33200.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 17950,
-    "price_pct_vs_median": 55.7,
+    "market_sample_size": 60,
+    "market_median_eur": 17475,
+    "price_pct_vs_median": 59.9,
     "is_underpriced": false
   },
   {
@@ -3132,7 +2977,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 72,
+    "market_sample_size": 70,
     "market_median_eur": 23500,
     "price_pct_vs_median": 23.4,
     "is_underpriced": false
@@ -3179,9 +3024,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 21.4,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": 19.3,
     "is_underpriced": false
   },
   {
@@ -3231,9 +3076,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 20.7,
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": 19.7,
     "is_underpriced": false
   },
   {
@@ -3278,7 +3123,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 61,
+    "market_sample_size": 56,
     "market_median_eur": 28900,
     "price_pct_vs_median": 23.2,
     "is_underpriced": false
@@ -3330,9 +3175,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 29.7,
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": 28.7,
     "is_underpriced": false
   },
   {
@@ -3377,7 +3222,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 47,
+    "market_sample_size": 45,
     "market_median_eur": 16950,
     "price_pct_vs_median": 22.1,
     "is_underpriced": false
@@ -3424,103 +3269,103 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 47,
+    "market_sample_size": 45,
     "market_median_eur": 16950,
     "price_pct_vs_median": 34.2,
     "is_underpriced": false
   },
   {
-    "title": "Renault Master 2.3 dCi 145PK L3H3 Dubbellucht Dubbelcabine EURO 6",
-    "url": "https://www.regeljelease.nl/voertuig/renault-master-2020-diesel-34425",
+    "title": "Opel Movano 2.3 CDTI 146pk BiTurbo L3H2 DC",
+    "url": "https://www.regeljelease.nl/voertuig/opel-movano-2019-diesel-767505",
     "source": "regeljelease",
     "country": "nl",
-    "year": 2020,
-    "km": 174457,
-    "price_eur": 17950.0,
+    "year": 2019,
+    "km": 148284,
+    "price_eur": 15450.0,
     "seats": null,
     "emission_standard": null,
     "body_type": null,
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/30a4b520-5dca-45fc-9c92-45267d65b9b2/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/2fc54c30-a9fc-49ce-a753-cf0fd2fafdac/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/06478293-879a-4dd9-ac0f-9764ee5c2e7e/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/d1122248-8ec4-477d-932f-2a9dbf392bb4/full.jpg?width=760"
+      "https://cdn1.tt.regeljelease.nl/images/86cdc951-1129-40b5-bf00-54315fbdac49/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/76477105-cce9-4e5f-ad64-802f3c2a057c/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/8b238c34-cdd1-4dad-9427-452be4e38862/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/a8e3a5cb-2960-4b77-839e-8330b27ceb2c/full.jpg?width=760"
     ],
     "vat_hint": null,
     "model_group": "renault_master_grp",
-    "variant": "L3H3",
+    "variant": "L3H2",
     "classification_confidence": "high",
-    "matched_token": "master",
+    "matched_token": "movano",
     "score": 68,
     "vat_scheme": "excl",
-    "price_gross_eur": 21720,
+    "price_gross_eur": 18694,
     "vat_evidence": "source default: lease quotes ex-VAT",
     "vat_confidence": "medium",
     "est_conversion_cost_eur": 5250,
     "est_conversion_cost_low_eur": 3500,
     "est_conversion_cost_high_eur": 7000,
     "conversion_effort": "light",
-    "total_project_cost_eur": 23200.0,
+    "total_project_cost_eur": 20700.0,
     "risk_score": 1,
     "risk_flags": [
       {
         "code": "high_km_per_year",
-        "label": "High km/year (29,076/yr) \u2014 above-average wear",
+        "label": "High km/year (21,183/yr) \u2014 above-average wear",
         "severity": "warn"
       }
     ],
-    "market_sample_size": 63,
-    "market_median_eur": 15900,
-    "price_pct_vs_median": 12.9,
+    "market_sample_size": 53,
+    "market_median_eur": 14900,
+    "price_pct_vs_median": 3.7,
     "is_underpriced": false
   },
   {
-    "title": "Peugeot Boxer 435 2.2 BlueHDi 140 L3H2 Zwaar Premium DC 139483 km !!!!!!!!",
-    "url": "https://www.regeljelease.nl/voertuig/peugeot-boxer-2020-diesel-108068",
+    "title": "Fiat Ducato 2.2D L3H2/ DC 6pers/ Airco/ Navi/ Camera",
+    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2022-diesel-28540",
     "source": "regeljelease",
     "country": "nl",
-    "year": 2020,
-    "km": 139483,
-    "price_eur": 19750.0,
+    "year": 2022,
+    "km": 172800,
+    "price_eur": 18950.0,
     "seats": null,
     "emission_standard": null,
     "body_type": null,
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/f3b22aee-a7bf-4260-8979-ede393957d4a/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f02bff8b-3081-479c-b574-e2800f70022f/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/09626d8b-74ce-46b2-b2fe-6ab3f03d907a/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/cbc1fd5c-81ec-4b47-aac2-04ff6cf19c34/full.jpg?width=760"
+      "https://cdn1.tt.regeljelease.nl/images/065a826d-6225-42f2-8181-cbb3294d2f39/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/6a1b21dd-db9e-4315-87de-bd90a56ec1b0/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/a705cf87-8d52-4a54-bfa0-8cba27b6f0d1/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/0245bd0b-1a86-42af-b3a5-b28724a6942b/full.jpg?width=760"
     ],
     "vat_hint": null,
     "model_group": "psa_l1l2h1",
     "variant": "L3H2",
     "classification_confidence": "high",
-    "matched_token": "boxer",
+    "matched_token": "ducato",
     "score": 68,
     "vat_scheme": "excl",
-    "price_gross_eur": 23898,
+    "price_gross_eur": 22930,
     "vat_evidence": "source default: lease quotes ex-VAT",
     "vat_confidence": "medium",
     "est_conversion_cost_eur": 5250,
     "est_conversion_cost_low_eur": 3500,
     "est_conversion_cost_high_eur": 7000,
     "conversion_effort": "light",
-    "total_project_cost_eur": 25000.0,
-    "risk_score": 1,
+    "total_project_cost_eur": 24200.0,
+    "risk_score": 2,
     "risk_flags": [
       {
-        "code": "high_km_per_year",
-        "label": "High km/year (23,247/yr) \u2014 above-average wear",
-        "severity": "warn"
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (43,200/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 12999,
-    "price_pct_vs_median": 51.9,
+    "market_sample_size": 77,
+    "market_median_eur": 16900,
+    "price_pct_vs_median": 12.1,
     "is_underpriced": false
   },
   {
@@ -3559,7 +3404,7 @@
     "total_project_cost_eur": 31200.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 73,
+    "market_sample_size": 79,
     "market_median_eur": 14650,
     "price_pct_vs_median": 77.1,
     "is_underpriced": false
@@ -3606,9 +3451,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 46,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": 20.0,
+    "market_sample_size": 47,
+    "market_median_eur": 25850,
+    "price_pct_vs_median": 15.9,
     "is_underpriced": false
   },
   {
@@ -3653,9 +3498,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": 7.3,
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": 5.0,
     "is_underpriced": false
   },
   {
@@ -3701,55 +3546,8 @@
       }
     ],
     "market_sample_size": 48,
-    "market_median_eur": 21700,
-    "price_pct_vs_median": 9.7,
-    "is_underpriced": false
-  },
-  {
-    "title": "MAN TGE 180pk L3H2/L2H2 Automaat LED ACC Apple Carplay Camera Parkeersensoren Cruise control Stoelverwarming",
-    "url": "https://www.regeljelease.nl/voertuig/man-tge-2023-diesel-44522",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2023,
-    "km": 168503,
-    "price_eur": 26650.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/cc1120db-60c1-406e-b63f-81ad40d13697/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/8b04213d-311b-4ff7-8bf9-7451f54da4bf/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f1ebe850-9d20-43ca-898a-80593d270c2a/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/33851bf9-a232-4f88-bf17-ca6c2d2285ab/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H2",
-    "classification_confidence": "high",
-    "matched_token": "tge",
-    "score": 61,
-    "vat_scheme": "excl",
-    "price_gross_eur": 32246,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 37150.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (56,167/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": -3.7,
+    "market_median_eur": 21900,
+    "price_pct_vs_median": 8.7,
     "is_underpriced": false
   },
   {
@@ -3788,9 +3586,9 @@
     "total_project_cost_eur": 41950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 19.7,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": 17.6,
     "is_underpriced": false
   },
   {
@@ -3829,9 +3627,9 @@
     "total_project_cost_eur": 47400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 52,
-    "market_median_eur": 25375,
-    "price_pct_vs_median": 45.4,
+    "market_sample_size": 53,
+    "market_median_eur": 25900,
+    "price_pct_vs_median": 42.5,
     "is_underpriced": false
   },
   {
@@ -3876,7 +3674,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 61,
+    "market_sample_size": 56,
     "market_median_eur": 28900,
     "price_pct_vs_median": 38.2,
     "is_underpriced": false
@@ -3917,97 +3715,56 @@
     "total_project_cost_eur": 26450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 40,
-    "market_median_eur": 15800,
-    "price_pct_vs_median": 0.9,
+    "market_sample_size": 42,
+    "market_median_eur": 15900,
+    "price_pct_vs_median": 0.3,
     "is_underpriced": false
   },
   {
-    "title": "Opel Movano 2.3 Turbo 150pk euro6 L2H2 Imperiaal+Trap, 3Persoons, Airco, Camera, CruiseControl, Trekhaak, RIJKLAARPRIJS!",
-    "url": "https://www.regeljelease.nl/voertuig/opel-movano-2021-diesel-166941",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2021,
-    "km": 111609,
-    "price_eur": 14500.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/9130766b-1d0a-4ee0-a6b8-f1c1025f2399/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/c906bdf2-c557-4f4f-a832-e9297b712b30/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/2dfcb506-3462-45b6-af66-ed3bd1cf38d7/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f57a70d2-a50c-44b5-b8d9-eaf14b57e025/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "renault_master_grp",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "movano",
-    "score": 59,
-    "vat_scheme": "excl",
-    "price_gross_eur": 17545,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 25000.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (22,321/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 67,
-    "market_median_eur": 16900,
-    "price_pct_vs_median": -14.2,
-    "is_underpriced": false
-  },
-  {
-    "title": "Citro\u00ebn Jumper 2.2 BlueHDi 120PK L2H2 Trekhaak / 3 zits / cruise",
-    "url": "https://www.regeljelease.nl/voertuig/citroen-jumper-2023-diesel-123697",
+    "title": "Fiat Ducato 30 2.2 MultiJet L2H2*NAVI*CAM*CRUISE*A/C*HAAK*3P*",
+    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2023-diesel-875870",
     "source": "regeljelease",
     "country": "nl",
     "year": 2023,
-    "km": 39384,
-    "price_eur": 16850.0,
+    "km": 99538,
+    "price_eur": 16915.0,
     "seats": null,
     "emission_standard": null,
     "body_type": null,
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/d65ffe04-c142-4c33-aeb7-7174be842e69/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/56529787-7acd-4a43-89ba-4293ee4c7678/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/c4975be6-5779-4315-8e3a-7a6f196c86c0/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/059de6bd-5eaa-48ed-9aa7-761a8e2d7cef/full.jpg?width=760"
+      "https://cdn1.tt.regeljelease.nl/images/02167880-a3a1-47c1-b3c4-6cde77f6f04a/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/36d51f94-de14-4660-ba17-d473594e3e08/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/6ed59a7f-45d1-49e4-92a6-eb86a585fdb7/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/8aa54368-eb86-47d6-ab06-ec2ba324b5b4/full.jpg?width=760"
     ],
     "vat_hint": null,
     "model_group": "psa_l1l2h1",
     "variant": "L2H2",
     "classification_confidence": "high",
-    "matched_token": "jumper",
+    "matched_token": "ducato",
     "score": 59,
     "vat_scheme": "excl",
-    "price_gross_eur": 20388,
+    "price_gross_eur": 20467,
     "vat_evidence": "source default: lease quotes ex-VAT",
     "vat_confidence": "medium",
     "est_conversion_cost_eur": 10500,
     "est_conversion_cost_low_eur": 7000,
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
-    "total_project_cost_eur": 27350.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 17950,
-    "price_pct_vs_median": -6.1,
+    "total_project_cost_eur": 27415.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (33,179/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 60,
+    "market_median_eur": 17475,
+    "price_pct_vs_median": -3.2,
     "is_underpriced": false
   },
   {
@@ -4046,50 +3803,50 @@
     "total_project_cost_eur": 32400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": 0.0,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": -3.7,
     "is_underpriced": false
   },
   {
-    "title": "Mercedes-Benz Sprinter 311 2.2 CDI L2H2 AIRCO / CAMERA / 3 Z",
-    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2467572545-mercedes-benz-sprinter-311-2-2-cdi-l2h2-airco-camera-3-z",
-    "source": "marktplaats",
+    "title": "Renault Master 2.3DCi 180PK L3H2 Maxi",
+    "url": "https://www.regeljelease.nl/voertuig/renault-master-2023-diesel-160169",
+    "source": "regeljelease",
     "country": "nl",
-    "year": 2019,
-    "km": 15612,
-    "price_eur": 21500.0,
+    "year": 2023,
+    "km": 35737,
+    "price_eur": 23750.0,
     "seats": null,
     "emission_standard": null,
-    "body_type": "bestelwagen",
+    "body_type": null,
     "weight_kg": null,
-    "remarks": "Mercedes-benz sprinter 311 2.2 Cdi l2h2 airco / camera / 3 zits / dealer onderhouden / navi algemene informatie carrosserievorm: bestelauto modelreeks: 2018 - 2024 kleur: - technische informatie vermo",
+    "remarks": "",
     "images": [
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7f15f013-ca5b-48ad-9eee-6957a5ceb310?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1f6bfd96-a262-48f8-b54d-45b15c214adb?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e71005d3-7d4a-4f20-98a8-c0526f7b4161?rule=ecg_mp_eps$_82.jpg",
-      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/245ff95c-befb-4bd5-8275-f1dc9addb1cb?rule=ecg_mp_eps$_82.jpg"
+      "https://cdn1.tt.regeljelease.nl/images/37a6d39d-d485-4e30-b5a8-cb1b18292d5b/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/0b9a45ba-1ca5-4e73-9cde-49b28378f45b/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/31bbef5c-54b3-42da-ab11-1629e027ff4e/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/f1aff5a9-282b-4f11-b6dc-a7909bdfb001/full.jpg?width=760"
     ],
     "vat_hint": null,
-    "model_group": "mercedes_sprinter",
-    "variant": "L2H2",
+    "model_group": "renault_master_grp",
+    "variant": "L3H2",
     "classification_confidence": "high",
-    "matched_token": "sprinter",
-    "score": 56,
-    "vat_scheme": "unknown",
-    "price_gross_eur": 21500,
-    "vat_evidence": "no VAT signal",
-    "vat_confidence": "low",
+    "matched_token": "master",
+    "score": 59,
+    "vat_scheme": "excl",
+    "price_gross_eur": 28738,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
     "est_conversion_cost_eur": 10500,
     "est_conversion_cost_low_eur": 7000,
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
-    "total_project_cost_eur": 32000.0,
+    "total_project_cost_eur": 34250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 46,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -13.8,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": 4.4,
     "is_underpriced": false
   },
   {
@@ -4134,7 +3891,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 34,
+    "market_sample_size": 32,
     "market_median_eur": 23448,
     "price_pct_vs_median": -6.6,
     "is_underpriced": false
@@ -4181,9 +3938,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 52,
-    "market_median_eur": 25375,
-    "price_pct_vs_median": -9.8,
+    "market_sample_size": 53,
+    "market_median_eur": 25900,
+    "price_pct_vs_median": -11.6,
     "is_underpriced": false
   },
   {
@@ -4228,9 +3985,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 52,
-    "market_median_eur": 25375,
-    "price_pct_vs_median": -5.8,
+    "market_sample_size": 53,
+    "market_median_eur": 25900,
+    "price_pct_vs_median": -7.7,
     "is_underpriced": false
   },
   {
@@ -4275,9 +4032,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 46,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -4.0,
+    "market_sample_size": 47,
+    "market_median_eur": 25850,
+    "price_pct_vs_median": -7.4,
     "is_underpriced": false
   },
   {
@@ -4322,9 +4079,56 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 52,
-    "market_median_eur": 25375,
-    "price_pct_vs_median": -1.7,
+    "market_sample_size": 53,
+    "market_median_eur": 25900,
+    "price_pct_vs_median": -3.7,
+    "is_underpriced": false
+  },
+  {
+    "title": "Mercedes-Benz Sprinter 214CDI 143PK L2H2 / Cruisecontrol / M-Bux / Euro6",
+    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2021-diesel-55522361",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 128367,
+    "price_eur": 25850.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/f18f8ed9-8bb2-484a-8173-e6a79602d513/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/45eaf9a6-bca6-4590-be63-d464e4547c57/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/af3a7435-a6dc-4ca7-b859-f38467dd5b36/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/7df1426d-4861-41ce-a7e8-486e567e21e7/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "mercedes_sprinter",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "sprinter",
+    "score": 56,
+    "vat_scheme": "excl",
+    "price_gross_eur": 31278,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 36350.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (25,673/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 59,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -4.3,
     "is_underpriced": false
   },
   {
@@ -4369,9 +4173,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 52,
-    "market_median_eur": 25375,
-    "price_pct_vs_median": 2.1,
+    "market_sample_size": 53,
+    "market_median_eur": 25900,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
@@ -4416,9 +4220,50 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 26300,
-    "price_pct_vs_median": 2.7,
+    "market_sample_size": 59,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": 0.0,
+    "is_underpriced": false
+  },
+  {
+    "title": "Mercedes-Benz Sprinter 314 CDI 143pk L2H2 Euro6 Airco | Camera | Imperiaal | Trekhaak | Apple Carplay | Cruisecontrol",
+    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2020-diesel-5042",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2020,
+    "km": 89325,
+    "price_eur": 27900.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/ec40eb6e-3a10-4489-969c-ec0a9b97db71/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/5e3909e4-5b05-457b-a626-1c9f0b25de04/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/85885460-d4ad-4a6f-aab8-33b1fbea0d67/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/7f4d7e93-c608-4172-b976-43cdf41d1b17/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "mercedes_sprinter",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "sprinter",
+    "score": 56,
+    "vat_scheme": "excl",
+    "price_gross_eur": 33759,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 38400.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 53,
+    "market_median_eur": 25900,
+    "price_pct_vs_median": 7.7,
     "is_underpriced": false
   },
   {
@@ -4457,9 +4302,9 @@
     "total_project_cost_eur": 39400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 65,
-    "market_median_eur": 29944,
-    "price_pct_vs_median": -3.5,
+    "market_sample_size": 67,
+    "market_median_eur": 30900,
+    "price_pct_vs_median": -6.5,
     "is_underpriced": false
   },
   {
@@ -4504,9 +4349,56 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 50,
-    "market_median_eur": 31450,
-    "price_pct_vs_median": -8.1,
+    "market_sample_size": 52,
+    "market_median_eur": 32900,
+    "price_pct_vs_median": -12.2,
+    "is_underpriced": false
+  },
+  {
+    "title": "MAN TGE 140pk L3H3/L2H2 Trekhaak Apple carplay Camera Parkeersensoren Cruise control 3-Zits",
+    "url": "https://www.regeljelease.nl/voertuig/man-tge-2024-diesel-26463",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2024,
+    "km": 51448,
+    "price_eur": 29950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/a45a22d0-8f1a-4737-98f9-9c195004528b/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/b1b13c72-df30-497f-97cb-2860d3d45811/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/4f191c21-9a2a-4282-89bb-f607279b1fed/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/3976f4b5-eeaa-4e83-88c6-aeab58fa8988/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "vw_crafter_tge",
+    "variant": "L3H3",
+    "classification_confidence": "high",
+    "matched_token": "tge",
+    "score": 56,
+    "vat_scheme": "excl",
+    "price_gross_eur": 36240,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 40450.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (25,724/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 56,
+    "market_median_eur": 28900,
+    "price_pct_vs_median": 3.6,
     "is_underpriced": false
   },
   {
@@ -4543,9 +4435,9 @@
     "total_project_cost_eur": 40490.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 53,
-    "market_median_eur": 16999,
-    "price_pct_vs_median": 76.4,
+    "market_sample_size": 56,
+    "market_median_eur": 16900,
+    "price_pct_vs_median": 77.5,
     "is_underpriced": false
   },
   {
@@ -4590,9 +4482,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": -3.0,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": -6.1,
     "is_underpriced": false
   },
   {
@@ -4637,9 +4529,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": -3.0,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": -6.1,
     "is_underpriced": false
   },
   {
@@ -4684,9 +4576,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 3.0,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": -0.2,
     "is_underpriced": false
   },
   {
@@ -4731,9 +4623,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 3.2,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": -0.1,
     "is_underpriced": false
   },
   {
@@ -4778,9 +4670,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 26300,
-    "price_pct_vs_median": 32.5,
+    "market_sample_size": 59,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": 29.1,
     "is_underpriced": false
   },
   {
@@ -4825,9 +4717,56 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 40,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 8.6,
+    "is_underpriced": false
+  },
+  {
+    "title": "Mercedes-Benz Sprinter 315 CDI 150pk 9G-Tronic Automaat L2H2 Euro6 Airco | Camera | Apple Carplay | Cruisecontrol",
+    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2023-diesel-926295",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2023,
+    "km": 133675,
+    "price_eur": 37300.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/351b05a7-20a4-4e9a-ac1a-f3206f5cf30c/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/6df9be7e-8e83-450b-b448-ca6696daef00/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/a83156fc-8443-4e30-8350-3e554f2833de/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/edad5726-7dc5-4226-8a6b-85200b2aea98/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "mercedes_sprinter",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "sprinter",
+    "score": 56,
+    "vat_scheme": "excl",
+    "price_gross_eur": 45133,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 47800.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (44,558/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 52,
     "market_median_eur": 32900,
-    "price_pct_vs_median": 12.2,
+    "price_pct_vs_median": 13.4,
     "is_underpriced": false
   },
   {
@@ -4872,9 +4811,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 18.2,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 14.5,
     "is_underpriced": false
   },
   {
@@ -4919,9 +4858,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 18.2,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 14.5,
     "is_underpriced": false
   },
   {
@@ -4966,9 +4905,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 19.9,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 16.1,
     "is_underpriced": false
   },
   {
@@ -5013,9 +4952,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 21.3,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 17.5,
     "is_underpriced": false
   },
   {
@@ -5060,9 +4999,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 21.4,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 17.6,
     "is_underpriced": false
   },
   {
@@ -5107,9 +5046,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 24.3,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 20.4,
     "is_underpriced": false
   },
   {
@@ -5154,9 +5093,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 29.0,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 24.9,
     "is_underpriced": false
   },
   {
@@ -5201,9 +5140,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 36.2,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 31.9,
     "is_underpriced": false
   },
   {
@@ -5242,9 +5181,9 @@
     "total_project_cost_eur": 55350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 50,
-    "market_median_eur": 31450,
-    "price_pct_vs_median": 42.6,
+    "market_sample_size": 52,
+    "market_median_eur": 32900,
+    "price_pct_vs_median": 36.3,
     "is_underpriced": false
   },
   {
@@ -5283,9 +5222,9 @@
     "total_project_cost_eur": 55450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 36.6,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 32.3,
     "is_underpriced": false
   },
   {
@@ -5324,9 +5263,9 @@
     "total_project_cost_eur": 20250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 16,
-    "market_median_eur": 9600,
-    "price_pct_vs_median": 1.6,
+    "market_sample_size": 17,
+    "market_median_eur": 9750,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
@@ -5365,97 +5304,9 @@
     "total_project_cost_eur": 24450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 40,
-    "market_median_eur": 15800,
-    "price_pct_vs_median": -11.7,
-    "is_underpriced": false
-  },
-  {
-    "title": "Ford Transit 350 L2H2 zeer nette Trend 88503 km bj 2019",
-    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2019-diesel-814220",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2019,
-    "km": 88503,
-    "price_eur": 13950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/8e854281-0be3-408c-ba88-b04fe606366b/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/15916639-6594-4a44-bad9-0853ad0c8096/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/ab99c585-7bed-48d4-87a1-8234e441344e/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/d8ab8e00-2135-480b-9532-46898cf1b761/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 55,
-    "vat_scheme": "excl",
-    "price_gross_eur": 16880,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 24450.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 40,
-    "market_median_eur": 15800,
-    "price_pct_vs_median": -11.7,
-    "is_underpriced": false
-  },
-  {
-    "title": "Ford Transit 2.0 TDCI 165PK L2H2 Airco Cruise Control Bluetooth Parkeersensoren Voor achter",
-    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2021-diesel-107568",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2021,
-    "km": 107583,
-    "price_eur": 14745.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/f7af4b0c-9e04-468d-89d7-1cef46386327/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/0381f223-e448-42a5-ab77-046334b599d5/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/d8986219-8471-4ecb-822f-0c39e95da68c/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/6635bbd2-a9b0-4d24-b233-aa4547d1f6d7/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 55,
-    "vat_scheme": "excl",
-    "price_gross_eur": 17841,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 25245.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (21,516/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 47,
-    "market_median_eur": 16950,
-    "price_pct_vs_median": -13.0,
+    "market_sample_size": 42,
+    "market_median_eur": 15900,
+    "price_pct_vs_median": -12.3,
     "is_underpriced": false
   },
   {
@@ -5500,7 +5351,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 47,
+    "market_sample_size": 45,
     "market_median_eur": 16950,
     "price_pct_vs_median": -11.8,
     "is_underpriced": false
@@ -5547,7 +5398,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 47,
+    "market_sample_size": 45,
     "market_median_eur": 16950,
     "price_pct_vs_median": -6.2,
     "is_underpriced": false
@@ -5594,9 +5445,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 15800,
-    "price_pct_vs_median": 7.0,
+    "market_sample_size": 42,
+    "market_median_eur": 15900,
+    "price_pct_vs_median": 6.3,
     "is_underpriced": false
   },
   {
@@ -5641,29 +5492,29 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 47,
+    "market_sample_size": 45,
     "market_median_eur": 16950,
     "price_pct_vs_median": 11.5,
     "is_underpriced": false
   },
   {
-    "title": "Ford Transit 310 2.0 TDCI L2H2 Trend Automaat",
-    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2024-diesel-861500",
+    "title": "Ford Transit 2.0 TDCI L2H2 | RAPTOR | Camera | Stoelverwarming |",
+    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2020-diesel-110367",
     "source": "regeljelease",
     "country": "nl",
-    "year": 2024,
-    "km": 70798,
-    "price_eur": 29890.0,
+    "year": 2020,
+    "km": 81792,
+    "price_eur": 18950.0,
     "seats": null,
     "emission_standard": null,
     "body_type": null,
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/67879d81-f6c3-42e8-aa25-1dcf871213ba/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/0a7c843a-e7fd-4bb3-9bcf-941d0308627f/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/39d0a2b7-7110-4156-a009-51f30f6539aa/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/63d8161d-95d9-4418-bf65-87aa72a42380/full.jpg?width=760"
+      "https://cdn1.tt.regeljelease.nl/images/666aa3f6-ab05-497f-9946-2a651a80cedb/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/c70124b7-3fe1-421e-9f75-8778a7a44491/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/21d16edc-4f0e-499d-80c7-98199f28763f/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/81ddcf2b-9e63-4a2a-bf48-e137647e4d71/full.jpg?width=760"
     ],
     "vat_hint": null,
     "model_group": "ford_transit_l2h2",
@@ -5672,25 +5523,60 @@
     "matched_token": "transit",
     "score": 55,
     "vat_scheme": "excl",
-    "price_gross_eur": 36167,
+    "price_gross_eur": 22930,
     "vat_evidence": "source default: lease quotes ex-VAT",
     "vat_confidence": "medium",
     "est_conversion_cost_eur": 10500,
     "est_conversion_cost_low_eur": 7000,
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
-    "total_project_cost_eur": 40390.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (35,399/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
+    "total_project_cost_eur": 29450.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 42,
+    "market_median_eur": 16195,
+    "price_pct_vs_median": 17.0,
+    "is_underpriced": false
+  },
+  {
+    "title": "Ford Transit 350 2.0 TDCI L2 H2",
+    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2021-diesel-158476",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 73111,
+    "price_eur": 19049.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/fce70944-fcb1-43b1-9296-d5fa5c39088c/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/d62098a5-fb49-49af-978b-825eeea35ecf/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/85ee6a3b-5d63-46e0-8595-a1e8d4ce98f9/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/a65ab342-f56e-46ca-9d76-9cdbfbeb5166/full.jpg?width=760"
     ],
-    "market_sample_size": 34,
-    "market_median_eur": 23448,
-    "price_pct_vs_median": 27.5,
+    "vat_hint": null,
+    "model_group": "ford_transit_l2h2",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "transit",
+    "score": 55,
+    "vat_scheme": "excl",
+    "price_gross_eur": 23049,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 29549.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 45,
+    "market_median_eur": 16950,
+    "price_pct_vs_median": 12.4,
     "is_underpriced": false
   },
   {
@@ -5735,50 +5621,56 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 63,
-    "market_median_eur": 11950,
-    "price_pct_vs_median": -7.9,
+    "market_sample_size": 62,
+    "market_median_eur": 12000,
+    "price_pct_vs_median": -8.3,
     "is_underpriced": false
   },
   {
-    "title": "Citro\u00ebn Jumper 2.0 HDI 130 pk L2H2 Navi, Airco, Ideaal voor",
-    "url": "https://www.regeljelease.nl/voertuig/citroen-jumper-2017-diesel-827405",
-    "source": "regeljelease",
+    "title": "Opel Movano 2.3 CDTI BiTurbo L2H2 170pk MARGE euro 6 automaa",
+    "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2475746897-opel-movano-2-3-cdti-biturbo-l2h2-170pk-marge-euro-6-automaa",
+    "source": "marktplaats",
     "country": "nl",
-    "year": 2017,
-    "km": 106365,
-    "price_eur": 11850.0,
+    "year": 2018,
+    "km": 172182,
+    "price_eur": 11950.0,
     "seats": null,
     "emission_standard": null,
-    "body_type": null,
+    "body_type": "bestelwagen",
     "weight_kg": null,
-    "remarks": "",
+    "remarks": "De complete onderhoudshistorie is online aanwezig. De inrichting, omvormer en standkachel zijn tegen meerprijs te koop, ook los van elkaar. Algemene informatie carrosserievorm: bestelauto kleur: wit t",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/f63c47bc-8cf5-4126-b53a-a8c070fb0273/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/7816b188-03db-4c55-9dcf-e00dc5b0fb07/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/d3c79354-969d-450f-9015-ee4f1120a040/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/28ffad6e-2343-4d34-967a-486124adc50e/full.jpg?width=760"
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2b7e3a0a-f802-4eb2-bc1e-746ebd9597fa?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/06217d05-288b-4be9-8061-3cbaa01e1ade?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3bcc38d9-1469-4889-b45e-d057318ca59d?rule=ecg_mp_eps$_82.jpg",
+      "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8b9608a7-98e2-43cb-9e0a-871b4be1b648?rule=ecg_mp_eps$_82.jpg"
     ],
     "vat_hint": null,
-    "model_group": "psa_l1l2h1",
+    "model_group": "renault_master_grp",
     "variant": "L2H2",
     "classification_confidence": "high",
-    "matched_token": "jumper",
+    "matched_token": "movano",
     "score": 53,
-    "vat_scheme": "excl",
-    "price_gross_eur": 14338,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
+    "vat_scheme": "margin",
+    "price_gross_eur": 11950,
+    "vat_evidence": "text: marge/margin scheme",
+    "vat_confidence": "high",
     "est_conversion_cost_eur": 10500,
     "est_conversion_cost_low_eur": 7000,
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
-    "total_project_cost_eur": 22350.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 46,
-    "market_median_eur": 11278,
-    "price_pct_vs_median": 5.1,
+    "total_project_cost_eur": 22450.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (21,522/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 38,
+    "market_median_eur": 13832,
+    "price_pct_vs_median": -13.6,
     "is_underpriced": false
   },
   {
@@ -5823,9 +5715,56 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 12999,
-    "price_pct_vs_median": -5.8,
+    "market_sample_size": 75,
+    "market_median_eur": 13219,
+    "price_pct_vs_median": -7.3,
+    "is_underpriced": false
+  },
+  {
+    "title": "Peugeot Boxer 2.2BlueHDi 120pk L2/H2 2x Schuifdeur Euro 6!",
+    "url": "https://www.regeljelease.nl/voertuig/peugeot-boxer-2021-diesel-757704",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 179151,
+    "price_eur": 12850.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/a0b89b33-eb36-4006-b4af-90be3c4e9a23/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/e91d1208-867e-4728-8512-d03f40a29d7c/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/75a3768e-f442-4a5f-aa41-0fb2ed7349ed/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/1dcb1c63-143e-47a3-9829-cf96829ddfcf/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "psa_l1l2h1",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "boxer",
+    "score": 53,
+    "vat_scheme": "excl",
+    "price_gross_eur": 15548,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 23350.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (35,830/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 79,
+    "market_median_eur": 14650,
+    "price_pct_vs_median": -12.3,
     "is_underpriced": false
   },
   {
@@ -5864,9 +5803,9 @@
     "total_project_cost_eur": 23450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 11950,
-    "price_pct_vs_median": 8.4,
+    "market_sample_size": 62,
+    "market_median_eur": 12000,
+    "price_pct_vs_median": 7.9,
     "is_underpriced": false
   },
   {
@@ -5905,9 +5844,9 @@
     "total_project_cost_eur": 23750.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 11950,
-    "price_pct_vs_median": 10.9,
+    "market_sample_size": 62,
+    "market_median_eur": 12000,
+    "price_pct_vs_median": 10.4,
     "is_underpriced": false
   },
   {
@@ -5946,9 +5885,9 @@
     "total_project_cost_eur": 23850.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 69,
-    "market_median_eur": 12999,
-    "price_pct_vs_median": 2.7,
+    "market_sample_size": 75,
+    "market_median_eur": 13219,
+    "price_pct_vs_median": 1.0,
     "is_underpriced": false
   },
   {
@@ -5987,9 +5926,56 @@
     "total_project_cost_eur": 24350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 69,
-    "market_median_eur": 12999,
-    "price_pct_vs_median": 6.5,
+    "market_sample_size": 75,
+    "market_median_eur": 13219,
+    "price_pct_vs_median": 4.8,
+    "is_underpriced": false
+  },
+  {
+    "title": "Fiat Ducato 2.3MultiJet 120pk L2/H2 Euro 6!",
+    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2020-diesel-860092",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2020,
+    "km": 127837,
+    "price_eur": 13850.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/6c82c9e5-6e53-4779-a36d-0e159d7be474/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/1a009318-65a8-4d98-967b-fd5fc9d5a67d/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/8b552f4a-643b-462d-94cf-9897014b9ccc/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/fe0b94a0-8164-47f0-9617-1af8e04aed2e/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "psa_l1l2h1",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "ducato",
+    "score": 53,
+    "vat_scheme": "excl",
+    "price_gross_eur": 16758,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 24350.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (21,306/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 75,
+    "market_median_eur": 13219,
+    "price_pct_vs_median": 4.8,
     "is_underpriced": false
   },
   {
@@ -6028,9 +6014,50 @@
     "total_project_cost_eur": 24450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 11950,
-    "price_pct_vs_median": 16.7,
+    "market_sample_size": 62,
+    "market_median_eur": 12000,
+    "price_pct_vs_median": 16.2,
+    "is_underpriced": false
+  },
+  {
+    "title": "Fiat Ducato 30 2.3 MultiJet L2H2",
+    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2018-diesel-56326852",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2018,
+    "km": 135364,
+    "price_eur": 13950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/1a2bedb4-645a-4ca7-bc07-c02d26cb9d1e/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/ed876456-c287-4f29-9f85-9920834daf6d/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/5ecb9d2e-05e7-4c3d-ae27-e48a59693b9c/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/02e62152-294d-4eed-be70-18d50bb073ec/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "psa_l1l2h1",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "ducato",
+    "score": 53,
+    "vat_scheme": "excl",
+    "price_gross_eur": 16880,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 24450.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 62,
+    "market_median_eur": 12000,
+    "price_pct_vs_median": 16.2,
     "is_underpriced": false
   },
   {
@@ -6075,6 +6102,47 @@
     "is_underpriced": false
   },
   {
+    "title": "Opel Movano 2.3 Turbo L2H2",
+    "url": "https://www.regeljelease.nl/voertuig/opel-movano-2020-diesel-134562",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2020,
+    "km": 99653,
+    "price_eur": 14500.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/a473c99a-f52b-4ec5-966f-54b7174c1dee/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/e0b481e9-ad83-4dde-8231-9b6cbd97d096/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/4ac00e4d-67c4-4518-b5b6-66a472bae21b/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/fc434932-a3f4-4b91-b156-15bdcbc19fa6/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "renault_master_grp",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "movano",
+    "score": 53,
+    "vat_scheme": "excl",
+    "price_gross_eur": 17545,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 25000.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 62,
+    "market_median_eur": 15625,
+    "price_pct_vs_median": -7.2,
+    "is_underpriced": false
+  },
+  {
     "title": "Citro\u00ebn Jumper 140PK L2H2 Airco Cruise Parkeersensoren Euro",
     "url": "https://www.marktplaats.nl/v/auto-s/bestelauto-s/m2474538322-citroen-jumper-140pk-l2h2-airco-cruise-parkeersensoren-euro",
     "source": "marktplaats",
@@ -6116,9 +6184,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 74,
-    "market_median_eur": 16947,
-    "price_pct_vs_median": -13.6,
+    "market_sample_size": 77,
+    "market_median_eur": 16900,
+    "price_pct_vs_median": -13.3,
     "is_underpriced": false
   },
   {
@@ -6160,6 +6228,53 @@
     "market_sample_size": 17,
     "market_median_eur": 11950,
     "price_pct_vs_median": 23.4,
+    "is_underpriced": false
+  },
+  {
+    "title": "Renault Master 2.3 dCi 150PK L2H2 - EURO 6",
+    "url": "https://www.regeljelease.nl/voertuig/renault-master-2021-diesel-924829",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 176750,
+    "price_eur": 14900.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/427514b8-6866-446e-b958-70a8e57ec943/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/313ffceb-e97c-46e7-af9f-f5ba3565fe6c/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/4102b0d1-d1d3-4a8f-bec1-cf8c6a5c1272/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/399c7e9e-4bbd-4b40-8c82-f81539124d1d/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "renault_master_grp",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "master",
+    "score": 53,
+    "vat_scheme": "excl",
+    "price_gross_eur": 18029,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 25400.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (35,350/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": -11.3,
     "is_underpriced": false
   },
   {
@@ -6205,8 +6320,8 @@
       }
     ],
     "market_sample_size": 53,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -3.2,
+    "market_median_eur": 14900,
+    "price_pct_vs_median": 0.3,
     "is_underpriced": false
   },
   {
@@ -6245,9 +6360,9 @@
     "total_project_cost_eur": 25950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 73,
-    "market_median_eur": 12250,
-    "price_pct_vs_median": 26.1,
+    "market_sample_size": 75,
+    "market_median_eur": 12500,
+    "price_pct_vs_median": 23.6,
     "is_underpriced": false
   },
   {
@@ -6287,8 +6402,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 38,
-    "market_median_eur": 14332,
-    "price_pct_vs_median": 7.8,
+    "market_median_eur": 13832,
+    "price_pct_vs_median": 11.7,
     "is_underpriced": false
   },
   {
@@ -6333,9 +6448,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 74,
-    "market_median_eur": 16947,
-    "price_pct_vs_median": -7.4,
+    "market_sample_size": 77,
+    "market_median_eur": 16900,
+    "price_pct_vs_median": -7.1,
     "is_underpriced": false
   },
   {
@@ -6381,8 +6496,55 @@
       }
     ],
     "market_sample_size": 38,
-    "market_median_eur": 14332,
-    "price_pct_vs_median": 10.9,
+    "market_median_eur": 13832,
+    "price_pct_vs_median": 15.0,
+    "is_underpriced": false
+  },
+  {
+    "title": "Fiat Ducato 2.3 L2H2*AUTOM.*KOELAUTO*DAG/NACHT*ECC*CRUISE*3PER",
+    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2021-diesel-837981",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 163214,
+    "price_eur": 15910.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/260caf07-1260-4925-a2c1-b265aaedd3c3/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/ad94a808-7925-4a7c-b8a6-e300580969e8/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/c69299e0-a817-489c-8b0a-118493182844/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/86641894-c57e-4e2d-aa37-59c4141a915d/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "psa_l1l2h1",
+    "variant": "L2H2",
+    "classification_confidence": "high",
+    "matched_token": "ducato",
+    "score": 53,
+    "vat_scheme": "excl",
+    "price_gross_eur": 19251,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 26410.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (32,642/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 79,
+    "market_median_eur": 14650,
+    "price_pct_vs_median": 8.6,
     "is_underpriced": false
   },
   {
@@ -6399,7 +6561,7 @@
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/ba525bac-687c-4bdc-a3e6-d47b4007a9ed/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/a579d901-6e74-465c-8c89-8ff94c0b4740/full.jpg?width=760",
       "https://cdn1.tt.regeljelease.nl/images/660b0241-dc4f-438f-a31a-5302092b9719/full.jpg?width=760",
       "https://cdn1.tt.regeljelease.nl/images/0ff3b7ca-2923-465b-ad8b-1bb5e7e8dec6/full.jpg?width=760",
       "https://cdn1.tt.regeljelease.nl/images/dd12bdd5-af8f-4dd8-b3bf-101991c28767/full.jpg?width=760"
@@ -6427,7 +6589,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 73,
+    "market_sample_size": 79,
     "market_median_eur": 14650,
     "price_pct_vs_median": 12.3,
     "is_underpriced": false
@@ -6474,9 +6636,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 63,
-    "market_median_eur": 15900,
-    "price_pct_vs_median": 6.3,
+    "market_sample_size": 62,
+    "market_median_eur": 15625,
+    "price_pct_vs_median": 8.2,
     "is_underpriced": false
   },
   {
@@ -6521,9 +6683,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 17950,
-    "price_pct_vs_median": -0.3,
+    "market_sample_size": 60,
+    "market_median_eur": 17475,
+    "price_pct_vs_median": 2.4,
     "is_underpriced": false
   },
   {
@@ -6568,9 +6730,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 67,
-    "market_median_eur": 16900,
-    "price_pct_vs_median": 6.2,
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": 6.8,
     "is_underpriced": false
   },
   {
@@ -6615,9 +6777,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 58,
-    "market_median_eur": 17950,
-    "price_pct_vs_median": 0.0,
+    "market_sample_size": 60,
+    "market_median_eur": 17475,
+    "price_pct_vs_median": 2.7,
     "is_underpriced": false
   },
   {
@@ -6657,8 +6819,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 53,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": 16.5,
+    "market_median_eur": 14900,
+    "price_pct_vs_median": 20.8,
     "is_underpriced": false
   },
   {
@@ -6697,9 +6859,9 @@
     "total_project_cost_eur": 29350.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 17950,
-    "price_pct_vs_median": 5.0,
+    "market_sample_size": 60,
+    "market_median_eur": 17475,
+    "price_pct_vs_median": 7.9,
     "is_underpriced": false
   },
   {
@@ -6744,9 +6906,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": -5.5,
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": -7.5,
     "is_underpriced": false
   },
   {
@@ -6785,9 +6947,9 @@
     "total_project_cost_eur": 29450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 15900,
-    "price_pct_vs_median": 19.2,
+    "market_sample_size": 62,
+    "market_median_eur": 15625,
+    "price_pct_vs_median": 21.3,
     "is_underpriced": false
   },
   {
@@ -6826,9 +6988,9 @@
     "total_project_cost_eur": 30400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 41,
-    "market_median_eur": 19900,
-    "price_pct_vs_median": 0.0,
+    "market_sample_size": 39,
+    "market_median_eur": 18845,
+    "price_pct_vs_median": 5.6,
     "is_underpriced": false
   },
   {
@@ -6873,9 +7035,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
-    "market_median_eur": 16900,
-    "price_pct_vs_median": 23.1,
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": 23.8,
     "is_underpriced": false
   },
   {
@@ -6920,97 +7082,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 41,
-    "market_median_eur": 19900,
-    "price_pct_vs_median": 5.3,
-    "is_underpriced": false
-  },
-  {
-    "title": "Peugeot Boxer 2.2 BlueHDi L2 H2",
-    "url": "https://www.regeljelease.nl/voertuig/peugeot-boxer-2024-diesel-936538",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2024,
-    "km": 46587,
-    "price_eur": 20995.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/60df2491-ffc8-471f-89d5-27c6bb637509/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/50c8bbdb-5bbe-4fd1-86d6-18bf821b566e/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/1dde604f-4cfd-4924-b885-d0a0f4435bfb/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/b8c20d54-d63f-4e17-9464-28f9b37f06dd/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "psa_l1l2h1",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "boxer",
-    "score": 53,
-    "vat_scheme": "excl",
-    "price_gross_eur": 25404,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 31495.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (23,293/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 41,
-    "market_median_eur": 19900,
-    "price_pct_vs_median": 5.5,
-    "is_underpriced": false
-  },
-  {
-    "title": "Fiat Ducato 35 2.2 MultiJet L2H2",
-    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2024-diesel-102917",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2024,
-    "km": 39489,
-    "price_eur": 21949.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/f0aa4b95-c13d-4249-a144-0b25433ea8cc/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/26d6a53a-9722-4cd0-a163-8b07afb793dc/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/5226e890-8e90-450e-8b4e-9b1c49c7fe89/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/b512b12f-b9bb-4f27-8add-e49cd86414ae/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "psa_l1l2h1",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "ducato",
-    "score": 53,
-    "vat_scheme": "excl",
-    "price_gross_eur": 26558,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 32449.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 41,
-    "market_median_eur": 19900,
-    "price_pct_vs_median": 10.3,
+    "market_sample_size": 39,
+    "market_median_eur": 18845,
+    "price_pct_vs_median": 11.2,
     "is_underpriced": false
   },
   {
@@ -7055,9 +7129,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": -8.1,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": -7.7,
     "is_underpriced": false
   },
   {
@@ -7096,9 +7170,9 @@
     "total_project_cost_eur": 33450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": -7.3,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": -6.9,
     "is_underpriced": false
   },
   {
@@ -7135,9 +7209,9 @@
     "total_project_cost_eur": 33450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": -7.3,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": -6.9,
     "is_underpriced": false
   },
   {
@@ -7187,9 +7261,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": 9.1,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": 5.1,
     "is_underpriced": false
   },
   {
@@ -7228,9 +7302,9 @@
     "total_project_cost_eur": 35029.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 41,
-    "market_median_eur": 25850,
-    "price_pct_vs_median": -5.1,
+    "market_sample_size": 40,
+    "market_median_eur": 25150,
+    "price_pct_vs_median": -2.5,
     "is_underpriced": false
   },
   {
@@ -7269,9 +7343,9 @@
     "total_project_cost_eur": 35250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": 13.0,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": 8.8,
     "is_underpriced": false
   },
   {
@@ -7316,18 +7390,18 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": 24.1,
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": 21.5,
     "is_underpriced": false
   },
   {
-    "title": "Citro\u00ebn Jumper 2.2 BlueHDi 140 L2H2 3.5t",
-    "url": "https://www.regeljelease.nl/voertuig/citroen-jumper-2025-diesel-113873",
+    "title": "Citro\u00ebn Jumper 2.2 BlueHDi 120 L2H2 3.3t | NW Model | Camera | Led | Cruise | PDC | Airco",
+    "url": "https://www.regeljelease.nl/voertuig/citroen-jumper-2024-diesel-51226694",
     "source": "regeljelease",
     "country": "nl",
-    "year": 2025,
-    "km": 13042,
+    "year": 2024,
+    "km": 18931,
     "price_eur": 24750.0,
     "seats": null,
     "emission_standard": null,
@@ -7335,10 +7409,10 @@
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/32788b2d-a830-46d7-a6ab-834b4b6527c9/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/04e639a0-6a28-4a77-bda5-af81b451a5e6/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/b8371e18-eac1-4976-beca-ab5f11e11e70/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/8b650955-c75f-4f3f-b309-275402953c6f/full.jpg?width=760"
+      "https://cdn1.tt.regeljelease.nl/images/cf9cbe3d-36b1-4fb0-8784-7e8c2fa497cf/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/6fe47d5b-c80a-4c31-b53c-eda6eae8969d/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/88e38875-130c-4cd9-ab50-2e802a42ca3d/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/f6af444d-77e8-4991-ae67-4dc7085e42d2/full.jpg?width=760"
     ],
     "vat_hint": null,
     "model_group": "psa_l1l2h1",
@@ -7357,9 +7431,9 @@
     "total_project_cost_eur": 35250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 35,
-    "market_median_eur": 20995,
-    "price_pct_vs_median": 17.9,
+    "market_sample_size": 39,
+    "market_median_eur": 18845,
+    "price_pct_vs_median": 31.3,
     "is_underpriced": false
   },
   {
@@ -7404,9 +7478,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
-    "market_median_eur": 16900,
-    "price_pct_vs_median": 47.3,
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": 48.2,
     "is_underpriced": false
   },
   {
@@ -7451,9 +7525,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 67,
-    "market_median_eur": 16900,
-    "price_pct_vs_median": 47.3,
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": 48.2,
     "is_underpriced": false
   },
   {
@@ -7498,9 +7572,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": 0.6,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": 1.1,
     "is_underpriced": false
   },
   {
@@ -7539,50 +7613,9 @@
     "total_project_cost_eur": 35400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": 13.7,
-    "is_underpriced": false
-  },
-  {
-    "title": "Fiat Ducato 2.2 120PK L2H2 Glasrasteel Resteelwagen AC CAM",
-    "url": "https://www.regeljelease.nl/voertuig/fiat-ducato-2024-diesel-161722",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2024,
-    "km": 16442,
-    "price_eur": 24950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/88ae55fe-14db-4ef0-b6f4-437bbf3a9cf9/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/b30f0a3f-d493-489e-b808-50b9d6e696f8/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/6b12e99d-b0bd-40fe-af14-38f589c56303/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f9190bf1-4fb2-43e5-a67e-7b7d0e61997c/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "psa_l1l2h1",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "ducato",
-    "score": 53,
-    "vat_scheme": "excl",
-    "price_gross_eur": 30190,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 35450.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 41,
-    "market_median_eur": 19900,
-    "price_pct_vs_median": 25.4,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": 9.5,
     "is_underpriced": false
   },
   {
@@ -7627,9 +7660,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 41,
-    "market_median_eur": 19900,
-    "price_pct_vs_median": 30.4,
+    "market_sample_size": 39,
+    "market_median_eur": 18845,
+    "price_pct_vs_median": 37.7,
     "is_underpriced": false
   },
   {
@@ -7674,9 +7707,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": 12.7,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": 13.2,
     "is_underpriced": false
   },
   {
@@ -7715,9 +7748,9 @@
     "total_project_cost_eur": 38450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 32,
-    "market_median_eur": 11900,
-    "price_pct_vs_median": 134.9,
+    "market_sample_size": 31,
+    "market_median_eur": 11950,
+    "price_pct_vs_median": 133.9,
     "is_underpriced": false
   },
   {
@@ -7756,50 +7789,9 @@
     "total_project_cost_eur": 39444.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": 16.9,
-    "is_underpriced": false
-  },
-  {
-    "title": "Peugeot Boxer L2H2 2.2 BlueHDi 140PK S&S 3.3t",
-    "url": "https://www.regeljelease.nl/voertuig/peugeot-boxer-2026-diesel-143748",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2026,
-    "km": 217,
-    "price_eur": 29950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/3d697a36-f46d-49f0-bc3e-4124b6fe5c54/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/e2534823-e71d-463d-9aed-331ddda4ec76/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/9d2ad3f3-83db-4825-a891-c80d5d0723fb/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/cb8c21bd-f008-4623-9fce-277585554aca/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "psa_l1l2h1",
-    "variant": "L2H2",
-    "classification_confidence": "high",
-    "matched_token": "boxer",
-    "score": 53,
-    "vat_scheme": "excl",
-    "price_gross_eur": 36240,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 40450.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 18,
-    "market_median_eur": 24850,
-    "price_pct_vs_median": 20.5,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": 17.5,
     "is_underpriced": false
   },
   {
@@ -7838,9 +7830,9 @@
     "total_project_cost_eur": 44400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 80,
-    "market_median_eur": 23975,
-    "price_pct_vs_median": 41.4,
+    "market_sample_size": 85,
+    "market_median_eur": 23950,
+    "price_pct_vs_median": 41.5,
     "is_underpriced": false
   },
   {
@@ -7879,9 +7871,9 @@
     "total_project_cost_eur": 44400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": 37.0,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": 37.6,
     "is_underpriced": false
   },
   {
@@ -7920,9 +7912,9 @@
     "total_project_cost_eur": 52380.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 28,
-    "market_median_eur": 28422,
-    "price_pct_vs_median": 47.4,
+    "market_sample_size": 25,
+    "market_median_eur": 28944,
+    "price_pct_vs_median": 44.7,
     "is_underpriced": false
   },
   {
@@ -7961,9 +7953,9 @@
     "total_project_cost_eur": 53050.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 28,
-    "market_median_eur": 28422,
-    "price_pct_vs_median": 49.7,
+    "market_sample_size": 25,
+    "market_median_eur": 28944,
+    "price_pct_vs_median": 47.0,
     "is_underpriced": false
   },
   {
@@ -8002,9 +7994,9 @@
     "total_project_cost_eur": 55360.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 28,
-    "market_median_eur": 28422,
-    "price_pct_vs_median": 57.8,
+    "market_sample_size": 25,
+    "market_median_eur": 28944,
+    "price_pct_vs_median": 55.0,
     "is_underpriced": false
   },
   {
@@ -8043,9 +8035,9 @@
     "total_project_cost_eur": 55500.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 28,
-    "market_median_eur": 28422,
-    "price_pct_vs_median": 58.3,
+    "market_sample_size": 25,
+    "market_median_eur": 28944,
+    "price_pct_vs_median": 55.5,
     "is_underpriced": false
   },
   {
@@ -8091,8 +8083,8 @@
       }
     ],
     "market_sample_size": 48,
-    "market_median_eur": 21700,
-    "price_pct_vs_median": -3.7,
+    "market_median_eur": 21900,
+    "price_pct_vs_median": -4.6,
     "is_underpriced": false
   },
   {
@@ -8137,7 +8129,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 72,
+    "market_sample_size": 70,
     "market_median_eur": 23500,
     "price_pct_vs_median": -8.5,
     "is_underpriced": false
@@ -8178,7 +8170,7 @@
     "total_project_cost_eur": 32400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 72,
+    "market_sample_size": 70,
     "market_median_eur": 23500,
     "price_pct_vs_median": -6.8,
     "is_underpriced": false
@@ -8225,7 +8217,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 72,
+    "market_sample_size": 70,
     "market_median_eur": 23500,
     "price_pct_vs_median": -6.8,
     "is_underpriced": false
@@ -8277,7 +8269,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 72,
+    "market_sample_size": 70,
     "market_median_eur": 23500,
     "price_pct_vs_median": -6.8,
     "is_underpriced": false
@@ -8324,9 +8316,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": -10.6,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": -12.1,
     "is_underpriced": false
   },
   {
@@ -8371,9 +8363,97 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 88,
-    "market_median_eur": 24900,
-    "price_pct_vs_median": -5.6,
+    "market_sample_size": 82,
+    "market_median_eur": 24825,
+    "price_pct_vs_median": -5.3,
+    "is_underpriced": false
+  },
+  {
+    "title": "Volkswagen Crafter 2.0 TDI 140PK L3H2",
+    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2021-diesel-156065",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 82517,
+    "price_eur": 23650.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/68992e4d-c223-431d-a0d1-8b76bd5d1f49/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/1c84758d-de59-4322-84b5-44178d8ac420/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/245c92e4-3c06-4809-8fd6-fa635dd526ee/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/7a350448-6aff-4502-9851-e1f29292111a/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "vw_crafter_tge",
+    "variant": "L3H2",
+    "classification_confidence": "high",
+    "matched_token": "crafter",
+    "score": 51,
+    "vat_scheme": "excl",
+    "price_gross_eur": 28616,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 34150.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 82,
+    "market_median_eur": 24825,
+    "price_pct_vs_median": -4.7,
+    "is_underpriced": false
+  },
+  {
+    "title": "Volkswagen Crafter 2.0TDi 177PK L3H3 Edition",
+    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2023-diesel-59435",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2023,
+    "km": 174649,
+    "price_eur": 23995.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/3479f0b2-dab9-4b23-9803-f9342a7694ea/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/336df438-ae38-45ec-be43-ed1e7b8fd390/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/377050fd-365c-4b83-a708-afd93eb93d5e/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/642fafb2-277c-4eb8-b7c4-4b25cd6b87e3/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "vw_crafter_tge",
+    "variant": "L3H3",
+    "classification_confidence": "high",
+    "matched_token": "crafter",
+    "score": 51,
+    "vat_scheme": "excl",
+    "price_gross_eur": 29034,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 34495.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (58,216/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": -14.0,
     "is_underpriced": false
   },
   {
@@ -8418,9 +8498,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": -6.0,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": -7.7,
     "is_underpriced": false
   },
   {
@@ -8460,96 +8540,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 48,
-    "market_median_eur": 21700,
-    "price_pct_vs_median": 14.1,
-    "is_underpriced": false
-  },
-  {
-    "title": "Volkswagen Crafter 2.0 TDI 140 pk DSG Aut. L3H3 Navi, Camera",
-    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2023-diesel-148853",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2023,
-    "km": 139671,
-    "price_eur": 24800.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/123a5355-6e70-479e-a64b-551943bc6403/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/66be8bdb-4e0a-47ec-84f8-b999d8ab4074/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/e1a2a189-f5a7-42ee-a6ae-713c0341d223/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/827ee6b9-5cb8-406c-b6df-a25f5bbdbbe6/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "crafter",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 30008,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 35300.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (46,557/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": -10.4,
-    "is_underpriced": false
-  },
-  {
-    "title": "Volkswagen Crafter 35 2.0 TDI L3H3 Comfortline",
-    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2022-diesel-156028",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2022,
-    "km": 55235,
-    "price_eur": 24850.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/da680fc3-3615-4f6f-83bd-199c5f3cc67f/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/7546575d-b959-4dc4-8cf0-4fa5d5c8cf11/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/573e11f4-2100-4fa1-afc6-7e0e6685d87a/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/16d3a0d2-f875-417c-a7ab-7cbe59f2b4ee/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "crafter",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 30068,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 35350.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": -5.4,
+    "market_median_eur": 21900,
+    "price_pct_vs_median": 13.0,
     "is_underpriced": false
   },
   {
@@ -8594,9 +8586,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 46,
-    "market_median_eur": 24950,
-    "price_pct_vs_median": -0.2,
+    "market_sample_size": 47,
+    "market_median_eur": 25850,
+    "price_pct_vs_median": -3.7,
     "is_underpriced": false
   },
   {
@@ -8641,7 +8633,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 61,
+    "market_sample_size": 56,
     "market_median_eur": 28900,
     "price_pct_vs_median": -13.8,
     "is_underpriced": false
@@ -8688,9 +8680,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": -10.0,
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": -10.8,
     "is_underpriced": false
   },
   {
@@ -8735,9 +8727,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": -5.2,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": -6.9,
     "is_underpriced": false
   },
   {
@@ -8782,9 +8774,56 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 26300,
-    "price_pct_vs_median": -5.1,
+    "market_sample_size": 59,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": -7.6,
+    "is_underpriced": false
+  },
+  {
+    "title": "MAN TGE 2.0 TDI 140pk L3H2 Automaat",
+    "url": "https://www.regeljelease.nl/voertuig/man-tge-2021-diesel-170387",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 102215,
+    "price_eur": 25490.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/dfe9b73a-b8c2-478a-9f05-a64b315a148a/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/cc936616-fb91-4e73-90a8-4221326b4b24/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/77dad597-ee72-45c8-968f-9043dd8bb3bf/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/e24e0516-0be7-4a71-95ff-910e14647ef5/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "vw_crafter_tge",
+    "variant": "L3H2",
+    "classification_confidence": "high",
+    "matched_token": "tge",
+    "score": 51,
+    "vat_scheme": "excl",
+    "price_gross_eur": 30843,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 35990.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (20,443/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 82,
+    "market_median_eur": 24825,
+    "price_pct_vs_median": 2.7,
     "is_underpriced": false
   },
   {
@@ -8823,7 +8862,7 @@
     "total_project_cost_eur": 36200.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 72,
+    "market_sample_size": 70,
     "market_median_eur": 23500,
     "price_pct_vs_median": 9.4,
     "is_underpriced": false
@@ -8865,96 +8904,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 48,
-    "market_median_eur": 21700,
-    "price_pct_vs_median": 19.4,
-    "is_underpriced": false
-  },
-  {
-    "title": "MAN TGE 140Pk L3 H3 HD Automaat Airco Cruise Camera",
-    "url": "https://www.regeljelease.nl/voertuig/man-tge-2024-diesel-52852",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2024,
-    "km": 99846,
-    "price_eur": 25900.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/fd9c5855-fd02-46d8-880d-fcc01565c0f8/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/696cf225-cd54-42d1-ae4f-f73fcfe3d96c/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f0f7c89b-5726-46c1-b712-9abece8936d0/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/969f2966-c282-4421-a124-36818fde3d0b/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "tge",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 31339,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 36400.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (49,923/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 61,
-    "market_median_eur": 28900,
-    "price_pct_vs_median": -10.4,
-    "is_underpriced": false
-  },
-  {
-    "title": "Volkswagen Crafter Bestel 50 2.0 TDI L3H2 DLComfortline DSG",
-    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2019-diesel-113949",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2019,
-    "km": 98003,
-    "price_eur": 25950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/58e0a59f-2d70-4150-8f35-071d34439854/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/2139014e-f3a1-4fce-93fd-358f53168ebe/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/bbcbc321-cb90-4a04-a90c-a9d94beec74d/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/e06864d8-be8f-4dc9-98ea-210457c6c02b/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H2",
-    "classification_confidence": "high",
-    "matched_token": "crafter",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 31400,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 36450.0,
-    "risk_score": 0,
-    "risk_flags": [],
-    "market_sample_size": 48,
-    "market_median_eur": 21700,
-    "price_pct_vs_median": 19.6,
+    "market_median_eur": 21900,
+    "price_pct_vs_median": 18.3,
     "is_underpriced": false
   },
   {
@@ -8993,9 +8944,9 @@
     "total_project_cost_eur": 37200.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 52,
-    "market_median_eur": 25375,
-    "price_pct_vs_median": 5.2,
+    "market_sample_size": 53,
+    "market_median_eur": 25900,
+    "price_pct_vs_median": 3.1,
     "is_underpriced": false
   },
   {
@@ -9034,9 +8985,56 @@
     "total_project_cost_eur": 37250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 72,
+    "market_sample_size": 70,
     "market_median_eur": 23500,
     "price_pct_vs_median": 13.8,
+    "is_underpriced": false
+  },
+  {
+    "title": "MAN TGE 35 2.0 L3H3 ZB-Edition | Stoelverw. | Standkachel | Camera | Carplay",
+    "url": "https://www.regeljelease.nl/voertuig/man-tge-2021-diesel-157588",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2021,
+    "km": 131680,
+    "price_eur": 26750.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/50bb1c68-6e00-46b8-b01f-8c65466867f0/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/ff984759-09d7-46bf-914e-5e5d441b9c60/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/cd6644b8-199c-4ac3-9efd-e52c5a14ff4b/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/4d24e240-f37b-4641-b602-87a21e72935c/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "vw_crafter_tge",
+    "variant": "L3H3",
+    "classification_confidence": "high",
+    "matched_token": "tge",
+    "score": 51,
+    "vat_scheme": "excl",
+    "price_gross_eur": 32368,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 37250.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (26,336/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 82,
+    "market_median_eur": 24825,
+    "price_pct_vs_median": 7.8,
     "is_underpriced": false
   },
   {
@@ -9081,9 +9079,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 65,
-    "market_median_eur": 29944,
-    "price_pct_vs_median": -10.3,
+    "market_sample_size": 67,
+    "market_median_eur": 30900,
+    "price_pct_vs_median": -13.1,
     "is_underpriced": false
   },
   {
@@ -9128,56 +9126,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": -2.8,
-    "is_underpriced": false
-  },
-  {
-    "title": "Volkswagen Crafter 177pk Automaat L3H3 LED Airco Navi Cruise Trekhaak Camera Carplay Euro6 L2H2 Airco Cruise control",
-    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2023-diesel-149093",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2023,
-    "km": 77150,
-    "price_eur": 27440.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/66e4e6e1-c96f-4eee-9ce6-5da76d8b4a8b/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/4ca2d2ca-d67e-4002-973d-5186e41d782c/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/e1d6554c-b1a1-492a-922e-dba2a46bd531/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/54a1dfd2-75ac-42a8-bdc9-74bc33c7561c/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "crafter",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 33202,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 37940.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (25,716/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": -0.8,
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": -3.6,
     "is_underpriced": false
   },
   {
@@ -9222,9 +9173,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 65,
-    "market_median_eur": 29944,
-    "price_pct_vs_median": -6.8,
+    "market_sample_size": 67,
+    "market_median_eur": 30900,
+    "price_pct_vs_median": -9.7,
     "is_underpriced": false
   },
   {
@@ -9269,9 +9220,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 0.8,
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
@@ -9310,9 +9261,9 @@
     "total_project_cost_eur": 38400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 0.8,
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
@@ -9357,29 +9308,29 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 0.8,
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
-    "title": "Volkswagen Crafter 2.0TDi 177PK DSG Automaat L3H3 | Camera",
-    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2023-diesel-114843",
+    "title": "Volkswagen Crafter 35 2.0 TDI L3H3 Camera Carplay Cruise Laadruimte betimmert",
+    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2024-diesel-167617",
     "source": "regeljelease",
     "country": "nl",
-    "year": 2023,
-    "km": 132263,
-    "price_eur": 27950.0,
+    "year": 2024,
+    "km": 60980,
+    "price_eur": 28500.0,
     "seats": null,
     "emission_standard": null,
     "body_type": null,
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/46538382-26bb-4262-9e1f-aaa9cd9ec699/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/962a3612-45a2-4798-85a5-dcd5f1503199/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/4398749f-2fb2-4f46-bc59-a1cdeb17309e/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f6efab98-3a64-4203-a4a6-15cd1fb1f66b/full.jpg?width=760"
+      "https://cdn1.tt.regeljelease.nl/images/cef36160-1221-4bc5-9092-35bff08527c1/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/996efd05-9e8d-49b7-8b0b-591bc940f854/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/5f21caa4-b384-40c3-b922-f847ecd30057/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/bf148562-147a-4c18-ad6c-c890902609ec/full.jpg?width=760"
     ],
     "vat_hint": null,
     "model_group": "vw_crafter_tge",
@@ -9388,45 +9339,45 @@
     "matched_token": "crafter",
     "score": 51,
     "vat_scheme": "excl",
-    "price_gross_eur": 33820,
+    "price_gross_eur": 34485,
     "vat_evidence": "source default: lease quotes ex-VAT",
     "vat_confidence": "medium",
     "est_conversion_cost_eur": 10500,
     "est_conversion_cost_low_eur": 7000,
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
-    "total_project_cost_eur": 38450.0,
+    "total_project_cost_eur": 39000.0,
     "risk_score": 2,
     "risk_flags": [
       {
         "code": "very_high_km_per_year",
-        "label": "Very high km/year (44,087/yr) \u2014 highway-thrashed risk",
+        "label": "Very high km/year (30,490/yr) \u2014 highway-thrashed risk",
         "severity": "high"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 1.0,
+    "market_sample_size": 56,
+    "market_median_eur": 28900,
+    "price_pct_vs_median": -1.4,
     "is_underpriced": false
   },
   {
-    "title": "Mercedes-Benz Sprinter 317 CDI Automaat L3H2 AC/Climate MBUX 3,5t Trekhaak Camera Euro6 L3 Airco Trekhaak",
-    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2023-diesel-161792",
+    "title": "Mercedes-Benz Sprinter 317 CDI 170 pk L3H2 DHL Uitvoering, Navi, Camera",
+    "url": "https://www.regeljelease.nl/voertuig/mercedes-benz-sprinter-2022-diesel-776172",
     "source": "regeljelease",
     "country": "nl",
-    "year": 2023,
-    "km": 88655,
-    "price_eur": 28400.0,
+    "year": 2022,
+    "km": 41332,
+    "price_eur": 28800.0,
     "seats": null,
     "emission_standard": null,
     "body_type": null,
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/ee5dcb18-7687-45c2-9d06-1b6691d04690/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/66bfb2cb-d0a3-449b-94d2-654e3186d38b/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/3573f94d-ce1a-4fef-83af-0acaed61fd17/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/2909e449-79d9-4715-a484-cb4db21810cc/full.jpg?width=760"
+      "https://cdn1.tt.regeljelease.nl/images/a9031103-2a36-42ae-8d2a-4e31d42506b0/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/ddc9b929-c329-4adf-adc5-17789f0dcac0/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/e09ed5b5-2485-4cb5-b87c-ff1a5560ff69/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/d78b3f7c-4ba2-417a-a831-c1e71ea28933/full.jpg?width=760"
     ],
     "vat_hint": null,
     "model_group": "mercedes_sprinter",
@@ -9435,25 +9386,19 @@
     "matched_token": "sprinter",
     "score": 51,
     "vat_scheme": "excl",
-    "price_gross_eur": 34364,
+    "price_gross_eur": 34848,
     "vat_evidence": "source default: lease quotes ex-VAT",
     "vat_confidence": "medium",
     "est_conversion_cost_eur": 10500,
     "est_conversion_cost_low_eur": 7000,
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
-    "total_project_cost_eur": 38900.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (29,551/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 50,
-    "market_median_eur": 31450,
-    "price_pct_vs_median": -9.7,
+    "total_project_cost_eur": 39300.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 67,
+    "market_median_eur": 30900,
+    "price_pct_vs_median": -6.8,
     "is_underpriced": false
   },
   {
@@ -9498,9 +9443,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 4.4,
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": 3.6,
     "is_underpriced": false
   },
   {
@@ -9545,9 +9490,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 10.0,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": 8.0,
     "is_underpriced": false
   },
   {
@@ -9592,9 +9537,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 10.0,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": 8.0,
     "is_underpriced": false
   },
   {
@@ -9639,9 +9584,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 10.0,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": 8.0,
     "is_underpriced": false
   },
   {
@@ -9686,150 +9631,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 10.0,
-    "is_underpriced": false
-  },
-  {
-    "title": "Volkswagen Crafter 35 2.0 TDI L3H2 PB Edition",
-    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2023-diesel-22862",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2023,
-    "km": 106448,
-    "price_eur": 28995.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/b5351215-fb75-42f0-9f65-197798cadf2e/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/9ddb590b-49a8-4ec7-940a-684723a16cc6/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f0e66f0a-3e4f-4dc4-860b-fba1233950c9/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f9988930-c265-4011-a0e9-c753c7d74535/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H2",
-    "classification_confidence": "high",
-    "matched_token": "crafter",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 35084,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 39495.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (35,482/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 4.8,
-    "is_underpriced": false
-  },
-  {
-    "title": "Volkswagen Crafter 35 2.0 TDI 177PK L3H2 D.C.",
-    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2023-diesel-158111",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2023,
-    "km": 79616,
-    "price_eur": 29925.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/d60118c9-6a86-4df5-837d-4bcf5701900c/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/a368b885-08cf-4bd6-b283-ffaa942cff84/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/7b45b0b6-8bf7-4c53-b627-10658eff2c8e/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/fdbb4e8a-d966-47b7-a2ad-d85697442cc4/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H2",
-    "classification_confidence": "high",
-    "matched_token": "crafter",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 36209,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 40425.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (26,538/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 8.1,
-    "is_underpriced": false
-  },
-  {
-    "title": "MAN TGE L3H3/L2H2 140PK Automaat",
-    "url": "https://www.regeljelease.nl/voertuig/man-tge-2022-diesel-55944564",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2022,
-    "km": 96169,
-    "price_eur": 29950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/9bdad392-853d-415f-b7f8-4e1785208f4b/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/352c7e42-1e33-429a-ba34-f741dbaac8c7/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/c9c0bf38-f562-4ddd-a9af-4cbaf22a34e5/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/66650a1e-a762-4793-823c-69885b4d9bf6/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "vw_crafter_tge",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "tge",
-    "score": 51,
-    "vat_scheme": "excl",
-    "price_gross_eur": 36240,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 40450.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (24,042/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 14.0,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": 8.0,
     "is_underpriced": false
   },
   {
@@ -9874,9 +9678,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 50,
-    "market_median_eur": 31450,
-    "price_pct_vs_median": -1.7,
+    "market_sample_size": 52,
+    "market_median_eur": 32900,
+    "price_pct_vs_median": -6.1,
     "is_underpriced": false
   },
   {
@@ -9921,9 +9725,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 18.0,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": 15.9,
     "is_underpriced": false
   },
   {
@@ -9968,7 +9772,7 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 61,
+    "market_sample_size": 56,
     "market_median_eur": 28900,
     "price_pct_vs_median": 8.8,
     "is_underpriced": false
@@ -10007,9 +9811,9 @@
     "total_project_cost_eur": 41950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 70,
-    "market_median_eur": 27672,
-    "price_pct_vs_median": 13.7,
+    "market_sample_size": 67,
+    "market_median_eur": 27900,
+    "price_pct_vs_median": 12.7,
     "is_underpriced": false
   },
   {
@@ -10048,9 +9852,9 @@
     "total_project_cost_eur": 42450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 21.6,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": 19.4,
     "is_underpriced": false
   },
   {
@@ -10095,9 +9899,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 82,
-    "market_median_eur": 26275,
-    "price_pct_vs_median": 25.2,
+    "market_sample_size": 78,
+    "market_median_eur": 26750,
+    "price_pct_vs_median": 23.0,
     "is_underpriced": false
   },
   {
@@ -10142,7 +9946,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 61,
+    "market_sample_size": 56,
     "market_median_eur": 28900,
     "price_pct_vs_median": 15.7,
     "is_underpriced": false
@@ -10183,7 +9987,7 @@
     "total_project_cost_eur": 45000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 13,
+    "market_sample_size": 15,
     "market_median_eur": 33450,
     "price_pct_vs_median": 3.1,
     "is_underpriced": false
@@ -10230,9 +10034,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 50,
-    "market_median_eur": 31450,
-    "price_pct_vs_median": 11.0,
+    "market_sample_size": 52,
+    "market_median_eur": 32900,
+    "price_pct_vs_median": 6.1,
     "is_underpriced": false
   },
   {
@@ -10271,7 +10075,7 @@
     "total_project_cost_eur": 46788.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 13,
+    "market_sample_size": 15,
     "market_median_eur": 33450,
     "price_pct_vs_median": 8.5,
     "is_underpriced": false
@@ -10318,9 +10122,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 18.2,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 14.5,
     "is_underpriced": false
   },
   {
@@ -10365,9 +10169,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 18.2,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 14.5,
     "is_underpriced": false
   },
   {
@@ -10412,9 +10216,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 26300,
-    "price_pct_vs_median": 51.3,
+    "market_sample_size": 59,
+    "market_median_eur": 27000,
+    "price_pct_vs_median": 47.4,
     "is_underpriced": false
   },
   {
@@ -10453,9 +10257,50 @@
     "total_project_cost_eur": 50400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 13,
+    "market_sample_size": 15,
     "market_median_eur": 33450,
     "price_pct_vs_median": 19.3,
+    "is_underpriced": false
+  },
+  {
+    "title": "Volkswagen Crafter 35 2.0 TDI L3H3 Trendline",
+    "url": "https://www.regeljelease.nl/voertuig/volkswagen-crafter-2024-diesel-828906",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2024,
+    "km": 21500,
+    "price_eur": 41950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/68233ced-dbba-4e91-a7c9-37ea4e486b00/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/bf75a83e-eb99-4620-95b0-4d566c355a7b/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/ab844294-e1c7-4122-8c46-cf797c28a897/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/de719780-d0d0-40bf-953b-49987dfa29ec/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "vw_crafter_tge",
+    "variant": "L3H3",
+    "classification_confidence": "high",
+    "matched_token": "crafter",
+    "score": 51,
+    "vat_scheme": "excl",
+    "price_gross_eur": 50760,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 52450.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 56,
+    "market_median_eur": 28900,
+    "price_pct_vs_median": 45.2,
     "is_underpriced": false
   },
   {
@@ -10500,9 +10345,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 40,
-    "market_median_eur": 32900,
-    "price_pct_vs_median": 36.2,
+    "market_sample_size": 42,
+    "market_median_eur": 33970,
+    "price_pct_vs_median": 31.9,
     "is_underpriced": false
   },
   {
@@ -10582,97 +10427,50 @@
     "total_project_cost_eur": 26250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 33,
-    "market_median_eur": 13950,
-    "price_pct_vs_median": 12.9,
+    "market_sample_size": 34,
+    "market_median_eur": 14322,
+    "price_pct_vs_median": 10.0,
     "is_underpriced": false
   },
   {
-    "title": "Ford Transit 2.0TDCI 130PK L3H2 Cruisecontrol / Camera / Trekhaak / Euro6",
-    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2022-diesel-57624249",
+    "title": "Ford Transit 2.0 TDCI L3H3",
+    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2024-diesel-933398",
     "source": "regeljelease",
     "country": "nl",
-    "year": 2022,
-    "km": 70717,
-    "price_eur": 18850.0,
+    "year": 2024,
+    "km": 32401,
+    "price_eur": 21900.0,
     "seats": null,
     "emission_standard": null,
     "body_type": null,
     "weight_kg": null,
     "remarks": "",
     "images": [
-      "https://cdn1.tt.regeljelease.nl/images/fd35eed5-0538-40c6-b684-d7aebf219096/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f7a5577f-fd40-44c2-9477-855dd4302b97/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/bb663ff2-9392-4f8f-a47a-358e361d33f6/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/91b70db1-55ea-44c7-b561-2fe011603827/full.jpg?width=760"
+      "https://cdn1.tt.regeljelease.nl/images/62548f1b-dca5-4a10-a50e-f42136d3523e/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/5a35f93e-391c-4b9c-bf04-f92ae4ffc709/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/73a9c3c0-b620-4384-a62b-99e2b330a8af/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/d764b904-30ef-41d1-8790-bc531e062491/full.jpg?width=760"
     ],
     "vat_hint": null,
     "model_group": "ford_transit_l2h2",
-    "variant": "L3H2",
+    "variant": "L3H3",
     "classification_confidence": "high",
     "matched_token": "transit",
     "score": 50,
     "vat_scheme": "excl",
-    "price_gross_eur": 22808,
+    "price_gross_eur": 26499,
     "vat_evidence": "source default: lease quotes ex-VAT",
     "vat_confidence": "medium",
     "est_conversion_cost_eur": 10500,
     "est_conversion_cost_low_eur": 7000,
     "est_conversion_cost_high_eur": 14000,
     "conversion_effort": "moderate",
-    "total_project_cost_eur": 29350.0,
+    "total_project_cost_eur": 32400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 55,
-    "market_median_eur": 18900,
-    "price_pct_vs_median": -0.3,
-    "is_underpriced": false
-  },
-  {
-    "title": "Ford Transit 350 2.0 TDCI L3H2 | CarPlay | Navigatie | Camera | Cruise control | Elek stoel",
-    "url": "https://www.regeljelease.nl/voertuig/ford-transit-2023-diesel-153154",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2023,
-    "km": 124425,
-    "price_eur": 20900.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/a13fc253-4e04-4049-8ca2-379bb2d0230c/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/1a6ae4cc-df0f-44cc-9001-00a83c12efe3/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/8c8d0b50-4eee-4df0-9aa3-d49492e0eb2f/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/f4d322f0-4a4a-493d-92a6-d4f5dac1d416/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "ford_transit_l2h2",
-    "variant": "L3H2",
-    "classification_confidence": "high",
-    "matched_token": "transit",
-    "score": 50,
-    "vat_scheme": "excl",
-    "price_gross_eur": 25289,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 31400.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (41,475/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 48,
-    "market_median_eur": 21448,
-    "price_pct_vs_median": -2.6,
+    "market_sample_size": 32,
+    "market_median_eur": 23448,
+    "price_pct_vs_median": -6.6,
     "is_underpriced": false
   },
   {
@@ -10711,7 +10509,7 @@
     "total_project_cost_eur": 38400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 47,
+    "market_sample_size": 45,
     "market_median_eur": 16950,
     "price_pct_vs_median": 64.6,
     "is_underpriced": false
@@ -10752,9 +10550,9 @@
     "total_project_cost_eur": 38400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 48,
-    "market_median_eur": 21448,
-    "price_pct_vs_median": 30.1,
+    "market_sample_size": 46,
+    "market_median_eur": 21675,
+    "price_pct_vs_median": 28.7,
     "is_underpriced": false
   },
   {
@@ -10793,9 +10591,9 @@
     "total_project_cost_eur": 20950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 11950,
-    "price_pct_vs_median": -12.6,
+    "market_sample_size": 62,
+    "market_median_eur": 12000,
+    "price_pct_vs_median": -12.9,
     "is_underpriced": false
   },
   {
@@ -10845,9 +10643,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 46,
-    "market_median_eur": 11278,
-    "price_pct_vs_median": -2.5,
+    "market_sample_size": 45,
+    "market_median_eur": 11555,
+    "price_pct_vs_median": -4.8,
     "is_underpriced": false
   },
   {
@@ -10886,9 +10684,9 @@
     "total_project_cost_eur": 22000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 69,
-    "market_median_eur": 12999,
-    "price_pct_vs_median": -11.5,
+    "market_sample_size": 75,
+    "market_median_eur": 13219,
+    "price_pct_vs_median": -13.0,
     "is_underpriced": false
   },
   {
@@ -10927,9 +10725,9 @@
     "total_project_cost_eur": 22450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 46,
-    "market_median_eur": 11278,
-    "price_pct_vs_median": 6.0,
+    "market_sample_size": 45,
+    "market_median_eur": 11555,
+    "price_pct_vs_median": 3.4,
     "is_underpriced": false
   },
   {
@@ -10968,9 +10766,9 @@
     "total_project_cost_eur": 22500.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 69,
-    "market_median_eur": 12999,
-    "price_pct_vs_median": -7.7,
+    "market_sample_size": 75,
+    "market_median_eur": 13219,
+    "price_pct_vs_median": -9.2,
     "is_underpriced": false
   },
   {
@@ -11009,9 +10807,9 @@
     "total_project_cost_eur": 23000.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 73,
-    "market_median_eur": 12250,
-    "price_pct_vs_median": 2.0,
+    "market_sample_size": 75,
+    "market_median_eur": 12500,
+    "price_pct_vs_median": 0.0,
     "is_underpriced": false
   },
   {
@@ -11056,56 +10854,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 73,
+    "market_sample_size": 79,
     "market_median_eur": 14650,
     "price_pct_vs_median": -11.3,
-    "is_underpriced": false
-  },
-  {
-    "title": "Opel Movano 2.3 Turbo 135PK L3H2 / 2500kg Trekhaak / Navi / Airco / Camera / Comfortstoel met armleuning",
-    "url": "https://www.regeljelease.nl/voertuig/opel-movano-2021-diesel-55198",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2021,
-    "km": 104453,
-    "price_eur": 14400.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/5f3bc8e3-0079-4c12-adb3-15acb27134a9/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/72e8a137-4e16-4066-9252-659474c96720/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/b1047368-0643-49df-a3a9-b7fb8d69f89d/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/17955600-6a34-47a5-bbfb-37a3918e0477/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "renault_master_grp",
-    "variant": "L3H2",
-    "classification_confidence": "high",
-    "matched_token": "movano",
-    "score": 49,
-    "vat_scheme": "excl",
-    "price_gross_eur": 17424,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 24900.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (20,890/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 67,
-    "market_median_eur": 16900,
-    "price_pct_vs_median": -14.8,
     "is_underpriced": false
   },
   {
@@ -11145,8 +10896,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 53,
-    "market_median_eur": 15450,
-    "price_pct_vs_median": -3.2,
+    "market_median_eur": 14900,
+    "price_pct_vs_median": 0.3,
     "is_underpriced": false
   },
   {
@@ -11191,9 +10942,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 74,
-    "market_median_eur": 16947,
-    "price_pct_vs_median": -11.5,
+    "market_sample_size": 77,
+    "market_median_eur": 16900,
+    "price_pct_vs_median": -11.3,
     "is_underpriced": false
   },
   {
@@ -11238,9 +10989,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 67,
-    "market_median_eur": 16900,
-    "price_pct_vs_median": -0.9,
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": -0.3,
     "is_underpriced": false
   },
   {
@@ -11279,9 +11030,56 @@
     "total_project_cost_eur": 27400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 67,
+    "market_sample_size": 68,
+    "market_median_eur": 16800,
+    "price_pct_vs_median": 0.6,
+    "is_underpriced": false
+  },
+  {
+    "title": "Citro\u00ebn Jumper 35 2.2 BlueHDi 140 L3H3 Driver",
+    "url": "https://www.regeljelease.nl/voertuig/citroen-jumper-2022-diesel-166130",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2022,
+    "km": 132093,
+    "price_eur": 16950.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/dde70111-4651-4a8f-8075-7ddef1f9cd81/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/0ebdb55f-e5cd-4443-929f-e25727442242/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/52a529f1-c82e-45ee-9944-f1d4865a1350/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/caab68cb-8165-45d6-bb34-c3d6c4c38b5a/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "psa_l1l2h1",
+    "variant": "L3H3",
+    "classification_confidence": "high",
+    "matched_token": "jumper",
+    "score": 49,
+    "vat_scheme": "excl",
+    "price_gross_eur": 20510,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 27450.0,
+    "risk_score": 2,
+    "risk_flags": [
+      {
+        "code": "very_high_km_per_year",
+        "label": "Very high km/year (33,023/yr) \u2014 highway-thrashed risk",
+        "severity": "high"
+      }
+    ],
+    "market_sample_size": 77,
     "market_median_eur": 16900,
-    "price_pct_vs_median": 0.0,
+    "price_pct_vs_median": 0.3,
     "is_underpriced": false
   },
   {
@@ -11320,7 +11118,7 @@
     "total_project_cost_eur": 27950.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 73,
+    "market_sample_size": 79,
     "market_median_eur": 14650,
     "price_pct_vs_median": 19.1,
     "is_underpriced": false
@@ -11361,9 +11159,9 @@
     "total_project_cost_eur": 28780.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 63,
-    "market_median_eur": 11950,
-    "price_pct_vs_median": 53.0,
+    "market_sample_size": 62,
+    "market_median_eur": 12000,
+    "price_pct_vs_median": 52.3,
     "is_underpriced": false
   },
   {
@@ -11403,8 +11201,8 @@
     "risk_score": 0,
     "risk_flags": [],
     "market_sample_size": 38,
-    "market_median_eur": 14332,
-    "price_pct_vs_median": 31.5,
+    "market_median_eur": 13832,
+    "price_pct_vs_median": 36.2,
     "is_underpriced": false
   },
   {
@@ -11449,7 +11247,7 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 73,
+    "market_sample_size": 79,
     "market_median_eur": 14650,
     "price_pct_vs_median": 29.0,
     "is_underpriced": false
@@ -11496,56 +11294,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": -0.3,
-    "is_underpriced": false
-  },
-  {
-    "title": "Renault Master T35 2.3 dCi 135 L3H3 Comfort-",
-    "url": "https://www.regeljelease.nl/voertuig/renault-master-2022-diesel-165510",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2022,
-    "km": 82785,
-    "price_eur": 19900.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/76501c8b-2359-471c-9fbb-68af0cd29aca/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/c84e3954-550d-4e85-9900-023dfe080867/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/d1b3f063-a909-48c7-85a3-5af1ff16e46f/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/3ed36a44-8a76-4aff-81ec-ad5b2e122d76/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "renault_master_grp",
-    "variant": "L3H3",
-    "classification_confidence": "high",
-    "matched_token": "master",
-    "score": 49,
-    "vat_scheme": "excl",
-    "price_gross_eur": 24079,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 30400.0,
-    "risk_score": 1,
-    "risk_flags": [
-      {
-        "code": "high_km_per_year",
-        "label": "High km/year (20,696/yr) \u2014 above-average wear",
-        "severity": "warn"
-      }
-    ],
-    "market_sample_size": 73,
-    "market_median_eur": 19950,
-    "price_pct_vs_median": -0.3,
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": -2.3,
     "is_underpriced": false
   },
   {
@@ -11590,9 +11341,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": -8.9,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": -12.3,
     "is_underpriced": false
   },
   {
@@ -11631,9 +11382,50 @@
     "total_project_cost_eur": 31250.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 58,
-    "market_median_eur": 17950,
-    "price_pct_vs_median": 15.6,
+    "market_sample_size": 60,
+    "market_median_eur": 17475,
+    "price_pct_vs_median": 18.7,
+    "is_underpriced": false
+  },
+  {
+    "title": "Renault Master T35 2.3 dCi 135 L3H3 Comfort-",
+    "url": "https://www.regeljelease.nl/voertuig/renault-master-2022-diesel-165509",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2022,
+    "km": 35023,
+    "price_eur": 22900.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/1c9223fb-b67b-4080-8673-517aa7857af6/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/1eef0319-0c5f-4eea-935f-6888df92c375/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/dd5095c3-ca0b-41a8-b290-814d28e4c0e8/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/bfddb234-916c-4a5f-bcbe-72f10688ce89/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "renault_master_grp",
+    "variant": "L3H3",
+    "classification_confidence": "high",
+    "matched_token": "master",
+    "score": 49,
+    "vat_scheme": "excl",
+    "price_gross_eur": 27709,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 33400.0,
+    "risk_score": 0,
+    "risk_flags": [],
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": 12.4,
     "is_underpriced": false
   },
   {
@@ -11672,9 +11464,9 @@
     "total_project_cost_eur": 34400.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 69,
-    "market_median_eur": 21900,
-    "price_pct_vs_median": 9.1,
+    "market_sample_size": 67,
+    "market_median_eur": 22750,
+    "price_pct_vs_median": 5.1,
     "is_underpriced": false
   },
   {
@@ -11719,9 +11511,9 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 41,
-    "market_median_eur": 19900,
-    "price_pct_vs_median": 20.4,
+    "market_sample_size": 39,
+    "market_median_eur": 18845,
+    "price_pct_vs_median": 27.1,
     "is_underpriced": false
   },
   {
@@ -11760,9 +11552,9 @@
     "total_project_cost_eur": 35900.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": 2.6,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": 3.1,
     "is_underpriced": false
   },
   {
@@ -11807,9 +11599,56 @@
         "severity": "warn"
       }
     ],
-    "market_sample_size": 56,
-    "market_median_eur": 24750,
-    "price_pct_vs_median": 5.0,
+    "market_sample_size": 54,
+    "market_median_eur": 24640,
+    "price_pct_vs_median": 5.5,
+    "is_underpriced": false
+  },
+  {
+    "title": "Renault Master 2.3DCI L3H2 130PK Carrier Koel/Vries + 220V Stekker EURO 6",
+    "url": "https://www.regeljelease.nl/voertuig/renault-master-2022-diesel-159713",
+    "source": "regeljelease",
+    "country": "nl",
+    "year": 2022,
+    "km": 93000,
+    "price_eur": 27500.0,
+    "seats": null,
+    "emission_standard": null,
+    "body_type": null,
+    "weight_kg": null,
+    "remarks": "",
+    "images": [
+      "https://cdn1.tt.regeljelease.nl/images/1fa6b711-0606-4daa-a4ab-0a42b4382306/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/ccea10c9-b3ea-4696-8891-4bdb143a6ba0/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/9f225419-4296-49bd-979a-1254490dfb87/full.jpg?width=760",
+      "https://cdn1.tt.regeljelease.nl/images/3ab92d03-7faa-40c4-90c3-50c30b6b375a/full.jpg?width=760"
+    ],
+    "vat_hint": null,
+    "model_group": "renault_master_grp",
+    "variant": "L3H2",
+    "classification_confidence": "high",
+    "matched_token": "master",
+    "score": 49,
+    "vat_scheme": "excl",
+    "price_gross_eur": 33275,
+    "vat_evidence": "source default: lease quotes ex-VAT",
+    "vat_confidence": "medium",
+    "est_conversion_cost_eur": 10500,
+    "est_conversion_cost_low_eur": 7000,
+    "est_conversion_cost_high_eur": 14000,
+    "conversion_effort": "moderate",
+    "total_project_cost_eur": 38000.0,
+    "risk_score": 1,
+    "risk_flags": [
+      {
+        "code": "high_km_per_year",
+        "label": "High km/year (23,250/yr) \u2014 above-average wear",
+        "severity": "warn"
+      }
+    ],
+    "market_sample_size": 72,
+    "market_median_eur": 20375,
+    "price_pct_vs_median": 35.0,
     "is_underpriced": false
   },
   {
@@ -11848,9 +11687,9 @@
     "total_project_cost_eur": 38185.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 18,
-    "market_median_eur": 24850,
-    "price_pct_vs_median": 11.4,
+    "market_sample_size": 13,
+    "market_median_eur": 24750,
+    "price_pct_vs_median": 11.9,
     "is_underpriced": false
   },
   {
@@ -11889,9 +11728,9 @@
     "total_project_cost_eur": 42450.0,
     "risk_score": 0,
     "risk_flags": [],
-    "market_sample_size": 41,
-    "market_median_eur": 19900,
-    "price_pct_vs_median": 60.6,
+    "market_sample_size": 39,
+    "market_median_eur": 18845,
+    "price_pct_vs_median": 69.5,
     "is_underpriced": false
   },
   {
@@ -11936,56 +11775,9 @@
         "severity": "high"
       }
     ],
-    "market_sample_size": 41,
-    "market_median_eur": 25850,
-    "price_pct_vs_median": 38.5,
-    "is_underpriced": false
-  },
-  {
-    "title": "Renault Master E-Tech T35 L3 H2 Extra long range 87 kWh",
-    "url": "https://www.regeljelease.nl/voertuig/renault-master-2025-elektrisch-116040",
-    "source": "regeljelease",
-    "country": "nl",
-    "year": 2025,
-    "km": 31413,
-    "price_eur": 38950.0,
-    "seats": null,
-    "emission_standard": null,
-    "body_type": null,
-    "weight_kg": null,
-    "remarks": "",
-    "images": [
-      "https://cdn1.tt.regeljelease.nl/images/78362b76-63b6-4d04-afbe-44306a1bcd54/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/078b9943-6824-49b0-914c-5ad15c36f77a/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/e11ed8b5-2217-43ce-a9b0-634ad6d8ebba/full.jpg?width=760",
-      "https://cdn1.tt.regeljelease.nl/images/d4c84a1d-cc85-4119-a185-052a9da9b3a6/full.jpg?width=760"
-    ],
-    "vat_hint": null,
-    "model_group": "renault_master_grp",
-    "variant": "L3H2",
-    "classification_confidence": "high",
-    "matched_token": "master",
-    "score": 49,
-    "vat_scheme": "excl",
-    "price_gross_eur": 47130,
-    "vat_evidence": "source default: lease quotes ex-VAT",
-    "vat_confidence": "medium",
-    "est_conversion_cost_eur": 10500,
-    "est_conversion_cost_low_eur": 7000,
-    "est_conversion_cost_high_eur": 14000,
-    "conversion_effort": "moderate",
-    "total_project_cost_eur": 49450.0,
-    "risk_score": 2,
-    "risk_flags": [
-      {
-        "code": "very_high_km_per_year",
-        "label": "Very high km/year (31,413/yr) \u2014 highway-thrashed risk",
-        "severity": "high"
-      }
-    ],
-    "market_sample_size": 41,
-    "market_median_eur": 25850,
-    "price_pct_vs_median": 50.7,
+    "market_sample_size": 40,
+    "market_median_eur": 25150,
+    "price_pct_vs_median": 42.3,
     "is_underpriced": false
   }
 ]
