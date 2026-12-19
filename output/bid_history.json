@@ -145864,6 +145864,12 @@
           "current_bid_eur": 3200.0,
           "bids_count": 8,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": 4200.0,
+          "bids_count": 9,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -147469,6 +147475,12 @@
           "current_bid_eur": 9000.0,
           "bids_count": 35,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": 9200.0,
+          "bids_count": 36,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -148654,6 +148666,12 @@
           "current_bid_eur": 4500.0,
           "bids_count": 36,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": 5200.0,
+          "bids_count": 38,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -148698,6 +148716,12 @@
           "ts": "2026-12-18T22:15:25.505050+00:00",
           "current_bid_eur": 2005.0,
           "bids_count": 16,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": 3205.0,
+          "bids_count": 28,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -149272,6 +149296,12 @@
           "current_bid_eur": 310.0,
           "bids_count": 18,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": 350.0,
+          "bids_count": 20,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -149316,6 +149346,12 @@
           "ts": "2026-12-19T04:00:32.301816+00:00",
           "current_bid_eur": 4000.0,
           "bids_count": 9,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": 4200.0,
+          "bids_count": 10,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -149689,6 +149725,12 @@
           "current_bid_eur": 1800.0,
           "bids_count": 13,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": 3700.0,
+          "bids_count": 35,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -149742,6 +149784,12 @@
           "ts": "2026-12-18T22:15:25.505050+00:00",
           "current_bid_eur": 2400.0,
           "bids_count": 20,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": 5555.0,
+          "bids_count": 45,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -150753,6 +150801,12 @@
           "ts": "2026-12-19T04:00:32.301816+00:00",
           "current_bid_eur": 3100.0,
           "bids_count": 7,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": 3400.0,
+          "bids_count": 10,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -154051,6 +154105,81 @@
       "snapshots": [
         {
           "ts": "2026-12-19T11:36:22.841106+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "cb62e3b2-95bd-4e53-9f55-3a8455da331d": {
+      "url": "https://www.vavato.com/en/l/2016-mercedes-benz-vito-6-seats-automatic-commercial-vehicle-A3-51562-6207",
+      "model_token": "vito",
+      "year": 2016,
+      "snapshots": [
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "8bd195e8-b843-4b9b-9218-aa0caa6fdc64": {
+      "url": "https://www.troostwijkauctions.com/en/l/ford-transit-300l-90-mr-4-63-90hp-2004-camper-%2528original-nl%2529-gk-043-v-A1-44471-89",
+      "model_token": "transit",
+      "year": 2004,
+      "snapshots": [
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "49dd9b90-9bb4-4ca4-9f3c-11b6d06eb840": {
+      "url": "https://www.troostwijkauctions.com/en/l/mercedes-benz-sprinter-413-2-2-cdi-366-hddc-vp-784-k-A1-40697-40",
+      "model_token": "sprinter",
+      "year": 2015,
+      "snapshots": [
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "6eb3f677-0ef6-403d-825e-53f5a7ce6606": {
+      "url": "https://www.troostwijkauctions.com/en/l/mercedes-benz-sprinter-tijhof-driveway-519-3-0-cdi-automatic-432-9-vpp-54-A1-49766-40",
+      "model_token": "sprinter",
+      "year": null,
+      "snapshots": [
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "f35d1fb6-7ffa-4baf-aede-47eeddf12a84": {
+      "url": "https://www.troostwijkauctions.com/en/l/volkswagen-crafter-50-2-0-tdi-l4-dldc-highline-double-cab-177hp-2019-%2528original-nl%2529-automatic-v-120-vl-A1-44471-29",
+      "model_token": "crafter",
+      "year": 2019,
+      "snapshots": [
+        {
+          "ts": "2026-12-19T16:55:15.690189+00:00",
           "current_bid_eur": null,
           "bids_count": null,
           "status": "BIDDING_OPEN"
