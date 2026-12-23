@@ -145738,6 +145738,12 @@
           "current_bid_eur": 950.0,
           "bids_count": 13,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 1050.0,
+          "bids_count": 15,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -149983,6 +149989,12 @@
           "current_bid_eur": 3800.0,
           "bids_count": 14,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 3900.0,
+          "bids_count": 15,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -150303,6 +150315,12 @@
           "ts": "2026-12-20T21:16:39.800238+00:00",
           "current_bid_eur": 3800.0,
           "bids_count": 37,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 4200.0,
+          "bids_count": 40,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -151294,6 +151312,12 @@
           "current_bid_eur": 3500.0,
           "bids_count": 11,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 3600.0,
+          "bids_count": 12,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -151371,6 +151395,12 @@
           "ts": "2026-12-22T05:36:55.492935+00:00",
           "current_bid_eur": 3600.0,
           "bids_count": 12,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 3800.0,
+          "bids_count": 14,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -151666,6 +151696,12 @@
           "current_bid_eur": 3100.0,
           "bids_count": 32,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 3500.0,
+          "bids_count": 36,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -151716,6 +151752,12 @@
           "ts": "2026-12-22T13:46:35.684378+00:00",
           "current_bid_eur": 3400.0,
           "bids_count": 10,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 3700.0,
+          "bids_count": 13,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -152307,6 +152349,12 @@
           "ts": "2026-12-22T05:36:55.492935+00:00",
           "current_bid_eur": 1250.0,
           "bids_count": 6,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 1450.0,
+          "bids_count": 10,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -154954,6 +155002,12 @@
           "current_bid_eur": null,
           "bids_count": null,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 1000.0,
+          "bids_count": 1,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -155044,6 +155098,12 @@
           "current_bid_eur": 10.0,
           "bids_count": 1,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 15.0,
+          "bids_count": 2,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -155091,6 +155151,12 @@
           "ts": "2026-12-22T05:36:55.492935+00:00",
           "current_bid_eur": 16500.0,
           "bids_count": 7,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 20000.0,
+          "bids_count": 11,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -155749,6 +155815,12 @@
           "current_bid_eur": null,
           "bids_count": null,
           "status": "BIDDING_NOT_YET_OPENED"
+        },
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -155956,6 +156028,111 @@
       "snapshots": [
         {
           "ts": "2026-12-22T23:20:31.063163+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "c94bd771-e18f-4b0a-a498-c68ec8e73658": {
+      "url": "https://www.vavato.com/en/l/peugeot-boxer-2009-A3-46079-6978",
+      "model_token": "boxer",
+      "year": 2009,
+      "snapshots": [
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "0bc8b9fe-4f80-4ebe-b519-5a3145a9cad0": {
+      "url": "https://www.troostwijkauctions.com/en/l/ford-transit-bus-A1-40524-40",
+      "model_token": "transit",
+      "year": null,
+      "snapshots": [
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "7017a559-24ef-40b1-8ba7-91444379c0fd": {
+      "url": "https://www.troostwijkauctions.com/en/l/fiat-scudo-130-multijet-2007-A1-40524-24",
+      "model_token": "scudo",
+      "year": 2007,
+      "snapshots": [
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "02786e73-7006-4172-bd3d-5ccd42b46fe1": {
+      "url": "https://www.troostwijkauctions.com/en/l/opel-vivaro-e-l2h1-edition-50-kwh-2020-A1-54195-3",
+      "model_token": "vivaro",
+      "year": 2020,
+      "snapshots": [
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": 1150.0,
+          "bids_count": 4,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "dbd1ad43-f062-4534-a3be-1592fb27d325": {
+      "url": "https://www.troostwijkauctions.com/en/l/2001-opel-movano-food-trucks-A3-51562-9512",
+      "model_token": "movano",
+      "year": 2001,
+      "snapshots": [
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "3baae6f4-9105-481d-be93-84a1e5847610": {
+      "url": "https://www.troostwijkauctions.com/en/l/premium-quality-for-professionals-coolant-temperature-sensor-new-fits-fiat-scudo-box-peugeot-expert-box-fiat-scudo-bus-%25285x%2529-A1-55335-197",
+      "model_token": "expert",
+      "year": null,
+      "snapshots": [
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "2815826a-ec56-49c2-b152-87557580272a": {
+      "url": "https://www.troostwijkauctions.com/en/l/renault-master-flatbed-pick-up-A1-40524-98",
+      "model_token": "master",
+      "year": null,
+      "snapshots": [
+        {
+          "ts": "2026-12-23T04:54:20.230048+00:00",
           "current_bid_eur": null,
           "bids_count": null,
           "status": "BIDDING_NOT_YET_OPENED"
