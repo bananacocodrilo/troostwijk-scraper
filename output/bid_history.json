@@ -153886,6 +153886,12 @@
           "current_bid_eur": 3600.0,
           "bids_count": 57,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 3700.0,
+          "bids_count": 58,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -153924,6 +153930,12 @@
           "ts": "2026-12-29T15:01:52.602852+00:00",
           "current_bid_eur": 5600.0,
           "bids_count": 4,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 6000.0,
+          "bids_count": 6,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -154093,6 +154105,12 @@
           "current_bid_eur": 3800.0,
           "bids_count": 34,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 3900.0,
+          "bids_count": 35,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -154197,6 +154215,12 @@
           "ts": "2026-12-29T15:01:52.602852+00:00",
           "current_bid_eur": 7400.0,
           "bids_count": 45,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 7800.0,
+          "bids_count": 47,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -154402,6 +154426,12 @@
           "current_bid_eur": null,
           "bids_count": null,
           "status": "BIDDING_NOT_YET_OPENED"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -154978,6 +155008,12 @@
           "current_bid_eur": null,
           "bids_count": null,
           "status": "BIDDING_NOT_YET_OPENED"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -157018,6 +157054,12 @@
           "current_bid_eur": null,
           "bids_count": null,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 8000.0,
+          "bids_count": 1,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -157960,6 +158002,12 @@
           "current_bid_eur": 1550.0,
           "bids_count": 2,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 1600.0,
+          "bids_count": 3,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -158815,6 +158863,12 @@
           "current_bid_eur": 2000.0,
           "bids_count": 28,
           "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 2700.0,
+          "bids_count": 35,
+          "status": "BIDDING_OPEN"
         }
       ],
       "final_hammer_eur": null,
@@ -159201,6 +159255,12 @@
           "ts": "2026-12-25T13:10:20.048444+00:00",
           "current_bid_eur": null,
           "bids_count": null,
+          "status": "BIDDING_OPEN"
+        },
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 10.0,
+          "bids_count": 1,
           "status": "BIDDING_OPEN"
         }
       ],
@@ -160150,6 +160210,366 @@
       "snapshots": [
         {
           "ts": "2026-12-29T15:01:52.602852+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "5d15ad01-6754-43ee-8f1b-a2ebb948bbaa": {
+      "url": "https://www.troostwijkauctions.com/en/l/2018-volkswagen-transporter-2-0-tdi-l2h2-highl-commercial-vehicle-A1-53381-65",
+      "model_token": "transporter",
+      "year": 2018,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "c4f8a399-d6a9-4fef-9900-d477f03e33a9": {
+      "url": "https://www.troostwijkauctions.com/en/l/2017-volkswagen-crafter-syn1e-commercial-vehicle-A1-54218-36",
+      "model_token": "crafter",
+      "year": 2017,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "db466789-3de8-4734-ad05-2c4412fb3493": {
+      "url": "https://www.vavato.com/en/l/2019-mercedes-sprinter-416cdi-ambulance-122-000km%2521%2521-A3-53121-5075",
+      "model_token": "sprinter",
+      "year": 2020,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "b5f0decc-cf7a-44ff-b50b-aa7f96762f6d": {
+      "url": "https://www.troostwijkauctions.com/en/l/opel-vivaro-2019-A3-53119-5046",
+      "model_token": "vivaro",
+      "year": 2019,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "4eed1f53-3f0b-4869-a990-c51f21e6d91e": {
+      "url": "https://www.troostwijkauctions.com/en/l/mercedes-benz-sprinter-%2528wheelchair-taxi%2529-311-2-2-cdi-432-hd-2009-09-hpb-8-A1-55555-57",
+      "model_token": "sprinter",
+      "year": 2009,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "d9158354-231d-462f-abc9-5cceb3651131": {
+      "url": "https://www.troostwijkauctions.com/en/l/ford-transit-kombi-%2528wheelchair-taxi%2529-350l-2-2-tdci-hd-2011-18-pbz-9-A1-55555-54",
+      "model_token": "transit",
+      "year": 2011,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "19fc4666-3280-45ed-8ed5-ea1c5922ecf7": {
+      "url": "https://www.troostwijkauctions.com/en/l/opel-vivaro-1-5-cdti-l3h1-edit-vrp-28-h-A1-55070-178",
+      "model_token": "vivaro",
+      "year": null,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "65cc29fc-2eee-4264-b995-09d2d1eca55f": {
+      "url": "https://www.troostwijkauctions.com/en/l/opel-vivaro-combi-%2528taxi%2529-2-0-cdti-l1h1-eco-2014-2-tpn-82-A1-55555-46",
+      "model_token": "vivaro",
+      "year": 2014,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "0d5aff72-2f64-4c87-b561-c1d8806a088f": {
+      "url": "https://www.troostwijkauctions.com/en/l/opel-vivaro-combi-2-0-cdti-l1h1-eco-2014-2-tpn-83-A1-55555-36",
+      "model_token": "vivaro",
+      "year": 2014,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "52395d3b-6921-47a7-9341-c9ab1e1278d8": {
+      "url": "https://www.troostwijkauctions.com/en/l/porsche-cayman-981-2-7-boxer-285-hp-pdk-86-000-km-2015-vat-car-A1-48956-75",
+      "model_token": "boxer",
+      "year": 2015,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "d1ffc267-9602-4f6e-b6e2-f8f8a3da7153": {
+      "url": "https://www.troostwijkauctions.com/en/l/opel-vivaro-combi-2-0-cdti-l1h1-2012-93-xsk-8-A1-54596-19",
+      "model_token": "vivaro",
+      "year": 2012,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "ee72e7cf-8126-4144-8af6-c2f7dad66032": {
+      "url": "https://www.troostwijkauctions.com/en/l/volkswagen-transporter-2-0-tdi-l1h1-commercial-vehicle-v-891-br-A1-54596-9",
+      "model_token": "transporter",
+      "year": 2016,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 520.0,
+          "bids_count": 2,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "7a6b0fb6-7bf3-4a84-aa5d-edd2630cac5a": {
+      "url": "https://www.troostwijkauctions.com/en/l/renault-master-t35-2-3-dci-l3-dc-commercial-vehicle-vgh-05-p-A1-54596-7",
+      "model_token": "master",
+      "year": null,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "1fbe64c1-0e91-4c40-b165-732621ac0bc7": {
+      "url": "https://www.vavato.com/en/l/2023-proline-car-transporter-trailer-A1-52568-1020",
+      "model_token": "transporter",
+      "year": 2023,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "b63aa687-0fae-4e8e-b90b-3b9bb587be2a": {
+      "url": "https://www.troostwijkauctions.com/en/l/volkswagen-transporter-2-0-tdi-l1h1-bluem-commercial-vehicle-A1-54901-36",
+      "model_token": "transporter",
+      "year": 2014,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "8840a63c-eaf7-4a1a-8835-cca8ac5b8ab7": {
+      "url": "https://www.troostwijkauctions.com/en/l/opel-vivaro-combi-%2528taxi%2529-2-0-cdti-l1h1-2012-89-xsk-8-A1-55555-51",
+      "model_token": "vivaro",
+      "year": 2012,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "0dc4ccd0-4f0b-4b41-af95-9025fbf73cf0": {
+      "url": "https://www.troostwijkauctions.com/en/l/porsche-718-boxster-s-2-5-boxer-350-hp-sport-exhaust-98-000-km-2020-vat-car-A1-48956-77",
+      "model_token": "boxer",
+      "year": 2020,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "94131bdc-6433-40cf-8b66-59177fc043ae": {
+      "url": "https://www.troostwijkauctions.com/en/l/mercedes-benz-sprinter-210-2-2-cdi-366-functional-hd-vk-976-g-A1-55070-120",
+      "model_token": "sprinter",
+      "year": 2014,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "19a937ff-4b22-4436-b7a4-a89ce7cd693c": {
+      "url": "https://www.vavato.com/en/l/mercedes-benz-sprinter-commercial-vehicle-A3-53121-6167",
+      "model_token": "sprinter",
+      "year": 2018,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "e6aafe47-2263-4909-825c-d979da2110ec": {
+      "url": "https://www.troostwijkauctions.com/en/l/opel-vivaro-combi-%2528taxi%2529-2-0-cdti-l1h1-eco-2014-2-tpn-84-A1-55555-47",
+      "model_token": "vivaro",
+      "year": 2014,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "d7388829-cefd-48db-9161-96167986806f": {
+      "url": "https://www.troostwijkauctions.com/en/l/opel-vivaro-combi-2-0-cdti-l1h1-2012-87-xsk-8-A1-54596-11",
+      "model_token": "vivaro",
+      "year": 2012,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": 500.0,
+          "bids_count": 1,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "eed66464-02d8-4d2d-951a-e6b441d7ef24": {
+      "url": "https://www.troostwijkauctions.com/en/l/mercedes-benz-sprinter-taxi-313-2-2-cdi-366-wheelchair-access-lift-and-adapted-passenger-accommodation-2013-A1-48956-83",
+      "model_token": "sprinter",
+      "year": 2013,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_OPEN"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "dee40216-d63a-4722-af3c-4b76bd7cd0bc": {
+      "url": "https://www.troostwijkauctions.com/en/l/fiat-talento-1-6-multijet-commercial-vehicle-A3-53121-12670",
+      "model_token": "talento",
+      "year": 2019,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
+          "current_bid_eur": null,
+          "bids_count": null,
+          "status": "BIDDING_NOT_YET_OPENED"
+        }
+      ],
+      "final_hammer_eur": null,
+      "closed_at": null
+    },
+    "62e4029d-e2f8-4e92-88d6-3080ebee0709": {
+      "url": "https://www.troostwijkauctions.com/en/l/renault-master-t35-2-3-dci-l3-ecodc-2012-vgh-79-d-A1-54596-6",
+      "model_token": "master",
+      "year": 2012,
+      "snapshots": [
+        {
+          "ts": "2026-12-29T23:40:40.233367+00:00",
           "current_bid_eur": null,
           "bids_count": null,
           "status": "BIDDING_OPEN"
